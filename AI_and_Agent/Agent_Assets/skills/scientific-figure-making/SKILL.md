@@ -31,6 +31,13 @@ disable-model-invocation: true
 
 旧 `sample_fills` 等入口及显式 Categorical_7、Paired_4、Default_A/B 保持原行为（仅供旧项目复现，新图不用）。More_colors 见 `/home/gao/Utilities/color_and_format/More_colors/integration.md`。
 
+## 图内文字语言：一律英文（2026-11-28 定）
+
+图内一切文字 —— 标题、轴标、图例、标注、panel 说明 —— **一律用英文，内部说明图也不例外**。
+承载图的内部文档正文仍按「中文优先 + English terms」写，**只有图内文字全英文**。
+理由：图会被复用进客户交付物、邮件与 slide，中文图一复用就得重画；另可避开 matplotlib
+CJK 字形缺失这类只告警不报错的静默问题。**已有的中文图不回改**（同「不自动重绘旧图」）。
+
 ## 图形与数据检查
 
 - 同图同义的 panel 必须同色；不同语义的填充色必须互不相交。显式指定颜色，不依赖默认色环。用 `assert_shared_palette()`、`assert_no_palette_collision()`；判据见 [panel discipline](references/panel-color-discipline.md)。
