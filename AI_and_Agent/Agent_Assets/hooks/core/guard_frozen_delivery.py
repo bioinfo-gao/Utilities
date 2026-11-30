@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
 """PreToolUse/Write|Edit —— 冻结交付物的覆盖闸门。
 
-CLAUDE.md：已交付的 custom_research_report_YYYYMMDD/ 及其中每个文件
-「untouched, never edited/overwritten/deleted」,是那一轮的冻结记录。
-新结果要开新日期目录,不是就地改旧的。
-
-只在【文件已存在】时拦(新建交付文件是正常动作,不拦)。
+口径(user directive 2026-11-30,取代原"凡 custom_research_report* 一律冻结"):
+  最新日期的 custom_research_report_* 目录 = 用户审阅中的【工作目录】,不是交付目录 ⇒ 放行。
+  只有用户说「审阅完毕/已审阅/审阅完成」且不附修改意见,该版才成为交付目录。
+  只在【文件已存在】且属于以下之一时 ask:
+    1. 目录里有 .review_complete 标记(上述最终版判定成立后由 agent 放置);
+    2. 同一项目里较旧日期的版本目录(旧版永远原样不动);
+    3. superseded_for_comparison/ 归档。
+新建文件一律不拦。
 """
 import json, os, re, sys
 
 LOG = os.path.expanduser("~/.claude/hooks/hook_errors.log")
-FROZEN_DIR = re.compile(r"/(custom_research_report[^/]*|superseded_for_comparison)/")
+DELIV_DIR = re.compile(r"^(.*?/)(custom_research_report[^/]*)/")
+ARCHIVE_DIR = re.compile(r"/superseded_for_comparison/")
+DATE = re.compile(r"(\d{8})$")
+MARKER = ".review_complete"
 
 
 def _trace(tag):
@@ -24,25 +30,47 @@ def _trace(tag):
         pass
 
 
+def frozen_reason(path):
+    """返回冻结原因;None = 放行。"""
+    if not path or not os.path.exists(path):
+        return None
+    if ARCHIVE_DIR.search(path):
+        return "归档目录 superseded_for_comparison/(原始记录,不改)"
+    m = DELIV_DIR.search(path)
+    if not m:
+        return None
+    parent, name = m.group(1), m.group(2)
+    if os.path.exists(os.path.join(parent, name, MARKER)):
+        return f"{name}/ 有 {MARKER} 标记 = 用户已审阅完毕的最终版"
+    dm = DATE.search(name)
+    if not dm:
+        return None
+    try:
+        dates = [DATE.search(d).group(1) for d in os.listdir(parent)
+                 if d.startswith("custom_research_report") and DATE.search(d)]
+    except OSError:
+        return None
+    latest = max(dates) if dates else dm.group(1)
+    if dm.group(1) < latest:
+        return f"{name}/ 是旧版目录(最新为 {latest}),旧版永远原样不动"
+    return None
+
+
 def main():
     _trace("PreToolUse/Write-Edit")
     data = json.load(sys.stdin)
     ti = data.get("tool_input") or {}
     path = ti.get("file_path") or ti.get("notebook_path") or ""
-    if not path or not FROZEN_DIR.search(path) or not os.path.exists(path):
+    why = frozen_reason(path)
+    if not why:
         sys.exit(0)
-
     print(json.dumps({"hookSpecificOutput": {
         "hookEventName": "PreToolUse",
         "permissionDecision": "ask",
         "permissionDecisionReason":
-            f"⚠ 正在覆盖【已存在的冻结交付文件】：\n  {path}\n\n"
-            "CLAUDE.md：已交付目录及其中每个文件是那一轮的冻结记录,不编辑、不覆盖、不删除。\n"
-            "分清是哪一种情况再继续：\n"
-            "  · 新分析产生了新结果 ⇒ 开【新日期】的交付目录,别改这一份\n"
-            "  · 交付前复核(未重新分析)⇒ 就地改是对的,但三处日期要一起重打\n"
-            "  · 增量/补充轮 ⇒ 目录名要带 supplementary_\n"
-            "先确认属于哪一种,再让用户放行。"}}, ensure_ascii=False))
+            f"⚠ 正在覆盖冻结文件：\n  {path}\n原因：{why}\n\n"
+            "最新日期且无 .review_complete 标记的目录是审阅中的工作目录,可直接改;\n"
+            "本文件不属于那种情况,需用户确认后才能改。"}}, ensure_ascii=False))
     sys.exit(0)
 
 

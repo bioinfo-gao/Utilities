@@ -366,6 +366,10 @@
       下一版**仍处于内部审阅阶段，必须由用户重新审阅**；不得把前一版的"审阅完毕"沿用到新版本，
       也不得在提交信息、项目文档里把新版本写成"已审阅"。（实例：P45 的 1026 版"审阅完毕"附带
       修改意见，修正进 1027 版，1027 版才刚开始审阅。）
+    - **最新日期的 `custom_research_report_*` 目录 = 审阅中的工作目录，不是交付目录**（user directive
+      2026-11-30）：审阅期间就地改，不必逐次确认。只有达到上面的"最终版"判定，该版（或改成当日日期
+      的新版）才是交付目录 —— 此时由 agent 在该目录放一个空文件 `.review_complete` 作为冻结标记，
+      并在回复里说明已放置。
     - 默认就是未发送：**不问**"是否已发给客户""要不要通知客户新版本"。
     - 只有某一版达到上面的"最终版"判定后，再改该版前才需要**先提醒**：这是已通过审阅、可能即将
       发出的版本。
@@ -386,7 +390,7 @@
   - 需要删/覆盖时：**先说明「要删什么、为什么、影响范围、能否回退、怎么回退」，等用户答复**。
   - 例外仅限：本轮**自己刚创建**的、与现存文件逐字节相同的临时副本；即便如此也要在回复里说明。
   - **⇒ 已机械化**：`hooks/guard_destructive_bash.py` 硬拦递归删除结果目录、force-push、
-    `reset --hard`、`clean -f`、改写历史；`guard_frozen_delivery.py` 拦覆盖已存在的交付文件。
+    `reset --hard`、`clean -f`、改写历史；`guard_frozen_delivery.py` 拦覆盖已冻结的交付文件（判据见下表）。
 
 ## 原始记录不能丢 — 修正前必须归档旧版 (MANDATORY — user directive 2026-08-04)
 
@@ -419,13 +423,15 @@
   > 全部在 `~/.claude/hooks/`，由 `settings.json` 的 `hooks` 键驱动。
   > 装好 ≠ 在跑：`awk '{print $3}' ~/.claude/hooks/hook_calls.log | sort | uniq -c` 看活体调用。
   > 改了判据必须跑 `python3 ~/.claude/hooks/test_checks.py`、`test_guard_destructive_bash.py`
-  > `test_guard_search_symlink.py` 与 `test_resolve_current_doc.py`（四套合计 115 条用例，2026-10-27 实测）。
+  > `test_guard_search_symlink.py`、`test_resolve_current_doc.py` 与 `test_guard_frozen_delivery.py`
+  > （五套合计 122 条用例，2026-11-30 实测 121 过；唯一失败是 test_checks 引用的
+  > `R_and_Python_5yr_forecast_and_trainee_curriculum_20260913.md` 已不在原路径，与 hook 无关）。
 
   | hook | 时机 | 拦什么 |
   | :--- | :---: | :--- |
   | `guard_destructive_bash.py` | PreToolUse/Bash | 递归删除结果目录 ⇒ deny；其余 `rm` 出 scratchpad ⇒ ask；force-push / `reset --hard` / `clean -f` / 改写历史 ⇒ deny |
   | `guard_inline_email.py` | PreToolUse/Bash | 命令含 `imaplib`+`APPEND` ⇒ 按客户邮件判据检查内联正文，不过就 deny |
-  | `guard_frozen_delivery.py` | PreToolUse/Write\|Edit | 覆盖**已存在的**交付/归档文件 ⇒ ask |
+  | `guard_frozen_delivery.py` | PreToolUse/Write\|Edit | 覆盖已存在文件且属于：有 `.review_complete` 标记的最终版目录 / 非最新日期的旧版交付目录 / `superseded_for_comparison/` ⇒ ask。**最新日期、无标记的交付目录 = 审阅中工作目录，放行**（2026-11-30） |
   | `guard_search_symlink.py` | PreToolUse/Bash | `grep -r` / `find`（无 `-L`）而搜索根下有目录符号链接 ⇒ **deny**。这类假阴性不报错、退出码 0，与「确实不存在」无法区分。`/home/gao` 下有 **7 个**这样的链接（含 `projects_2026M7`、`Dropbox`、`Work_bio`），所以 `grep -r /home/gao` 基本等于什么都没搜。故意不跟随 ⇒ 加 `# no-follow-intended` |
   | `resolve_current_doc.py` | UserPromptSubmit | 检出无 path 指代词 ⇒ 注入解析好的绝对路径（用户明确引用了原文而该文件里没有 ⇒ 视为解析过期，在同一项目 `docs/` 根下 grep 原文改指命中文档）；**解析不到时**改注入 IDE lock 的 `workspaceFolders` + 一条现成的 `grep -RF` 兜底命令，而不是直接放行去问用户 |
   | `route_post_write.py` | PostToolUse/Write\|Edit | 按路径路由到 `check_report.py` / `check_client_email.py`，不过就 block 并把原因喂回 |
