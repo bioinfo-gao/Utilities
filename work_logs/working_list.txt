@@ -507,3 +507,41 @@ Total Billable Hours: 26 Hours
 
 Total Billiable Hours: 26 Hours
 Date of Submission: Nov 26, 2026
+
+==============
+
+====================================================
+Weekly Work Report
+Period: Nov 26, 2026 – Nov 30, 2026
+Prepared by: Gao Zhen
+Total Billable Hours: 18 Hours
+
+1. Analysis Method Revision and Report Finalization — Yeji Park Dual-Cut CRISPR Project, P46 (18 Hours)
+   Revised the analysis methods and the client report for the 10-clone WGS study, and produced the final delivery package.
+
+   1.1 Read-Level Revision of the Off-Target Evidence Model (5 Hours)
+       Re-examined the only indel shared between clones at read level — mapping quality, alignment flags, CIGAR, and distance to the predicted cut site — and established it as a placement artifact rather than a repair product.
+       Separated the two layers of off-target evidence (soft-clipped read ends, and indels written into the alignments themselves), and reported the read counts and the exclusion audit for each.
+       Resolved the second allele of Sample_5 as one 202 bp deletion plus one small indel at the first cut site, and documented the supporting reads clone by clone.
+   1.2 Correction of the Depth-Reporting Basis (2 Hours)
+       Separated raw depth from usable depth, with the library insert-size distribution (145–187 bp against a 150 bp read length) as the reason the two differ.
+       Restated every detection statement on the usable-depth basis and re-verified the per-clone figures against the source coverage files.
+   1.3 Refinement of the Copy-Number Interpretation (3 Hours)
+       Resolved a 1.68 Mb interval inside chr12p where the control clones carry three copies rather than two, established by three independent measurements.
+       Identified a second marker separating the two groups on chromosome 18, and incorporated both into the lineage-versus-editing interpretation.
+   1.4 Figure Revision (2 Hours)
+       Redrew the sample-identity and the vector copy-number figures through several drafts, removing overlapping annotations and values hidden by rounding.
+   1.5 Supporting Technical Documentation (2 Hours)
+       Wrote four topic documents for internal reference and client follow-up: the PPP1R2 locus and RPE-1 line identity, chr12p copy number, the Sample_5 second allele, and the basis for reporting group differences as segregating with the edit.
+   1.6 Client-Facing Language and Terminology Pass (2 Hours)
+       Converted all delivered tables and summary files to English, expanded abbreviations at first use, and removed internal cross-references from the deliverables.
+       Reworked the depth, control-clone, and off-target sections of the report for a reader without a bioinformatics background.
+   1.7 Delivery Packaging and Pre-Delivery Self-Audit (2 Hours)
+       Produced the final delivery package and verified it mechanically: 121 automated checks covering every numeric claim in the report against its source file, the deliverable file index, cross-reference resolution, and date consistency.
+       Confirmed that the delivered data products are byte-identical to the analysis outputs.
+
+2. Yuan Liu scRNA-seq Project, P47 (Revenue-Share Arrangement — not included in billable hours)
+   Work on this project falls under the revenue-share arrangement; hours are not counted toward this report.
+
+Total Billable Hours: 18 Hours
+Date of Submission: Nov 30, 2026
