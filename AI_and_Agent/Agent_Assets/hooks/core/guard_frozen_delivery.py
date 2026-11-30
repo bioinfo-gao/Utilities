@@ -5,7 +5,8 @@
   最新日期的 custom_research_report_* 目录 = 用户审阅中的【工作目录】,不是交付目录 ⇒ 放行。
   只有用户说「审阅完毕/已审阅/审阅完成」且不附修改意见,该版才成为交付目录。
   只在【文件已存在】且属于以下之一时 ask:
-    1. 目录里有 .review_complete 标记(上述最终版判定成立后由 agent 放置);
+    1. 交付目录旁有标记文件 .<目录名>.review_complete(上述最终版判定成立后由 agent 放置;
+       放在目录外,避免标记随交付包发给客户);
     2. 同一项目里较旧日期的版本目录(旧版永远原样不动);
     3. superseded_for_comparison/ 归档。
 新建文件一律不拦。
@@ -16,7 +17,6 @@ LOG = os.path.expanduser("~/.claude/hooks/hook_errors.log")
 DELIV_DIR = re.compile(r"^(.*?/)(custom_research_report[^/]*)/")
 ARCHIVE_DIR = re.compile(r"/superseded_for_comparison/")
 DATE = re.compile(r"(\d{8})$")
-MARKER = ".review_complete"
 
 
 def _trace(tag):
@@ -40,8 +40,9 @@ def frozen_reason(path):
     if not m:
         return None
     parent, name = m.group(1), m.group(2)
-    if os.path.exists(os.path.join(parent, name, MARKER)):
-        return f"{name}/ 有 {MARKER} 标记 = 用户已审阅完毕的最终版"
+    marker = os.path.join(parent, f".{name}.review_complete")
+    if os.path.exists(marker):
+        return f"{name}/ 旁有 .{name}.review_complete 标记 = 用户已审阅完毕的最终版"
     dm = DATE.search(name)
     if not dm:
         return None
@@ -69,7 +70,7 @@ def main():
         "permissionDecision": "ask",
         "permissionDecisionReason":
             f"⚠ 正在覆盖冻结文件：\n  {path}\n原因：{why}\n\n"
-            "最新日期且无 .review_complete 标记的目录是审阅中的工作目录,可直接改;\n"
+            "最新日期且旁边无 .<目录名>.review_complete 标记的目录是审阅中的工作目录,可直接改;\n"
             "本文件不属于那种情况,需用户确认后才能改。"}}, ensure_ascii=False))
     sys.exit(0)
 

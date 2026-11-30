@@ -368,8 +368,8 @@
       修改意见，修正进 1027 版，1027 版才刚开始审阅。）
     - **最新日期的 `custom_research_report_*` 目录 = 审阅中的工作目录，不是交付目录**（user directive
       2026-11-30）：审阅期间就地改，不必逐次确认。只有达到上面的"最终版"判定，该版（或改成当日日期
-      的新版）才是交付目录 —— 此时由 agent 在该目录放一个空文件 `.review_complete` 作为冻结标记，
-      并在回复里说明已放置。
+      的新版）才是交付目录 —— 此时由 agent 在该目录**旁边**（同一父目录）放一个标记文件 `.<目录名>.review_complete`（内容写一行来源说明）作为冻结标记
+      （不放进交付目录内，免得随交付包发给客户），并在回复里说明已放置。
     - 默认就是未发送：**不问**"是否已发给客户""要不要通知客户新版本"。
     - 只有某一版达到上面的"最终版"判定后，再改该版前才需要**先提醒**：这是已通过审阅、可能即将
       发出的版本。
@@ -424,14 +424,14 @@
   > 装好 ≠ 在跑：`awk '{print $3}' ~/.claude/hooks/hook_calls.log | sort | uniq -c` 看活体调用。
   > 改了判据必须跑 `python3 ~/.claude/hooks/test_checks.py`、`test_guard_destructive_bash.py`
   > `test_guard_search_symlink.py`、`test_resolve_current_doc.py` 与 `test_guard_frozen_delivery.py`
-  > （五套合计 122 条用例，2026-11-30 实测 121 过；唯一失败是 test_checks 引用的
+  > （五套合计 123 条用例，2026-11-30 实测 122 过；唯一失败是 test_checks 引用的
   > `R_and_Python_5yr_forecast_and_trainee_curriculum_20260913.md` 已不在原路径，与 hook 无关）。
 
   | hook | 时机 | 拦什么 |
   | :--- | :---: | :--- |
   | `guard_destructive_bash.py` | PreToolUse/Bash | 递归删除结果目录 ⇒ deny；其余 `rm` 出 scratchpad ⇒ ask；force-push / `reset --hard` / `clean -f` / 改写历史 ⇒ deny |
   | `guard_inline_email.py` | PreToolUse/Bash | 命令含 `imaplib`+`APPEND` ⇒ 按客户邮件判据检查内联正文，不过就 deny |
-  | `guard_frozen_delivery.py` | PreToolUse/Write\|Edit | 覆盖已存在文件且属于：有 `.review_complete` 标记的最终版目录 / 非最新日期的旧版交付目录 / `superseded_for_comparison/` ⇒ ask。**最新日期、无标记的交付目录 = 审阅中工作目录，放行**（2026-11-30） |
+  | `guard_frozen_delivery.py` | PreToolUse/Write\|Edit | 覆盖已存在文件且属于：旁有 `.<目录名>.review_complete` 标记的最终版目录 / 非最新日期的旧版交付目录 / `superseded_for_comparison/` ⇒ ask。**最新日期、无标记的交付目录 = 审阅中工作目录，放行**（2026-11-30） |
   | `guard_search_symlink.py` | PreToolUse/Bash | `grep -r` / `find`（无 `-L`）而搜索根下有目录符号链接 ⇒ **deny**。这类假阴性不报错、退出码 0，与「确实不存在」无法区分。`/home/gao` 下有 **7 个**这样的链接（含 `projects_2026M7`、`Dropbox`、`Work_bio`），所以 `grep -r /home/gao` 基本等于什么都没搜。故意不跟随 ⇒ 加 `# no-follow-intended` |
   | `resolve_current_doc.py` | UserPromptSubmit | 检出无 path 指代词 ⇒ 注入解析好的绝对路径（用户明确引用了原文而该文件里没有 ⇒ 视为解析过期，在同一项目 `docs/` 根下 grep 原文改指命中文档）；**解析不到时**改注入 IDE lock 的 `workspaceFolders` + 一条现成的 `grep -RF` 兜底命令，而不是直接放行去问用户 |
   | `route_post_write.py` | PostToolUse/Write\|Edit | 按路径路由到 `check_report.py` / `check_client_email.py`，不过就 block 并把原因喂回 |

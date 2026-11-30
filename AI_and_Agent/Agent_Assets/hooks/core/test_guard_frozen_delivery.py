@@ -26,8 +26,9 @@ def main():
     arch = touch(f"{proj}/superseded_for_comparison/report/v1/R.md")
     other = touch(f"{proj}/docs/plan.md")
     solo = touch(f"{t}/p2/custom_research_report_supplementary_20261025/S.md")
+    touch(f"{t}/p4/custom_research_report_20261101/.review_complete")
     fin = touch(f"{t}/p3/custom_research_report_20261027/F.md")
-    touch(f"{t}/p3/custom_research_report_20261027/.review_complete")
+    touch(f"{t}/p3/.custom_research_report_20261027.review_complete")
 
     cases = [
         ("最新日期目录 = 工作目录", new, "allow"),
@@ -37,7 +38,8 @@ def main():
         ("归档目录", arch, "ask"),
         ("非交付路径", other, "allow"),
         ("唯一的 supplementary 目录", solo, "allow"),
-        ("有 .review_complete 的最终版", fin, "ask"),
+        ("旁有 .<目录名>.review_complete 的最终版", fin, "ask"),
+        ("目录内的旧式标记不算", touch(f"{t}/p4/custom_research_report_20261101/G.md"), "allow"),
     ]
     bad = 0
     for name, p, want in cases:
