@@ -34,6 +34,7 @@
 | `AI_in_singlecell_and_spatial_1_methods_20260910.md` | AI 赢/没赢的格、四条铁律 | `/scrna` §6；`/spatial` §0-3 §3.6 |
 | `AI_in_singlecell_and_spatial_2_agent_workflow_20260910.md` | agent 失败原型与闸门设计 | 不进 skill（是元层，对应全局 CLAUDE.md 与 hooks） |
 | `AI_in_singlecell_and_spatial_3_llm_biology_20260910.md` | LLM 注释/通路解读的可信度与规程 | `/scrna` §6 |
+| `scRNAseq_technical_issue/10x_Flex_probe_vs_3p_5p_libraries_20261202_cn.md` | Flex 探针式 vs 3′/5′：原理、数据形态、可行任务、静默错误、如何判定文库类型 | 未引用（`/scrna` 尚无 Flex 分流，见 §5 缺口） |
 | `spatial_analysis_best_practices_20260917.md` | **工程纪律与可验证性**：观测单位的操作化、checkpoint 纪律、Python 空间断言库、12 条交付前自审、报告口径 | `/spatial` §5（Python 侧断言的 canonical 来源；skill 原先只有 R 版） |
 
 ---
@@ -72,3 +73,4 @@
 | refresh 系列**二/三/四篇未写**（QC→聚类操作层、注释/整合/DE 操作层、空间入场） | skill 里这几节只能给判据，缺"字段具体怎么读"的对照 |
 | R 侧 `sc_de_viz` / `spatial_r` env **均未建** | pseudobulk DE 目前只能用 `DE_R45`（有 DESeq2/clusterProfiler，**无 edgeR/limma/ComplexHeatmap/SCE**）；Voyager/nnSVG/RCTD 路线**今天不可执行** |
 | proj22 的 27 章**跑到 2-1**（2026-09-16 实测） | 2-1 之后的章节（整合/注释/DE/轨迹/空间）尚未端到端验证 |
+| `/scrna` skill **无 10x Flex（探针式）分流**（2026-12-02 P47 暴露） | 拿到 Flex 数据若按 3′ 流程走，拆样、26 nt barcode、MT% 阈值、ambient、样本独立性五处静默出错；判据见 `scRNAseq_technical_issue/10x_Flex_probe_vs_3p_5p_libraries_20261202_cn.md` §4–§5 |
