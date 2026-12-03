@@ -7,20 +7,36 @@
 
 1. **本质区别在“测序读到的是什么”。** 3′/5′ 读到的是由转录本逆转录来的 cDNA；Flex 读到的是与转录本杂交、连接后的**合成探针 DNA**。⇒ Flex 的 R2 里**没有转录本本身的碱基**（P47 实测：88.5% 的 R2 前 50 nt 与探针库逐字相同）。
 2. **由此 Flex 天然做不了任何依赖转录本序列的分析**：SNV / allele / 碱基编辑判定、isoform、新转录本、RNA velocity、未设计探针的转基因或载体转录本（Cas9、base editor、GFP 等）。这不是深度或 BAM 的问题，补发 BAM 也一样。
-3. **Flex 的强项是固定样本与多重化**：先固定、后上机，样本收集与上机时间解耦；多个样本用 probe barcode 混入同一通道，降低通道批次。代价是**同 pool 样本共享 GEM 与 ambient**，并非完全独立观测。
+3. **Flex 的强项是“固定是流程的一部分”与多重化**：甲醛固定是 Flex 流程**规定的必经步骤**（按 10x 规定的条件做），**不是**“任何已经固定好的样品都能测”。按规定条件固定后，样品可以保存再上机，样本收集与上机时间因此解耦；FFPE 走 10x 单独的 FFPE 流程。多个样本用 probe barcode 混入同一通道，降低通道批次。代价是**同 pool 样本共享 GEM 与 ambient**，并非完全独立观测。详见 §1.1。
 4. **拿到数据先判定是哪种文库，再选流程。** 最快的判据：`config.csv` 里有没有 `probe-set`；R2 是否 ~90 nt 且前 50 nt 命中探针库；cell barcode 是否 26 nt；FASTQ 套数是否少于样本数（§5）。把 Flex 当 3′ 处理，会在 QC、拆样、ambient、独立性四处静默出错（§4）。
 
 ## 1. 分子原理对比
 
 | 维度 | 常规 3′（v3/v4） | 常规 5′（v2/v3） | Flex（Fixed RNA Profiling） |
 | :--- | :---: | :---: | :---: |
-| 样本状态 | 新鲜活细胞/细胞核 | 新鲜活细胞/细胞核 | 甲醛固定细胞/细胞核，可用 FFPE 切片 |
+| 样本状态 | 新鲜活细胞/细胞核 | 新鲜活细胞/细胞核 | **按 10x 规定条件**甲醛固定的细胞/细胞核/组织；FFPE 走单独流程（§1.1） |
 | 捕获对象 | poly(A) 尾（oligo-dT） | 转录本 5′ 端（template switching） | **成对探针**（左右两半）杂交到目标转录本相邻位置 |
 | 进入测序的分子 | 转录本 3′ 端的 cDNA | 转录本 5′ 端的 cDNA | 两半探针**连接（ligation）**后形成的完整探针 |
 | 信息来源 | 转录本序列 | 转录本序列 | **探针序列**（只告诉你“哪个探针被连接成功”） |
 | 基因范围 | 全转录组（含 lncRNA、带 poly(A) 的转基因） | 全转录组 | **只有面板里设计了探针的基因** |
 | 计数单位 | 基因（UMI） | 基因（UMI） | 探针 UMI → 按基因汇总 |
 | 多重化 | 需另加 CellPlex / HTO 等 hashing | 同左 | **探针自带 probe barcode**，原生多重化 |
+
+### 1.1 固定：是流程要求，不是“已固定样品通用”
+
+**Flex 要求固定，并且规定了固定条件。** 它的优势不在于“什么固定样品都能测”，而在于“固定之后仍能测，而且可以先固定、保存，之后再上机”。
+
+| 问题 | 答案 | 来源 |
+| :--- | :--- | :---: |
+| 必须固定吗 | 是。新鲜细胞/细胞核/组织按 10x 规定的流程用 4% 甲醛固定，固定本身就是 Flex 样品制备的第一步 | 10x 官方固定 protocol |
+| 固定条件 | 立即上机：室温 1 h；要保存：4 °C 16–24 h。脾、白细胞、人 BMMC 等有特定条件。**同一实验内不要混用不同固定时长的样品** | 同上 |
+| 固定后能存多久 | 4 °C 最多 1 周；加甘油至 10% 后 −80 °C 最多 12 个月（固定组织块与解离后的悬液同此） | 同上 |
+| 别处已经固定好的样品能用吗 | **未在 10x 规定条件下固定的不保证可用**（固定剂、浓度、时长不同都不算验证过）。甲醇固定、长期浸泡在固定液里、时长不明的样品，应视为不兼容或需预实验 | 推断：官方只验证了自家条件 |
+| FFPE 能用吗 | 能，但走**单独的 FFPE 解离流程**；RNA 质量门槛（如 DV200）本次未查到 Flex 专用数值，用前查 10x 的 FFPE protocol（CG000632） | 10x 官方；DV200 未核实 |
+
+**为什么固定样品还能测（机制，属推断）**：甲醛交联会让 RNA 碎片化、阻碍逆转录，这正是 oligo-dT + 长 cDNA 的 3′/5′ 化学所怕的。Flex 只需要目标位置上约 50 nt 的 RNA 足以让两半探针杂交并连接，不需要完整长链，也不做转录本的逆转录，所以对碎片化和交联的耐受度高得多。⇒ 这也解释了它的代价：探针以外的序列信息本来就不读。
+
+**实际收益**：多时间点、多中心、临床收集的样品可以按规定固定后保存，最后一次性混样上机；也避免了解离后活细胞在等待时出现应激转录。
 
 **P47 实测的 Flex R2 结构（90 nt）**：50 nt 探针 + 常量 capture/linker + 10 nt probe barcode。R1 为 28 nt（16 nt GEM barcode + 12 nt UMI），I1/I2 各 10 nt。
 
@@ -102,4 +118,5 @@ P47 的复现脚本：`/home/gao/projects_2026Q4/47_Liu_Yuan_scRNA/data_format/e
 - P47 数据格式实测（本文主要的实测来源）：`/home/gao/projects_2026Q4/47_Liu_Yuan_scRNA/data_format/P47_10x_Flex_data_format_1125.md`
 - P47 数据形式、质量与已完成步骤：`/home/gao/projects_2026Q4/47_Liu_Yuan_scRNA/docs/P47_data_quality_steps_rationale_1202_cn.md`
 - ambient 方法对比：`ambient_RNA_SoupX_decontX_CellBender_20261119.md`（同目录）
+- 10x 官方固定 protocol（§1.1 来源）：[CG000782 细胞/细胞核固定（GEM-X Flex）](https://cdn.10xgenomics.com/image/upload/v1761673597/support-documents/CG000782_DemonstratedProtocol_Cell_NucleiFixation_GEM-X_Flex_GeneExpression_RevD.pdf)、[CG000783 组织固定与解离](https://cdn.10xgenomics.com/image/upload/v1761673488/support-documents/CG000783_DemonstratedProtocol_TissueFixationDissociation_GEM-X_Flex_GeneExpression_RevC.pdf)、[CG000478 初代 Fixed RNA Profiling 固定](https://cdn.10xgenomics.com/image/upload/v1704391365/support-documents/CG000478_DemonstratedProtocol_Cell_NucleiFixation_Chromium_FixedRNA_Profiling_RevD.pdf)
 - raw/filtered、barcode、AnnData 基础：`../scRNAseq_best_practices/scRNAseq_refresh_1_data_objects_and_upstream_20260914.md`
