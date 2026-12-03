@@ -481,9 +481,9 @@ Total Billable Hours: 19 Hours
        Redrew the sample-identity and the vector copy-number figures through several drafts, removing overlapping annotations and values hidden by rounding.
    1.5 Supporting Technical Documentation (2 Hours)
        Wrote four topic documents for internal reference and client follow-up: the PPP1R2 locus and RPE-1 line identity, chr12p copy number, the Sample_5 second allele, and the basis for reporting group differences as segregating with the edit.
-   1.6 Client-Facing Language and Terminology Pass (2 Hours)
-       Converted all delivered tables and summary files to English, expanded abbreviations at first use, and removed internal cross-references from the deliverables.
-       Reworked the depth, control-clone, and off-target sections of the report for a reader without a bioinformatics background.
+   1.6 Scientific Language and Terminology Revision (2 Hours)
+       Revised all delivered tables and summary files to conform to rigorous academic language and consistent scientific terminology, expanded abbreviations at first use, and removed internal cross-references from the deliverables.
+       Rewrote the depth, control-clone, and off-target sections of the report with precise, evidence-bounded wording, so that each statement claims no more than the data support and remains accessible to a reader without a bioinformatics background.
    1.7 Delivery Packaging and Pre-Delivery Self-Audit (2 Hours)
        Produced the final delivery package and verified it mechanically: 121 automated checks covering every numeric claim in the report against its source file, the deliverable file index, cross-reference resolution, and date consistency.
        Confirmed that the delivered data products are byte-identical to the analysis outputs.
