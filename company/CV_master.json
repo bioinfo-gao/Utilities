@@ -158,9 +158,19 @@
      "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。 【1205补：Cancer_wgs_wes/Miami/ 两张 waterfall 图核查——waterfall1jpg.jpg=maftools 示例 LAML(193 样本，FLT3/DNMT3A/NPM1，AML 基因谱，与 maftools 教程数据一致，推断为教程示例而非用户队列)；waterfall2.png=已发表论文式 CMML 图(136 患者，CMML-1/CMML-2/sAML，是同事 PI 想要的参考样式)。两图均不是宫颈癌，也不含生存预测。该目录 WES 文档项目为 WES_Endometrial_CA_JayWeiss，无 cervical/survival 字样。】"
     },
     {
+     "id": "mia_wes_v8",
+     "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR; maftools); delivered annotated mutation tables, variant-classification summaries and waterfall (oncoplot) figures to investigators.",
+     "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。 【1205补：Cancer_wgs_wes/Miami/ 两张 waterfall 图核查——waterfall1jpg.jpg=maftools 示例 LAML(193 样本，FLT3/DNMT3A/NPM1，AML 基因谱，与 maftools 教程数据一致，推断为教程示例而非用户队列)；waterfall2.png=已发表论文式 CMML 图(136 患者，CMML-1/CMML-2/sAML，是同事 PI 想要的参考样式)。两图均不是宫颈癌，也不含生存预测。该目录 WES 文档项目为 WES_Endometrial_CA_JayWeiss，无 cervical/survival 字样。】（v8 缩短版，事实同 mia_wes_v5）"
+    },
+    {
      "id": "mia_survival",
-     "text": "Performed patient survival (time-to-event) analysis on a TCGA pancreatic adenocarcinoma cohort (177 patients with stromal scores): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (overall, disease-free, disease-specific and progression-free survival), with differential expression and pathway analysis of the same groups.",
+     "text": "Survival (time-to-event) analysis of a TCGA pancreatic adenocarcinoma cohort (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
      "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。"
+    },
+    {
+     "id": "mia_survival_dlbcl",
+     "text": "Survival analysis of a diffuse large B-cell lymphoma cohort (753 patients; overall survival with censoring): expression-quartile stratification within genomic risk groups, re-modeled on reviewer request; published in Cancer Research (2021).",
+     "evidence": "邮件 17e23d62581f2214 / 17e2e3d6ea00f1f5（正文已读）：EGA 数据 775 例 RNA-seq，753 例有风险分组，总生存期+删失；TFRC/GAK 四分位最高 vs 最低；2020-07 用 SurvExpress 最大化风险组重建模；发表 Arumov 等 Cancer Res 2021;81(3)（母版发表列表 Arumov_CancerRes_2021）。HR/p 值图在附件未读，正文不写。整理见 Takeda_supporting_projects_inventory_cn.md P1"
     }
    ]
   },

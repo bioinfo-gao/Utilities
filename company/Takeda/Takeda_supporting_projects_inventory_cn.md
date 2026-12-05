@@ -107,7 +107,6 @@
 | :--- | :---: | :---: |
 | 树突状细胞疫苗试验 RNA + 生存（同事 Feng Miao） | `17e2e155c60fcf59` | 8 例两时点 RNA，5 例治疗、3 例筛选失败；对方做了随机生存森林和按聚类分组的 KM；**邮件里无你的回复，不能算你做的** |
 | GSE161158 患者生存信息（DFS 时间与事件）补充 | `17e2db996d5366c2` | Chen 请 GEO 为该数据集样本增加 DFS_time / DFS_event 两列；你在抄送；2021-04 |
-| 外部 RNA-seq 结果的富集与可视化（Toborek 实验室，Oandy Naranjo） | `17e2d66595553895` | 5 组；热图加 ≥50% 变化筛选；IPA 通路图；2021-06 至 10；无发表证据 |
 | 标题级线索（C，未读正文） | `emails_index.tsv` 的 `D_*` | Schatz 之外的 Bedogni、Nagathihalli、Yakoub、Dunfa、Calpain（Nipun）、SLE ATAC、Karoline ChIP-seq 等 |
 
 ### B. 方法与软件发表（Miami）
@@ -137,8 +136,16 @@
 - **其他**：RNA-seq（多个）、scRNA-seq、空间转录组 Visium 试点（发现 Squidpy 未初始化 p 值使 FDR 显著数虚高 20–40 倍等）、五种差异剪接方法的 ENCODE 基准（假阳性本底 0.1%–18.2%）、宏基因组三路线；nf-core 生产管线；LLM agent 环境（skills、hooks、四套测试共 115 条）。
 - **发表**：无（咨询服务项目）。
 
+#### P15. 外部 RNA-seq 结果的富集分析与通路可视化（Toborek 实验室） ｜ 2021-06 至 2021-12 ｜ 级别 A
+- **请求方**：Oandy Naranjo（Toborek 实验室，生化与分子生物学研究生）；经 Sylvester BBSR 收费服务申请；Ban 接单，你执行。**参与**：Yuguang Ban（负责人）、Deukwoo Kwon（核心负责人，抄送）、Lola Sumner（行政）。
+- **数据**：外部公司已做完 RNA-seq，客户只拿到含倍数变化与显著性的 Excel；你们要求并拿到原始 read count（`..._Anno_genes_raw.txt`）。5 组：Control（未感染）、GFP+、Double Negative（DN）、mKO2+、Double Positive（DP）；样本数邮件未给。
+- **你做的**：用原始计数重做组间比较；热图加"变化 ≥50%"过滤（你说明理由：一致但很小的变化对多数研究意义不大）；富集分析与 Reactome 层级的 dot plot、enrichment map（折叠节点簇 + 按层级分类）；IPA 通路分析，导出各比较的通路 z-score（正=激活，负=抑制）汇总表和热图；因 IPA 许可不可共享，改为把通路内分子逐个列入 Excel；客户 10-31 改变比较方案（mKO/DP 对 DN/Control，及两者之间），你按新方案补做。
+- **结果**：交付了图表与 IPA 汇总（Dropbox 链接）；GFP vs DN 无富集通路（邮件 2021-10-21）；mKO2 vs Control 含氧化磷酸化通路 z=4.768 的示例。生物学结论邮件里没有。
+- **发表**：无证据。
+- **用在简历上**：可作"对外部 RNA-seq 结果做富集/IPA 并根据客户反馈迭代"的案例；邮件：`17e2860bd049ac6d`（整串转发）、`17e2d66595553895`。
+
 ## 3. 本次整理到的、尚未写进简历的材料（建议你决定）
-1. **P1 DLBCL 753 例 + P2 TCGA 胰腺癌**：是你"做过 survival"的最强证据。v7 的 Miami 条目只写了 P2（`mia_survival`）；**P1 尚未写入简历**，建议加一条（患者数 753、总生存期与删失、基因表达四分位分层、已发表于 *Cancer Research* 2021）。
+1. **P1 DLBCL 753 例 + P2 TCGA 胰腺癌**：是你"做过 survival"的最强证据。**v8 起 P1 已写入简历**（母版条目 `mia_survival_dlbcl`，v7 及之前只有 P2 `mia_survival`）。
 2. 作者贡献的官方表述（CRediT）：P2、P3、P4 邮件里有，可直接引用为"Data curation / Formal analysis / Software"。
 3. P8 对公共人群数据的取舍与清洗，对应 JD 的"异构真实世界数据"，目前 CV 里只有概括。
 
