@@ -41,6 +41,11 @@
      "evidence": "用户 1205 口述『最近一年至少 5 个 WGS』。本机 WGS 命名的项目目录实测 9 个：/home/gao/projects_2026H2/{13_Ellen_knockin_wgs,14_geneedit_lats12_wgs,16_Wenliang_Pan_wgs,2_jingpeng_wgs_quality,3_cho_wgs_species_confirm,4_wgs_human_immu}，/home/gao/projects_2026M7/{29_Keqiang_Xie_wgs_5_vectors,31_Yeji_Park_RPE1_CRISPR_dual_cut_wgs,41_Vedict_18_wgs}；另有 /srv/external_data/gao_projects/46_park_wgs_*（数据目录）。个别项目是质控/物种确认性质，故只写『至少 5 个』且不写客户名。正文只写目录名可支持的类别（编辑/载体整合验证、质量与样本/物种身份），未写 SV/CNV 等未逐项目复核的内容。"
     },
     {
+     "id": "ath_wgs_v7",
+     "text": "Extensive hands-on whole-genome sequencing (WGS) experience: genome-editing and vector-integration verification, WGS quality and sample/species-identity assessment, delivered across many projects with a decision table, filter-impact audit and archived prior versions for each.",
+     "evidence": "用户 1205 明确表示『应写成有丰富 WGS、WES 工作经验，这 100% 是真话』（取代 ath_wgs 的『至少 5 个』措辞，因其不像正常 CV）。支撑：本机 9 个 WGS 命名项目目录（见 ath_wgs 的 evidence）；Miami 时期 WES 流程与邮件见 mia_wes_v5。"
+    },
+    {
      "id": "ath_agent",
      "text": "Built an LLM-agent analysis environment in which each assay’s expert SOP is written as a specification the agent loads before working: approved analysis flow, non-default parameters, known failure modes and executable self-audit assertions. Critical rules are enforced by tool-call hooks backed by a 115-case regression suite.",
      "evidence": "~/.claude/skills/；~/.claude/hooks/ 四套测试共 115 条（2026-10-27 实测）"
