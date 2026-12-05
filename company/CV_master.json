@@ -59,6 +59,11 @@
      "id": "ath_nfcore",
      "text": "Run production nf-core pipelines (rnaseq, sarek, taxprofiler, mag) under shared-server resource caps with automated early-failure monitoring.",
      "evidence": "watchdog / corun skill"
+    },
+    {
+     "id": "ath_sysadmin",
+     "text": "Administer the Linux HPC analysis server (software environments, shared compute and storage, job monitoring) for the analysis service.",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：现在 contract 位置是系统管理员"
     }
    ]
   },
@@ -93,6 +98,11 @@
      "id": "bio_scrnasequest",
      "text": "Co-author of scRNASequest, an ecosystem for scRNA-seq analysis, visualization and publishing (BMC Genomics, 2023).",
      "evidence": "发表 scRNASequest_2023"
+    },
+    {
+     "id": "bio_aws",
+     "text": "Performed all analyses on AWS, where the group’s data and analysis software were hosted.",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：AWS 是 Biogen 的工作平台，数据和分析软件都在 AWS 上"
     }
    ]
   },
@@ -116,6 +126,16 @@
      "id": "mia_methods",
      "text": "Co-developed methods and R packages for alternative-splicing pathway analysis (PathwaySplice) and differential methylation (coMethDMR).",
      "evidence": "发表 PathwaySplice_2018 / coMethDMR_NAR_2019"
+    },
+    {
+     "id": "mia_clinical",
+     "text": "Worked inside a clinical research environment: more than half of collaborators were physicians or clinical investigators; cleaned, harmonized and analyzed heterogeneous real-world clinical data from patient cohorts (cancer whole-genome sequencing, IBD, COVID-19).",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：半数以上合作者是临床医生/临床科研；整理清洗不统一的临床数据经验很多；接触癌症 WGS、IBD、COVID 病人数据"
+    },
+    {
+     "id": "mia_sysadmin",
+     "text": "Served as system administrator for the core’s Linux computing environment.",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：Miami 是系统管理员"
     }
    ]
   },
@@ -350,7 +370,11 @@
   "PLOS One"
  ],
  "self_reported": [
-  "单细胞和 spatial 的水平远高于一般人（用户 2026-11-17 自述）——相关职位里放在最前面"
+  "单细胞和 spatial 的水平远高于一般人（用户 2026-11-17 自述）——相关职位里放在最前面",
+  "【1205 口述】医院/癌症中心工作 >7 年（Nevada Cancer Institute + Miami Sylvester），长期接受 HIPAA 定期考核（培训/考核，≠ HIPAA 合规项目负责人）",
+  "【1205 口述】SQL 高度熟悉；亲手做过病人 survival 分析；对混合效应、Bayesian、因果推断『有一定理解』（working knowledge，不写成做过项目）",
+  "【1205 口述】做过根据黑人女性宫颈癌 WGS 数据预测死亡的临床研究（所属岗位/是否发表待确认）",
+  "【1205 口述】BBB 机器学习 10 年前的开创性工作，对模型性能评价有深入理解；Claude Code/Codex/Gemini agent 高度熟练；多背景团队、指导过新员工；人在 Boston 可长期 onsite"
  ],
  "pending_questions": [
   "用过的 spatial 平台：目前只能写 Visium；Xenium / Visium HD / CosMx / MERFISH 是否用过？",
@@ -360,6 +384,9 @@
   "Malek_BriefBioinf_2019 页码疑似应为 20(6):2224-2235",
   "2023-10 到 2026-02 这段时间怎么写？",
   "'10+ years' 的年数口径请确认",
-  "【Takeda 1205 新增】是否有：SQL 实战经验？AWS/云平台？MLOps（模型版本/监控）？CDISC(SDTM/ADaM)、OMOP、EHR/claims 数据？GxP/21 CFR Part 11/CSV 经验？临床试验患者数据？time-to-event/混合效应/Bayesian/因果推断(PSM, target trial emulation)实际用过哪些？NLP/RAG/embeddings 项目？Biogen 的 PK/PD 工作是否涉及临床患者数据？以上母版目前都无证据，CV 未写。"
+  "【Takeda 1205 余项】仍无证据故未写：GxP / 21 CFR Part 11 / CSV / ALCOA+ 实际经验；CDISC(SDTM/ADaM)、OMOP；NLP/RAG/embeddings 项目；MLOps（模型版本/监控）。是否有？",
+  "宫颈癌 WGS 死亡预测研究：哪个单位/岗位（Miami？）、你的角色（leader/分析负责人？）、是否发表或在投、用的什么模型和验证？",
+  "survival 分析具体用在哪些项目（Cox？KM？）；混合效应/Bayesian/因果推断是否在任何项目里实际使用过（目前只写 working knowledge）？",
+  "指导新员工：在哪个岗位、几人？HIPAA 考核是 Nevada/Miami 各自的机构培训吗（证书名称/年份）？"
  ]
 }
