@@ -25,3 +25,4 @@
 ## 待用户确认的信息
 
 见 `CV_master.json` 的 `pending_questions`（唯一的清单）。
+| 2026-12-05 | `Takeda/CV_Zhen_Gao_Takeda_DataScientist_20261205.{docx,pdf}`（v1，4 页） | Takeda Data Scientist, Cambridge MA（**内部人 refer**，JD 在 Gmail 线程 1a246b69339f6cd5） | BMS v3 的结构 | 重写 headline/Summary/Core Expertise：突出患者队列、PK/PD、统计/ML 方法、可追溯与验证；Biogen 以 PK/PD 打头；Selected 发表换成 IBD 患者队列 ×2 + BBB + 两个 R 包 + Nat Immunol + scRNASequest；**JD 要求的 GxP/CDISC/OMOP/SQL/AWS/因果推断等母版无证据，一律未写**。**当前有效版（Takeda）** |

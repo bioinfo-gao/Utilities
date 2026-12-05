@@ -359,6 +359,7 @@
   "Garikapati_2021_submitted（Submitted to Cancer Cell）的现状？",
   "Malek_BriefBioinf_2019 页码疑似应为 20(6):2224-2235",
   "2023-10 到 2026-02 这段时间怎么写？",
-  "'10+ years' 的年数口径请确认"
+  "'10+ years' 的年数口径请确认",
+  "【Takeda 1205 新增】是否有：SQL 实战经验？AWS/云平台？MLOps（模型版本/监控）？CDISC(SDTM/ADaM)、OMOP、EHR/claims 数据？GxP/21 CFR Part 11/CSV 经验？临床试验患者数据？time-to-event/混合效应/Bayesian/因果推断(PSM, target trial emulation)实际用过哪些？NLP/RAG/embeddings 项目？Biogen 的 PK/PD 工作是否涉及临床患者数据？以上母版目前都无证据，CV 未写。"
  ]
 }

@@ -1,0 +1,29 @@
+{
+ "_readme": "Takeda Data Scientist (Cambridge MA, 内部推荐) 版本配置。事实取自 ../CV_master.json。JD 里的 GxP/CDISC/OMOP/SQL/AWS/因果推断等母版无证据，一律不写，见 pending_questions。",
+ "headline": "Data Scientist  |  Patient-Level Biomarker & Omics Data  |  Machine Learning & Generative AI",
+ "summary": [
+  "PhD data scientist with 10+ years of translational analytics across pharma (Biogen Translational Data Science), a cancer center bioinformatics core and an AI drug-discovery center; MS in Computer Information Systems.",
+  "Analysis of patient-derived cohorts (IBD tissue cohorts, oncology, immunology): high-dimensional biomarker and omics data turned into decision-ready findings with clinicians and biologists; analysis partner on studies in Nature Immunology, PNAS, Cancer Research and Cell Reports.",
+  "Statistical and machine-learning methods developed and published: R packages for alternative-splicing pathway analysis (PathwaySplice) and differential methylation (coMethDMR); AI/ML prediction of CNS/blood–brain-barrier permeability (Bioinformatics, 2017).",
+  "Reproducibility and traceability by design: every analysis starts from a reviewable decision table with a filter-impact audit; independent cross-checks, permutation baselines, determinism tests; superseded results archived for side-by-side comparison.",
+  "Builds LLM-agent workflows that turn expert SOPs into machine-executable specifications, with rules enforced by hooks and a regression test suite."
+ ],
+ "core_expertise": [
+  ["Patient-level biomarker & omics data: ", "bulk and single-cell RNA-seq, spatial transcriptomics, WGS, differential splicing, methylation, proteomics and multi-omics integration; patient-derived IBD tissue cohorts; PK/PD and on/off-target assessment (neurodegeneration); gene therapy (AAV/CRISPR)."],
+  ["Statistical & machine learning methods: ", "differential-expression and pathway modeling, method benchmarking against ground truth, permutation false-positive baselines, swapped-role negative controls; supervised ML for drug properties (BBB permeability, ADME), computational drug repositioning."],
+  ["Validation & traceability of analytical output: ", "decision tables (question → evidence unit → filters → metrics → permitted conclusions), filter-impact audits, independent cross-method checks, double-run determinism tests, executable assertions for known silent failures, versioned and archived results."],
+  ["LLM agents & generative AI workflows: ", "Claude Code / Codex agents driven by assay-level specifications; tool-call hooks that enforce analysis and reporting rules, backed by a 115-case regression suite."],
+  ["Engineering: ", "Python, R, Git, Linux HPC, Nextflow/nf-core; reproducible, versioned analyses."]
+ ],
+ "jobs": [
+  {"id": "athenomics", "bullets": ["ath_e2e", "ath_decision_table", "ath_agent", "ath_spatial_pilot", "ath_splicing", "ath_nfcore"]},
+  {"id": "biogen", "bullets": ["bio_pkpd", "bio_bulk_sc", "bio_ngs", "bio_gt_splicing", "bio_scrnasequest"]},
+  {"id": "miami", "bullets": ["mia_multiomics", "mia_partner", "mia_methods"]},
+  {"id": "cwru", "bullets": ["cw_bbb", "cw_adme"]},
+  {"id": "umass", "bullets": ["um_aav"]},
+  {"id": "wustl", "bullets": ["wu_mirna"]},
+  {"id": "nevada", "bullets": ["nv_senescence"]}
+ ],
+ "selected_publications_title": "Selected Publications (most relevant to this role)",
+ "selected_publications": ["Burgueno_IBD_2020", "Jacobsen_GastroHep_2021", "Moro_NatImmunol_2022", "BBB_Bioinformatics_2017", "PathwaySplice_2018", "coMethDMR_NAR_2019", "scRNASequest_2023"]
+}
