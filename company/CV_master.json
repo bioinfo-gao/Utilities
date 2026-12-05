@@ -141,6 +141,11 @@
      "id": "mia_wes",
      "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR annotation; maftools), including sample-level tuning of cores and memory for batch runs and in-house mutation-burden and similarity statistics.",
      "evidence": "/home/gao/Utilities/Bioinfo/Cancer_wgs/Miami/Analysis_WES-matched-normal-2020-09-09.md（用户 2019-10-22 起写，2020-09 补充；项目目录 WES_Endometrial_CA_JayWeiss，是 WES 不是 WGS；文档内无宫颈癌/生存分析内容）"
+    },
+    {
+     "id": "mia_wes_v5",
+     "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR annotation; maftools); delivered per-sample annotated mutation tables, variant-classification summaries and waterfall (oncoplot) figures to investigators and documented the FilterMutectCalls filtering parameters on request; advised colleagues on maftools oncoplots (mutation heatmap with frequency bars) for cohort mutation data.",
+     "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。"
     }
    ]
   },
@@ -395,7 +400,7 @@
   "2023-10 到 2026-02 这段时间怎么写？",
   "'10+ years' 的年数口径请确认",
   "【Takeda 1205 余项】仍无证据故未写：GxP / 21 CFR Part 11 / CSV / ALCOA+ 实际经验；CDISC(SDTM/ADaM)、OMOP；NLP/RAG/embeddings 项目；MLOps（模型版本/监控）。是否有？",
-  "宫颈癌 WGS 死亡预测研究：哪个单位/岗位（Miami？）、你的角色（leader/分析负责人？）、是否发表或在投、用的什么模型和验证？",
+  "宫颈癌 WGS 死亡预测研究：哪个单位/岗位（Miami？）、你的角色（leader/分析负责人？）、是否发表或在投、用的什么模型和验证？【1205邮件核查：三封邮件正文均不含宫颈癌/生存预测；WES 为 Tumoroid WES(类器官)，非 WGS。队列规模/分组/合作医生姓名邮件里没有——收件人 Yuguang Ban、Xi Steven Chen、Lily Wang、Deukwoo Kwon 均为 Miami 生物统计/BBSR 教员，非临床医生；附件需用户授权取件后再读】",
   "survival 分析具体用在哪些项目（Cox？KM？）；混合效应/Bayesian/因果推断是否在任何项目里实际使用过（目前只写 working knowledge）？",
   "指导新员工：在哪个岗位、几人？HIPAA 考核是 Nevada/Miami 各自的机构培训吗（证书名称/年份）？"
  ]
