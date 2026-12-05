@@ -154,6 +154,11 @@
      "id": "cw_bbb",
      "text": "Predicted compound druggability and CNS/blood–brain-barrier permeability with AI/ML approaches (Bioinformatics, 2017).",
      "evidence": "原简历 + BBB_Bioinformatics_2017"
+    },
+    {
+     "id": "cw_bbb_first",
+     "text": "Pioneered a new approach to blood–brain-barrier permeability prediction: all earlier models relied on the physicochemical properties of drugs, whereas this model predicts permeability from drugs’ clinical phenotypes (their biological effects), the first of its kind (Bioinformatics, 2017).",
+     "evidence": "用户 2026-12-05 口述：此前所有 BBB 研究都用理化性质预测，我用药物的生物效应，是第一个。论文标题 'Predict Drug Permeability to Blood-Brain-Barrier from Drug Clinical Phenotypes'。'first' 为用户断言，未做文献检索核实"
     }
    ]
   },
