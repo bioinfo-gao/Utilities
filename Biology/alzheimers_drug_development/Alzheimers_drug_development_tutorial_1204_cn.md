@@ -73,7 +73,7 @@ APP 异常切割 → Aβ42 ↑ → 可溶性 oligomers（寡聚体）/ protofibr
 | donanemab（Kisunla） | **pyroglutamate-modified Aβ（N3pG，焦谷氨酸修饰 Aβ）**，只存在于已沉积 plaque | TRAILBLAZER-ALZ 2 成功，获批 |
 
 **教训**：只结合单体的抗体会被外周大量 Aβ "吸干"（peripheral sink），脑内有效剂量不足；
-能高效清除 plaque（PET 上降到 amyloid 阴性阈值以下）的抗体才看到临床获益。
+能高效清除 plaque（positron emission tomography，PET，正电子发射断层成像，上降到 amyloid 阴性阈值以下）的抗体才看到临床获益。
 **"plaque 清除深度"与"临床获益"的关联**是目前支持 amyloid 假说最有力的干预性证据。
 
 ---
@@ -165,7 +165,7 @@ APP 异常切割 → Aβ42 ↑ → 可溶性 oligomers（寡聚体）/ protofibr
 - **美国支付方**：CMS（Centers for Medicare & Medicaid Services，美国联邦医保）对抗 amyloid 抗体采用
   **CED（Coverage with Evidence Development，附带证据收集的覆盖）**，需录入登记库 **[当前政策待核实]**。
 
-### 3.3 ARIA 详解（为什么它主导了临床使用）
+### 3.3 Amyloid-Related Imaging Abnormalities（ARIA，淀粉样蛋白相关影像学异常）详解（为什么它主导了临床使用）
 
 | 类型 | 影像 | 机制假说 | 临床 |
 | :--- | :---: | :---: | :---: |
@@ -182,7 +182,7 @@ APP 异常切割 → Aβ42 ↑ → 可溶性 oligomers（寡聚体）/ protofibr
 ## 4. 研发管线：方向、代表分子、失败教训
 
 > 年度权威综述：**Cummings et al., "Alzheimer's disease drug development pipeline"**（每年发表于
-> *Alzheimer's & Dementia: TRCI*）。2025 版统计约 **138 个药物、182 项临床试验**，其中约 3/4 为 DMT。
+> *Alzheimer's & Dementia: TRCI*）。2025 版统计约 **138 个药物、182 项临床试验**，其中约 3/4 为 disease-modifying therapies（DMT，疾病修饰疗法）。
 > 方法：系统检索 ClinicalTrials.gov，按 **CADRO**（Common Alzheimer's Disease Research Ontology）靶点类别分类。
 
 ### 4.1 管线靶点分类（按 CADRO）
