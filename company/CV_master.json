@@ -145,7 +145,7 @@
     {
      "id": "mia_wes_v5",
      "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR annotation; maftools); delivered per-sample annotated mutation tables, variant-classification summaries and waterfall (oncoplot) figures to investigators and documented the FilterMutectCalls filtering parameters on request; advised colleagues on maftools oncoplots (mutation heatmap with frequency bars) for cohort mutation data.",
-     "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。"
+     "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。 【1205补：Cancer_wgs_wes/Miami/ 两张 waterfall 图核查——waterfall1jpg.jpg=maftools 示例 LAML(193 样本，FLT3/DNMT3A/NPM1，AML 基因谱，与 maftools 教程数据一致，推断为教程示例而非用户队列)；waterfall2.png=已发表论文式 CMML 图(136 患者，CMML-1/CMML-2/sAML，是同事 PI 想要的参考样式)。两图均不是宫颈癌，也不含生存预测。该目录 WES 文档项目为 WES_Endometrial_CA_JayWeiss，无 cervical/survival 字样。】"
     }
    ]
   },
