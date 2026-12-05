@@ -172,23 +172,80 @@ domain 各自 pLDDT 很高，但它们之间的相对位置 PAE 很高，说明 
 
 ## 2.3 UniProt：连接 Sequence 和 Structure
 
-[UniProt](https://www.uniprot.org/) 是从 sequence informatics 过渡到
-Protein Informatics 的重要桥梁。可以从 protein accession 获取： -
-Protein sequence - Gene name - Protein function - Domains - Active
-sites - PTM annotations - Disease associations - PDB cross-references -
-AlphaFold structure links
+[UniProt](https://www.uniprot.org/)（Universal Protein Resource）是由 European Bioinformatics Institute（EBI）、
+Swiss Institute of Bioinformatics（SIB）和 Protein Information Resource（PIR）
+三家机构组成的 UniProt Consortium 维护的**蛋白质序列与功能注释的权威知识库**。
 
-AD 相关蛋白：
+**它为什么是从 sequence informatics 过渡到 Protein Informatics 的桥梁**
 
-  Gene    Protein                              UniProt accession
-  ------- ------------------------------------ -------------------
-  APP     Amyloid precursor protein            P05067
-  MAPT    Microtubule-associated protein tau   P10636
-  APOE    Apolipoprotein E                     P02649
-  BACE1   Beta-secretase 1                     P56817
-  PSEN1   Presenilin-1                         P49768
+核酸层面的分析（RNAseq、WGS、scRNA）的单位是 gene、transcript 和 variant 坐标；
+蛋白层面的分析（结构、互作、药物靶点、蛋白组）的单位是 protein、domain 和 residue。
+两者之间需要一个**稳定的蛋白身份（protein identity）**，UniProt accession 就扮演这个角色：
 
-这些 accession 可以用于建立后续结构分析 pipeline。
+`Gene / Transcript (Ensembl, RefSeq) → UniProt accession → Domain / Site / PTM → PDB / AlphaFold structure`
+
+-   **上游**：基因和转录本通过 cross-reference 或 ID mapping 落到 accession。
+    转录本 CDS 翻译出的氨基酸序列，决定了你的 variant 会落在蛋白的哪个 residue 上。
+-   **下游**：PDB、AlphaFold DB、InterPro、Pfam、GO、KEGG、ChEMBL、STRING 等几乎都以
+    UniProt accession 作为主键或交叉引用键。**没有 accession，序列分析的结果就接不到结构和功能上。**
+-   **注释层级的跃迁**：核酸层面只有序列特征（exon、UTR），UniProt 补上了蛋白层面的功能
+    注释——结构域、活性位点、翻译后修饰（PTM）、亚细胞定位、互作、疾病相关变异。
+
+**数据库的构成（UniProt 不是单一库）**
+
+  组件          内容                                              典型用途
+  ------------- ------------------------------------------------- -----------------------------
+  UniProtKB     蛋白条目与注释，分 Swiss-Prot 和 TrEMBL           查序列、功能、domain、PTM
+  UniRef        按序列一致性聚类（100% / 90% / 50%）              去冗余、做序列检索的参考集
+  UniParc       所有来源蛋白序列的非冗余归档（含已废弃序列）      追溯历史序列、跨库比对
+  Proteomes     按物种整理的参考蛋白质组                          蛋白组搜库、全蛋白质组分析
+
+**Swiss-Prot 与 TrEMBL：可信度不同，要选对**
+
+-   **Swiss-Prot（reviewed）**：人工审编，来自文献和专家整理，数量少但可信。
+    结构分析和教程里的 AD 蛋白都应使用 reviewed 条目。
+-   **TrEMBL（unreviewed）**：自动注释，数量大，覆盖面广但注释未经人工核实。
+    注释字段不能当作已验证的事实。
+
+**一个条目里该读什么**
+
+-   **Entry name 与 accession**：如 `A4_HUMAN` 与 `P05067`。**分析中记录 accession，不用 entry name**，
+    后者可能随命名更新而改变。
+-   **Sequence 与 isoforms**：每个条目指定一条 canonical sequence，其他 isoform 以 `P05067-2`
+    这样的后缀编号。
+-   **Features**：Signal peptide、Propeptide、Chain、Peptide、Domain、Active site、Binding site、
+    Modified residue 等，每条都带 residue 范围。
+-   **Cross-references**：直接给出 PDB 条目、AlphaFold DB、InterPro 等链接，是进入结构数据库的入口。
+-   **Evidence code**：注释带证据来源（实验、序列相似性推断等），决定它能否被当作结论引用。
+
+**使用时最容易出错的三个地方（均对应本教程后续的 AD 蛋白）**
+
+1.  **Residue 编号以 canonical 序列为准，并不总是文献习惯的编号。**
+    以 MAPT 为例：UniProt canonical（`P10636-1`）长度为 758 aa，而文献中常用的 2N4R tau 是 441 aa
+    （`P10636-8`），两套编号相差很大。APP canonical 为 770 aa，另有更短的 isoform。
+    把位点号照抄到另一套编号上，位置会静默错位。
+2.  **前体（precursor）与成熟蛋白的编号不同。**
+    APOE 条目 317 aa，其中 1–18 是 signal peptide，文献中常用的"成熟蛋白"编号（如 APOE4 的 Arg112、
+    Arg158）把它去掉了。BACE1 条目 501 aa，含 1–21 signal peptide 与 22–45 propeptide。
+    **报 residue 位点时必须写明用的是哪种编号。**
+3.  **一个蛋白可能对应多个 PDB 和多个 chain，且只覆盖条目的一部分。**
+    PDB 结构通常只是某个 domain 或某段序列，用 UniProt cross-reference 得到的 PDB 条目
+    必须核对其序列覆盖区间，再决定能不能用来回答你的问题。
+
+**AD 相关蛋白（本教程后续分析的起点）：**
+
+  Gene    Protein                              UniProt accession   Entry name    Canonical 长度（aa）
+  ------- ------------------------------------ ------------------- ------------- ----------------------
+  APP     Amyloid precursor protein            P05067              A4_HUMAN      770
+  MAPT    Microtubule-associated protein tau   P10636              TAU_HUMAN     758
+  APOE    Apolipoprotein E                     P02649              APOE_HUMAN    317
+  BACE1   Beta-secretase 1                     P56817              BACE1_HUMAN   501
+  PSEN1   Presenilin-1                         P49768              PSN1_HUMAN    467
+
+（以上长度、entry name 和 signal/propeptide 范围已于 2026-12-04 用 UniProt REST API 核对。）
+
+这些 accession 是后续结构分析 pipeline 的起点：先用 accession 取序列与 feature，
+再经 cross-reference 找 PDB 或 AlphaFold 结构，最后把 variant 和 domain 映射到结构上。
 
 ## 2.4 其他重要数据库
 
@@ -240,12 +297,66 @@ END
 -   `HETATM`：Ligands、ions 和其他非标准组分。
 -   `REMARK`：实验及结构相关说明。
 
-一个原子的基本信息可表示为：
+一条 `ATOM` / `HETATM` 记录描述一个原子，核心字段可表示为：
 
-`Atom = (x, y, z, element, residue, chain)`
+`Atom = (chain, residue_number, residue_name, atom_name, element, x, y, z, occupancy, B-factor)`
+
+  字段                           含义与用途
+  ------------------------------ ------------------------------------------------------------------------------
+  `chain`                        所属链（如 A、B）。多链复合体（如 γ-secretase）必须靠它区分
+  `residue_number`               residue 在该链中的序号。`(chain, residue_number)` 唯一确定一个 residue，
+                                 是与 UniProt residue 编号对接的键（注意两套编号可能不同，见 §2.3）
+  `residue_name`                 residue 类型（如 ARG）。只有类型没有序号，无法区分 ARG112 与 ARG158
+  `atom_name`                    原子在 residue 中的**位置角色**（如 N、CA、CB、OG），回答"这是骨架
+                                 还是侧链的哪一个原子"。**只有 `element` 分不出 Cα 与 Cβ**（都是碳），
+                                 而 Cα 是 RMSD 和骨架分析最常用的原子
+  `element`                      **化学元素**（C、N、O、S 等），回答"这是什么元素"。决定质量、
+                                 van der Waals 半径、能否作氢键供体/受体，是几何与物理计算的直接输入
+  `x, y, z`                      三维坐标，单位 Å
+  `occupancy`                    该原子位于这个坐标上的**比例**（0–1）。大多数原子为 1.00；
+                                 存在备选构象（alternate location）时小于 1
+  `B-factor`                     实验结构中该原子**位置的不确定程度**（单位 Å²，越大越松散）。
+                                 **AlphaFold 结构把 pLDDT 存在这一列，方向相反**（见下）
+
+**`occupancy` 和 `B-factor` 是什么？**
+
+晶体或冷冻样品里有数量巨大的分子拷贝，实验得到的是这些拷贝的**平均**电子密度，
+所以一个原子的"坐标"其实是一个平均位置，需要两个数来说明这个平均有多可靠：
+
+-   **`occupancy`**：在所有分子拷贝中，有多大比例的拷贝把这个原子放在这个坐标上。
+    例如某个侧链有两种构象，各占一半，就会写成两条记录（alternate location A 和 B），
+    occupancy 各为 0.50，同一原子各条记录之和不超过 1。
+-   **`B-factor`**（temperature factor，也叫 Debye-Waller factor）：原子围绕平均位置的
+    **位置散布**，既包含热运动，也包含不同拷贝间的静态无序。与原子位移的均方值 ⟨u²⟩ 相关：
+    B = 8π²⟨u²⟩，单位 Å²。数值大，表示这个原子"晃得厉害"或位置没定准。
+    典型表现：蛋白核心和骨架的 B-factor 低，暴露的侧链、loop 和末端的 B-factor 高。
+
+读结构时的三个要点：
+
+1.  **B-factor 是不确定度，不是质量分数，且方向与 pLDDT 相反。**
+    实验结构里 B-factor 越高越不可靠；AlphaFold 文件把 pLDDT（§2.2）放进同一列，
+    **数值越高越可靠**。不看来源直接按"B-factor"着色或过滤，会把可靠区域当成不可靠区域，
+    反之亦然。写脚本批量处理结构时，必须先判断文件来源。
+2.  **不同结构之间的 B-factor 不能直接比较绝对值。** 它受分辨率、精修方式和晶体堆积影响，
+    比较时通常只在同一结构内部看相对高低，或先做归一化。
+3.  **并非所有方法都提供有意义的 occupancy 和 B-factor。**
+    NMR 结构是一组模型的系综，这两列通常是占位值（如 1.00 和 0.00）；
+    Cryo-EM 的 B-factor 含义与分辨率和锐化处理有关，需要看具体条目的说明。
+
+**为什么 `atom_name` 和 `element` 要同时保留？** 两者回答的是不同问题，
+`atom_name` 的前几个字符虽然常含元素信息，但不能可靠地反推出元素：
+`CA` 在氨基酸里是 α 碳（alpha carbon，元素 C），在 `HETATM` 里却可能是钙离子（calcium，元素 Ca）。
+同一个 `atom_name` 字符串，元素不同，物理意义完全不同。早期 PDB 格式没有独立的元素列，
+只能靠解析原子名猜元素，容易出错；现代格式因此单列 `element` 字段。
+反过来，`element` 也不能替代 `atom_name`：一个 residue 里有多个同元素原子，只有
+`atom_name` 才能区分它们。
+
+这是为教学简化的字段集合；完整的 PDB 记录还有 atom serial number、alternate location 标识、
+insertion code、电荷等字段。
 
 Protein Structure Analysis 的关键数据不只是序列，还包括每一个 atom
-在三维空间中的坐标。
+在三维空间中的坐标：RMSD、距离、接触、氢键和表面积都是从原子坐标计算出来的，
+而 `chain` 与 `residue_number` 把这些坐标对回序列和注释。
 
 # Part 3. Computational Structural Analysis（12 分钟）
 
@@ -632,7 +743,7 @@ aggregation。
 2024 年的 time-resolved Cryo-EM 研究进一步揭示 Tau fibril assembly
 的中间结构状态，说明聚集过程不是简单的 monomer 直接转化为成熟 fibril。
 
-### Tau PET ligand
+### Tau PET ligand（Positron Emission Tomography ligand，正电子发射断层成像探针分子）
 
 2024 年 Nature Communications 研究解析了 AD 患者来源 Tau PHF 与 PET
 ligand MK-6240 的复合结构，获得 2.31 Å 分辨率结构，并发现 ligand 与 Tau
