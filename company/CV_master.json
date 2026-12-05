@@ -136,6 +136,11 @@
      "id": "mia_sysadmin",
      "text": "Served as system administrator for the core’s Linux computing environment.",
      "evidence": "用户 2026-12-05 口述（Takeda 岗位）：Miami 是系统管理员"
+    },
+    {
+     "id": "mia_wes",
+     "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR annotation; maftools), including sample-level tuning of cores and memory for batch runs and in-house mutation-burden and similarity statistics.",
+     "evidence": "/home/gao/Utilities/Bioinfo/Cancer_wgs/Miami/Analysis_WES-matched-normal-2020-09-09.md（用户 2019-10-22 起写，2020-09 补充；项目目录 WES_Endometrial_CA_JayWeiss，是 WES 不是 WGS；文档内无宫颈癌/生存分析内容）"
     }
    ]
   },
