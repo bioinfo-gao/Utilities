@@ -113,6 +113,16 @@
      "id": "bio_aws",
      "text": "Performed all analyses on AWS, where the group’s data and analysis software were hosted.",
      "evidence": "用户 2026-12-05 口述（Takeda 岗位）：AWS 是 Biogen 的工作平台，数据和分析软件都在 AWS 上"
+    },
+    {
+     "id": "bio_ot_splice",
+     "text": "Analyst for off-target assessment of small-molecule splice modulators (Huntington’s disease and spinal muscular atrophy programs): more than 300 RNA-seq samples across batches, cell systems and doses; differential splicing vs expression, batch-consistency checks, compound ranking against marketed modulators; presented to chemistry, biology and safety teams.",
+     "evidence": "GitHub bioinfo-gao/Splicing_temp：Zhen_Gao/2022_06-28_ZG_tracker.xlsx、ZG_Presentation/HTT_team/*.pptx（2022-11…2023-03）、20230621/20230914 SMN2 pptx；幻灯片文字已读，未回原始结果表复核。整理见 Biogen_projects_inventory_cn.md（114+192 样本来自幻灯片 RNA-seq Study #1/#2；第 3 批样本数未列）"
+    },
+    {
+     "id": "bio_splice_tools",
+     "text": "Ran and extended an HPC pipeline combining three splicing algorithms (rMATS, LeafCutter, MAJIQ) with a merged result table and filter rules; reconciled differing PSI definitions across tools.",
+     "evidence": "Code-Software/2022-03-02-ZG_verified/*.sh、sub.make_master_table_v2.R；Tools_Pipelines/updated_understanding_of_MAJIQ2023.pptx（2023-06-14 组会）。⚠ 流程原作者归属未确认（pipeline.py 文件名含 mry…DHmod），故写 ran and extended"
     }
    ]
   },
