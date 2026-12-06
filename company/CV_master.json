@@ -109,6 +109,11 @@
           "id": "ath_ops_s",
           "text": "Run production nf-core pipelines (rnaseq, sarek, taxprofiler, mag) and administer the Linux HPC analysis server.",
           "evidence": "Short-form 2026-12-06：缩写自 ath_nfcore + ath_sysadmin，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "ath_wgs_s",
+          "text": "Extensive hands-on whole-genome sequencing (WGS) analysis: genome-editing and vector-integration verification, WGS quality and sample/species-identity assessment.",
+          "evidence": "Short-form 2026-12-06：缩写自 ath_wgs_v7，事实同源。"
         }
       ]
     },

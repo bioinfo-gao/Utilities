@@ -4,26 +4,97 @@
  "font_size": 20,
  "pub_size": 18,
  "compact": true,
- "margin": { "tb": 640, "lr": 900 },
+ "margin": {
+  "tb": 640,
+  "lr": 900
+ },
  "truncate_authors": 5,
  "abbreviate_journal": true,
  "summary_title": "Summary",
  "summary": [
-  ["PhD data scientist, 10+ years", " in pharma (Biogen), cancer-center cores (Sylvester, Nevada) and AI drug discovery; MS in Computer Information Systems."],
-  ["Omics & clinical data: ", "bulk/single-cell RNA-seq, spatial, ATAC/ChIP-seq, WGS/WES, splicing, methylation; IBD and oncology patient cohorts."],
-  ["Statistics & machine learning: ", "survival analysis, method benchmarking, supervised ML (BBB permeability); R packages PathwaySplice, coMethDMR."],
-  ["Validation & reproducibility: ", "written analysis plans, filter-impact audits, independent cross-checks, versioned and archived results."],
-  ["LLM-agent workflows & engineering: ", "Claude Code/Codex agents with hooks and regression tests; Python, R, SQL, Git, AWS, Linux HPC, Nextflow."]
+  [
+   "PhD data scientist, 10+ years",
+   " in pharma (Biogen), cancer-center cores (Sylvester, Nevada) and AI drug discovery."
+  ],
+  [
+   "Omics & clinical data: ",
+   "bulk/single-cell RNA-seq, spatial, ATAC/ChIP-seq, WGS/WES, splicing, patient cohorts."
+  ],
+  [
+   "Statistics & ML: ",
+   "survival analysis, method benchmarking, BBB-permeability ML; PathwaySplice, coMethDMR packages."
+  ],
+  [
+   "Reproducibility: ",
+   "written analysis plans, filter-impact audits, independent cross-checks, archived versions."
+  ],
+  [
+   "LLM agents & engineering: ",
+   "Claude Code/Codex with hooks and tests; Python, R, SQL, Git, AWS, HPC, Nextflow."
+  ]
  ],
  "core_expertise": [],
  "jobs": [
-  { "id": "athenomics", "bullets": ["ath_e2e_s", "ath_agent_s", "ath_splicing_s", "ath_spatial_s", "ath_ops_s"] },
-  { "id": "biogen", "bullets": ["bio_pkpd", "bio_ot_splice_s", "bio_splice_tools_s", "bio_scrnasequest"] },
-  { "id": "miami", "bullets": ["mia_atac_s", "mia_clinical_s", "mia_wes_s", "mia_methods", "mia_partner"] },
-  { "id": "cwru", "bullets": ["cw_bbb_s"] },
-  { "id": "umass", "inline": true, "bullets": ["um_aav"] },
-  { "id": "wustl", "inline": true, "bullets": ["wu_mirna"] },
-  { "id": "nevada", "inline": true, "bullets": ["nv_senescence"] }
+  {
+   "id": "athenomics",
+   "bullets": [
+    "ath_e2e_s",
+    "ath_wgs_s",
+    "ath_agent_s",
+    "ath_splicing_s",
+    "ath_spatial_s",
+    "ath_ops_s"
+   ]
+  },
+  {
+   "id": "biogen",
+   "bullets": [
+    "bio_pkpd",
+    "bio_ot_splice_s",
+    "bio_splice_tools_s",
+    "bio_gt_splicing",
+    "bio_scrnasequest",
+    "bio_hiring"
+   ]
+  },
+  {
+   "id": "miami",
+   "bullets": [
+    "mia_atac_s",
+    "mia_clinical_s",
+    "mia_wes_s",
+    "mia_methods",
+    "mia_partner"
+   ]
+  },
+  {
+   "id": "cwru",
+   "bullets": [
+    "cw_bbb_s",
+    "cw_adme"
+   ]
+  },
+  {
+   "id": "umass",
+   "inline": true,
+   "bullets": [
+    "um_aav"
+   ]
+  },
+  {
+   "id": "wustl",
+   "inline": true,
+   "bullets": [
+    "wu_mirna"
+   ]
+  },
+  {
+   "id": "nevada",
+   "inline": true,
+   "bullets": [
+    "nv_senescence"
+   ]
+  }
  ],
  "selected_publications_title": "Selected Publications",
  "selected_only": true,
@@ -35,7 +106,14 @@
   "scRNASequest_2023",
   "coMethDMR_NAR_2019",
   "PathwaySplice_2018",
-  "Arumov_CancerRes_2021"
+  "Arumov_CancerRes_2021",
+  "Jacobsen_GastroHep_2021",
+  "Stelekati_PNAS_2022",
+  "Gokulan_CellRep_2023",
+  "Gupta_CancerRes_2021",
+  "Dosch_MCT_2021",
+  "Chen_BMCGenomics_2016",
+  "Xie_MolTher_2017"
  ],
  "publications_footer": {
   "text": "Complete publication list (all other papers and abstracts):",
