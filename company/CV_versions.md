@@ -48,3 +48,6 @@
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_20261206_v3.pdf`（2 页，**通用版当前有效版**） | 通用 | 通用 v2 | Scholar 链接改为显示完整网址 `…user=lzzVpQpzfqoC&hl=zh-CN`（可点击且可复制）。v2 保留 |
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_OmicsAI_20261206_v2.pdf`（2 页，**方向 A 当前有效版**） | 方向 A | 方向 A v1 | 同上，完整网址。v1 保留 |
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_PatientDataAI_20261206_v3.pdf`（2 页，**方向 B 当前有效版**） | 方向 B | 方向 B v2 | 同上，完整网址。v2 保留 |
+| 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_20261206_v4.pdf`（**通用版当前有效版**） | 通用 | 通用 v3 | Scholar 网址改为最简形式 `https://scholar.google.com/citations?user=lzzVpQpzfqoC`（去掉 hl=zh-CN）。v3 保留 |
+| 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_OmicsAI_20261206_v3.pdf`（**方向 A 当前有效版**） | 方向 A | 方向 A v2 | 同上 |
+| 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_PatientDataAI_20261206_v4.pdf`（**方向 B 当前有效版**） | 方向 B | 方向 B v3 | 同上 |
