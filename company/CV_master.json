@@ -84,6 +84,31 @@
           "id": "ath_sysadmin",
           "text": "Administer the Linux HPC analysis server (software environments, shared compute and storage, job monitoring) for the analysis service.",
           "evidence": "用户 2026-12-05 口述（Takeda 岗位）：现在 contract 位置是系统管理员"
+        },
+        {
+          "id": "ath_e2e_s",
+          "text": "Lead end-to-end analysis for a sequencing-plus-analysis service: bulk RNA-seq, scRNA-seq, spatial transcriptomics, WGS, differential splicing and metagenomics, delivered as decision-ready reports.",
+          "evidence": "Short-form 2026-12-06：缩写自 ath_e2e，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "ath_agent_s",
+          "text": "Built an LLM-agent analysis environment: expert SOPs written as machine-executable specifications, with rules enforced by tool-call hooks and a 115-case regression suite.",
+          "evidence": "Short-form 2026-12-06：缩写自 ath_agent，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "ath_splicing_s",
+          "text": "Benchmarked five differential-splicing methods against ENCODE knockdown ground truth, with per-method permutation false-positive baselines (0.1%–18.2%).",
+          "evidence": "Short-form 2026-12-06：缩写自 ath_splicing，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "ath_spatial_s",
+          "text": "Visium spatial pilot: independent cross-checks and double-run tests exposed silent defects (uninitialized p-values inflating FDR-significant counts 20–40×; an unseeded random state in Tangram).",
+          "evidence": "Short-form 2026-12-06：缩写自 ath_spatial_pilot，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "ath_ops_s",
+          "text": "Run production nf-core pipelines (rnaseq, sarek, taxprofiler, mag) and administer the Linux HPC analysis server.",
+          "evidence": "Short-form 2026-12-06：缩写自 ath_nfcore + ath_sysadmin，事实同源，未新增事实；证据见原条目。"
         }
       ]
     },
@@ -138,6 +163,16 @@
           "id": "bio_hiring",
           "text": "One of five core interviewers in hiring a new scientist into my group.",
           "evidence": "用户 2026-12-05 口述：全程参与招聘，新员工在自己小组，自己是主要意见的五人之一。仓库旁证：Splicing_temp 的 Interview Criteria and Questions.pdf、interviewed_people.txt、候选人材料目录；SMN2 幻灯片致谢页 TDS 栏列 Zhen Gao 与 Yirui Chen。未核对面试评分表内容"
+        },
+        {
+          "id": "bio_ot_splice_s",
+          "text": "Analyst for off-target assessment of small-molecule splice modulators (Huntington’s disease and spinal muscular atrophy programs): 300+ RNA-seq samples, differential splicing vs expression, compound ranking; presented to chemistry, biology and safety teams.",
+          "evidence": "Short-form 2026-12-06：缩写自 bio_ot_splice，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "bio_splice_tools_s",
+          "text": "Ran and extended an HPC pipeline combining rMATS, LeafCutter and MAJIQ with a merged result table; all analyses performed on AWS.",
+          "evidence": "Short-form 2026-12-06：缩写自 bio_splice_tools + bio_aws，事实同源，未新增事实；证据见原条目。"
         }
       ]
     },
@@ -216,6 +251,21 @@
           "id": "mia_atac",
           "text": "Led ATAC-seq analysis for a regulatory T-cell chromatin-accessibility study (Nature Immunology 2022, second author): inherited the pipeline from a departing colleague and carried out most of the analysis over about 3.5 years, including QC, sample correlation, differential analysis and data delivery.",
           "evidence": "用户 2026-12-06 口述并确认可写 '主导 ATAC-seq 分析'：Aimin Yan 做了约一年半后离开，用户接手约三年半，个人工作量 70% 以上，所以是 Nat Immunol 2022 第二作者（作者行 Moro, Gao, Wang, Yu, Hsiung, Ban, Yan…）。旁证：GitLab AtacSeq 91 次提交全是 Aimin Yan、止于 2018-04；邮件 17e2e188164da217（2020-10 相关矩阵/QC/200 GB 原始数据共享）、17e2e22bf5d59ed7（方法文档 Methods-2020-08-25.docx）。'70%' 是用户陈述，不写进简历正文。QC/相关/差异分析/数据交付取自上述邮件，未逐项复核脚本。"
+        },
+        {
+          "id": "mia_atac_s",
+          "text": "Led ATAC-seq analysis for a regulatory T-cell study (Nature Immunology 2022, second author): took over the pipeline and carried out most of the analysis over about 3.5 years.",
+          "evidence": "Short-form 2026-12-06：缩写自 mia_atac，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "mia_clinical_s",
+          "text": "Clinical research environment (over half of collaborators were physicians): cleaned, harmonized and analyzed patient data – tumor whole-exome sequencing, IBD patient RNA-seq, and survival analysis of TCGA pancreatic and lymphoma cohorts.",
+          "evidence": "Short-form 2026-12-06：缩写自 mia_clinical_v13 + mia_survival_v15 + mia_survival_dlbcl（Short-form 故意不写 DLBCL 病例数：753 与邮件 775 未核对），事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "mia_wes_s",
+          "text": "Built a tumor whole-exome sequencing pipeline (GATK4 Mutect2, ANNOVAR, maftools) delivering annotated mutation tables and oncoplots to investigators.",
+          "evidence": "Short-form 2026-12-06：缩写自 mia_wes_v8，事实同源，未新增事实；证据见原条目。"
         }
       ]
     },
@@ -239,6 +289,11 @@
           "id": "cw_bbb_first",
           "text": "Pioneered a new approach to blood–brain-barrier permeability prediction: all earlier models relied on the physicochemical properties of drugs, whereas this model predicts permeability from drugs’ clinical phenotypes (their biological effects), the first of its kind (Bioinformatics, 2017).",
           "evidence": "用户 2026-12-05 口述：此前所有 BBB 研究都用理化性质预测，我用药物的生物效应，是第一个。论文标题 'Predict Drug Permeability to Blood-Brain-Barrier from Drug Clinical Phenotypes'。'first' 为用户断言，未做文献检索核实；用户 2026-12-05 追加确认：无已知反例，多年研究、审稿人对首创性无异议，方法的新颖性体现在论文标题（Drug Clinical Phenotypes），并因此发表于 Bioinformatics；用户 2026-12-05 再次确认正文 “first/all earlier models relied on physicochemical…” 准确（标签不用 pioneer，用 Early explorer）"
+        },
+        {
+          "id": "cw_bbb_s",
+          "text": "First model to predict blood–brain-barrier permeability from drugs’ clinical phenotypes (biological effects) rather than physicochemical properties (Bioinformatics, 2017, first author).",
+          "evidence": "Short-form 2026-12-06：缩写自 cw_bbb_first，事实同源，未新增事实；证据见原条目。"
         }
       ]
     },

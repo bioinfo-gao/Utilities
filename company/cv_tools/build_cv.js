@@ -2,7 +2,7 @@
 // master = verified facts (SSOT); version = per-job selection + tailored wording. Layout mirrors the user's original CV.
 const fs = require('fs');
 const { Document, Packer, Paragraph, TextRun, AlignmentType, BorderStyle, Footer,
-        LevelFormat, TabStopType, Table, TableRow, TableCell, WidthType } = require('docx');
+        LevelFormat, TabStopType, Table, TableRow, TableCell, WidthType, ExternalHyperlink } = require('docx');
 
 const [masterPath, versionPath, outPath] = process.argv.slice(2);
 if (!outPath) { console.error('usage: node build_cv.js <CV_master.json> <version.json> <out.docx>'); process.exit(2); }
@@ -61,11 +61,13 @@ kids.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 
 kids.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 100 },
   children: [r(`E-mail: ${M.contact.email}     Phone: ${M.contact.phone}`)] }));
 
-kids.push(section('Summary'));
+kids.push(section(V.summary_title || 'Summary'));
 V.summary.forEach(t => kids.push(Array.isArray(t) ? bullet([r(t[0], { bold: true }), r(t[1])]) : bullet([r(t)]))); // [label, text] -> bold label
 
-kids.push(section('Core Expertise'));
-V.core_expertise.forEach(([h, t]) => kids.push(bullet([r(h, { bold: true }), r(t)])));
+if (V.core_expertise && V.core_expertise.length) {   // optional: omit (or [] ) to merge Core Expertise into Summary
+  kids.push(section('Core Expertise'));
+  V.core_expertise.forEach(([h, t]) => kids.push(bullet([r(h, { bold: true }), r(t)])));
+}
 
 kids.push(section('Education'));
 M.education.forEach(e => kids.push(new Paragraph({ spacing: { after: 20 }, tabStops: TAB,
@@ -74,6 +76,12 @@ M.education.forEach(e => kids.push(new Paragraph({ spacing: { after: 20 }, tabSt
 kids.push(section('Work Experience'));
 V.jobs.forEach(vj => {
   const j = need(jobById, vj.id, 'job');
+  if (vj.inline) {   // one-paragraph job: dates<TAB>title, org — first bullet (older/short roles)
+    const bm = Object.fromEntries(j.bullets.map(b => [b.id, b.text]));
+    kids.push(new Paragraph({ spacing: { before: 60, after: 20 }, tabStops: TAB, keepLines: true,
+      children: [r(j.dates), r('\t'), r(j.title + ', ', { bold: true }), r(j.org, { italics: true }), r(' – ' + vj.bullets.map(b => need(bm, b, `bullet in ${j.id}`)).join(' '))] }));
+    return;
+  }
   kids.push(...job(j, vj.page_break_before));
   const bmap = Object.fromEntries(j.bullets.map(b => [b.id, b.text]));
   vj.bullets.forEach(bid => kids.push(bullet([r(need(bmap, bid, `bullet in ${j.id}`))])));
@@ -84,10 +92,16 @@ const sel = V.selected_publications.map(id => need(pubById, id, 'publication'));
 const selSet = new Set(V.selected_publications);
 kids.push(section(V.selected_publications_title || 'Selected Publications'));
 sel.forEach(p => kids.push(pub(p)));
-const rest = M.publications.filter(p => !selSet.has(p.id));
+const rest = V.selected_only ? [] : M.publications.filter(p => !selSet.has(p.id));
+if (V.publications_footer) kids.push(new Paragraph({ spacing: { before: 40, after: 20 }, children: [rp(V.publications_footer.text + ' '),
+  new ExternalHyperlink({ link: V.publications_footer.url, children: [rp(V.publications_footer.label || V.publications_footer.url, { color: '0000EE', underline: {} })] })] }));
 if (rest.length) { if (!V.single_pub_list) kids.push(section('Additional Publications')); rest.forEach(p => kids.push(pub(p))); }
 
 kids.push(section('Reviewer for Academic Journals'));
+if (V.reviewer_inline) {
+  kids.push(new Paragraph({ spacing: { after: 20 }, children: [rp(M.reviewer_journals.map(j => V.abbreviate_journal ? j.replace(/^Journal of /, 'J. ') : j).join('; ') + '.')] }));
+}
+else {
 const NC = V.reviewer_columns || 2;
 const J = M.reviewer_journals.map(j => V.abbreviate_journal ? j.replace(/^Journal of /, 'J. ') : j);
 const per = Math.ceil(J.length / NC);
@@ -104,6 +118,7 @@ const cell = (t, w) => new TableCell({ width: { size: w, type: WidthType.DXA }, 
 kids.push(new Table({ width: { size: COLWS.reduce((a, b) => a + b, 0), type: WidthType.DXA }, columnWidths: COLWS,
   borders: { ...noB, insideHorizontal: NB, insideVertical: NB },
   rows: Array.from({ length: per }, (_, i) => new TableRow({ children: Array.from({ length: NC }, (_, c) => cell(J[i + c * per], COLWS[c])) })) }));
+}
 
 const doc = new Document({
   creator: M.name.replace(/, PhD$/, ''),
