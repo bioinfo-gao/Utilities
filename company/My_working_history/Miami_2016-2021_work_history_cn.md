@@ -141,7 +141,7 @@ CV_master 已列 12 个审稿期刊，与此一致。
 
 ## 5. 与 CV 的差异和注意点
 
-1. **DLBCL 样本数**：Takeda v8 CV 写 753 例；邮件原文是 "775 DLBCL cases"（2019-10-11 Artie 的请求）。数字需要核对原始数据后统一，**在核对前简历里两个数字不能并存**。
+1. **DLBCL 样本数**：Takeda v8 CV 写 753 例；邮件原文是 "775 DLBCL cases"（2019-10-11 Artie 的请求）。**你 2026-12-06 解释**：临床数据常有重复和缺失，775 是申请时的数字、753 是清洗后进入分析的数字（用户说明，我没回原始表核对 753 的口径）。简历可写 "700+ patients"（两者都成立）；Short form 已采用（母版条目 `mia_survival_dlbcl_s2`）。
 2. CV 中的 "IBD 病人 RNA-seq 含 SARS-CoV-2 入口基因" 与邮件吻合；"COVID-19 病人队列" 无证据（已在 v13 删除）。
 3. 邮件里 Judith 明确说队列 #2 "the RNA seq is from UM analysis done by Gao and James"——可作为你在 IBD 稿中分析角色的直接证据。
 4. Moro 稿（Nat Immunol 2022）与 PNAS 2022（Stelekati 等，miR-29a）里你是作者之一，Scholar 引用 40 与 32；你在 Moro 稿作者行第二位。

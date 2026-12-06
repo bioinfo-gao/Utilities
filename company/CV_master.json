@@ -281,6 +281,11 @@
           "id": "mia_ibd_s",
           "text": "IBD patient-cohort RNA-seq (CD11b-enriched intestinal cells): sample-level QC with PCA and clustering to resolve tissue-type labels and duplicate samples; ACE2/TMPRSS2 expression by tissue and inflammation (Inflammatory Bowel Diseases, 2020).",
           "evidence": "邮件 17e2e1331d5a305b（2020-03/10，Judith Pignac-Kobinger 与你的往来：5 个 NA 样本归类、重复样本 73/504/98、回肠 vs 结肠 ACE2/TMPRSS2、炎症分层；'RNA-seq is from UM analysis done by Gao and James'）。按用药分层在邮件里只是请求（'still waiting'），故不写。"
+        },
+        {
+          "id": "mia_survival_dlbcl_s2",
+          "text": "Survival analysis of a diffuse large B-cell lymphoma cohort (700+ patients; overall survival with censoring): expression-quartile stratification within genomic risk groups, re-modeled on reviewer request; published in Cancer Research (2021).",
+          "evidence": "缩写自 mia_survival_dlbcl。'700+' 同时覆盖两个来源数字：邮件 17e2e3e1d8977837（Artie 2019-10-11 申请）写 775 cases；Takeda v15 写 753 patients。用户 2026-12-06 解释：临床数据经常有重复和缺失，故申请数与实际入分析数不同（775 为申请时数字，753 为清洗后，属用户说明；我没有回到原始表核对 753 的口径）。写 700+ 对两者都成立。"
         }
       ]
     },

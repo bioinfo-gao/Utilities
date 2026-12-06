@@ -42,7 +42,7 @@
 | :---: | :--- | :---: |
 | 1 | **凭据暴露**：旧 GitHub 公开仓库有疑似 SSH 私钥和"set the github password"文件（`RNA-seq-Manuel_Picon_Ruiz`、`UMMS-projects`），我没读内容 | 旧 GitHub 文档 §4 |
 | 2 | 邮箱里有第三方明文密码（Schatz 的 EGA 数据账号）和 `.smbcredentials`、`fstab` 转发件；是否需要处理由你定 | Miami 文档开头 |
-| 3 | DLBCL 病例数：简历 Takeda v8 写 753，邮件原文 775 | Miami 文档 §5 |
+| 3 | ~~DLBCL 病例数 753 vs 775~~ 已了结：临床数据有重复和缺失，申请数 775 与分析数 753 不同；简历写 700+ | Miami 文档 §5 |
 | 4 | `MEME-Motif-Analysis` 归属 David 项目是推断 | 旧 GitHub 文档 §1 |
 | 5 | GitLab 令牌用完请 Revoke（含对话里贴过的那个）；`AtacSeq` 的作者归属已核对为 Aimin Yan | 当前 GitHub/GitLab 文档 §1 |
 | 6 | Miami 的 60 封未读转发件是否需要逐封读（耗时较大） | Miami 文档 §8 |
