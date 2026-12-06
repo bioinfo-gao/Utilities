@@ -1,0 +1,109 @@
+{
+ "_readme": "Takeda v12：v11 + 摘要去掉 (TCGA pancreatic cancer cohort) 括号；Miami 生存条目改用 mia_survival_v12（写明公共 TCGA 数据）。",
+ "headline": "Data Scientist  |  Clinical & Patient-Level Biomarker Data  |  Machine Learning & Generative AI",
+ "summary": [
+  "PhD data scientist with 10+ years of translational analytics, including 7+ years inside hospital-based cancer centers (Nevada Cancer Institute; Sylvester Comprehensive Cancer Center) and in pharma (Biogen Translational Data Science); MS in Computer Information Systems. HIPAA-trained, with periodic recertification.",
+  "Clinical research partner: more than half of my collaborators were physicians or clinical investigators. Extensive experience cleaning, harmonizing and analyzing heterogeneous real-world patient data (tumor sequencing, IBD and COVID-19 cohorts), including hands-on patient survival analysis and tumor sequencing pipelines for clinical cancer cohorts; extensive hands-on whole-genome (WGS) and whole-exome (WES) sequencing analysis experience.",
+  "Machine learning pioneer in drug–CNS modeling: first to predict blood–brain-barrier permeability from drugs’ clinical phenotypes (biological effects) instead of physicochemical properties (Bioinformatics, 2017), with rigorous model-performance evaluation; also statistical methods and R packages for splicing and methylation (PathwaySplice, coMethDMR); working knowledge of mixed-effects, Bayesian and causal-inference methods.",
+  "Traceable, reproducible analysis: every analysis starts from a reviewable decision table with a filter-impact audit, independent cross-checks and determinism tests; analyses run on AWS (Biogen) and Linux HPC, with SQL, Python, R and Git.",
+  "Advanced user and builder of LLM agents (Claude Code, Codex, Gemini): expert SOPs turned into machine-executable specifications, with rules enforced by hooks and a regression test suite. Experienced in multi-disciplinary teams and in mentoring new staff. Based in Boston, MA; available on-site."
+ ],
+ "core_expertise": [
+  [
+   "Clinical & patient-level data: ",
+   "cleaning, harmonization and analysis of heterogeneous clinical data from tumor exome sequencing, IBD and COVID-19 patient cohorts; patient survival (time-to-event) analysis; HIPAA-trained clinical-research environment; collaboration with clinicians."
+  ],
+  [
+   "Omics & biomarker data: ",
+   "bulk and single-cell RNA-seq, spatial transcriptomics, extensive WGS and WES analysis, differential splicing, methylation, proteomics and multi-omics integration; PK/PD and on/off-target assessment (neurodegeneration); gene therapy (AAV/CRISPR)."
+  ],
+  [
+   "Statistics & machine learning: ",
+   "supervised ML for drug properties (first phenotype-based BBB permeability model; ADME) with rigorous performance evaluation; method benchmarking against ground truth, permutation false-positive baselines, swapped-role negative controls; working knowledge of mixed-effects, Bayesian and causal-inference methods."
+  ],
+  [
+   "Validation & traceability: ",
+   "decision tables (question → evidence unit → filters → metrics → permitted conclusions), filter-impact audits, independent cross-method checks, double-run determinism tests, executable assertions for known silent failures, versioned and archived results."
+  ],
+  [
+   "LLM agents & generative AI workflows: ",
+   "Claude Code, Codex and Gemini agents driven by assay-level specifications; tool-call hooks enforcing analysis and reporting rules, backed by a 115-case regression suite."
+  ],
+  [
+   "Engineering: ",
+   "Python, R, SQL, Git; AWS; Linux HPC administration; Nextflow/nf-core."
+  ]
+ ],
+ "jobs": [
+  {
+   "id": "athenomics",
+   "bullets": [
+    "ath_e2e",
+    "ath_wgs_v7",
+    "ath_decision_table",
+    "ath_agent",
+    "ath_spatial_pilot",
+    "ath_splicing",
+    "ath_nfcore",
+    "ath_sysadmin"
+   ]
+  },
+  {
+   "id": "biogen",
+   "bullets": [
+    "bio_pkpd",
+    "bio_ot_splice",
+    "bio_splice_tools",
+    "bio_gt_splicing",
+    "bio_aws",
+    "bio_scrnasequest",
+    "bio_hiring"
+   ]
+  },
+  {
+   "id": "miami",
+   "bullets": [
+    "mia_clinical",
+    "mia_wes_v8",
+    "mia_survival_v12",
+    "mia_survival_dlbcl",
+    "mia_methods",
+    "mia_sysadmin"
+   ]
+  },
+  {
+   "id": "cwru",
+   "bullets": [
+    "cw_bbb_first"
+   ]
+  },
+  {
+   "id": "umass",
+   "bullets": [
+    "um_aav"
+   ]
+  },
+  {
+   "id": "wustl",
+   "bullets": [
+    "wu_mirna"
+   ]
+  },
+  {
+   "id": "nevada",
+   "bullets": [
+    "nv_senescence"
+   ]
+  }
+ ],
+ "selected_publications_title": "Selected Publications (most relevant to this role)",
+ "selected_publications": [
+  "Burgueno_IBD_2020",
+  "Jacobsen_GastroHep_2021",
+  "Moro_NatImmunol_2022",
+  "BBB_Bioinformatics_2017",
+  "PathwaySplice_2018",
+  "coMethDMR_NAR_2019",
+  "scRNASequest_2023"
+ ]
+}

@@ -9,29 +9,45 @@ if (!outPath) { console.error('usage: node build_cv.js <CV_master.json> <version
 const M = JSON.parse(fs.readFileSync(masterPath, 'utf8'));
 const V = JSON.parse(fs.readFileSync(versionPath, 'utf8'));
 
-const FONT = 'Times New Roman', SZ = 21; // 10.5 pt
+const FONT = 'Times New Roman', SZ = V.font_size || 21; // 10.5 pt unless the version file sets font_size (half-points)
 const r = (text, o = {}) => new TextRun({ text, font: FONT, size: SZ, ...o });
-function authorRuns(s) {               // bold the user's own name inside author strings
+function authorRuns(s, rf = r) {               // bold the user's own name inside author strings
   const out = []; const re = /(Zhen Gao|Gao, Zhen)/g; let last = 0, m;
   while ((m = re.exec(s))) {
-    if (m.index > last) out.push(r(s.slice(last, m.index)));
-    out.push(r(m[0], { bold: true })); last = m.index + m[0].length;
+    if (m.index > last) out.push(rf(s.slice(last, m.index)));
+    out.push(rf(m[0], { bold: true })); last = m.index + m[0].length;
   }
-  if (last < s.length) out.push(r(s.slice(last)));
+  if (last < s.length) out.push(rf(s.slice(last)));
   return out;
 }
-const section = (t) => new Paragraph({ keepNext: true, spacing: { before: 160, after: 80 },
+const section = (t) => new Paragraph({ keepNext: true, spacing: { before: V.compact ? 110 : 160, after: V.compact ? 50 : 80 },
   border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: '000000', space: 1 } },
   children: [new TextRun({ text: t, font: FONT, size: 22, bold: true })] });
-const bullet = (children) => new Paragraph({ numbering: { reference: 'b', level: 0 }, spacing: { after: 30 }, children });
+const bullet = (children) => new Paragraph({ numbering: { reference: 'b', level: 0 }, spacing: { after: V.compact ? 15 : 30 }, children });
 const TAB = [{ type: TabStopType.LEFT, position: 1700 }];
 const job = (j, pb) => [
   new Paragraph({ keepNext: true, pageBreakBefore: !!pb, spacing: { before: 120, after: 0 }, tabStops: TAB,
     children: [r(j.dates), r('\t'), r(j.title, { bold: true })] }),
   new Paragraph({ keepNext: true, spacing: { after: 40 }, tabStops: TAB, children: [r(j.org, { italics: true })] }),
 ];
-const pub = (p) => new Paragraph({ spacing: { after: 70 },
-  children: [...authorRuns(p.authors), r(' ' + p.title + ' '), r(p.venue, { italics: true })] });
+const PUBSZ = V.pub_size || SZ; // optional smaller font for publication lists (set in the version file)
+const rp = (text, o = {}) => new TextRun({ text, font: FONT, size: PUBSZ, ...o });
+// optional (version file: truncate_authors = N): keep first 3 authors and the user's own name; lists of <= N authors untouched
+function shortAuthors(a, N) {
+  if (!N || a.includes('…')) return a;
+  const m = a.match(/^(.*?)(\s*\(\d{4}\)[.,]?\s*)$/); const body = m ? m[1] : a, tail = m ? m[2] : '';
+  const semi = body.includes(';');
+  const names = (semi ? body.split(/;\s*/) : body.split(/,\s*(?:and\s+)?|\s+and\s+/)).map(x => x.trim()).filter(Boolean);
+  if (names.length <= N) return a;
+  const gi = names.findIndex(x => /^(Zhen Gao|Gao, Zhen)$/.test(x));
+  const sep = semi ? '; ' : ', ';
+  const out = names.slice(0, 3);
+  if (gi >= 3) { out.push('…', names[gi]); if (gi < names.length - 1) out.push('…'); }
+  else out.push('…');
+  return out.join(sep) + tail;
+}
+const pub = (p) => new Paragraph({ spacing: { after: V.pub_size ? 20 : 70 },
+  children: [...authorRuns(shortAuthors(p.authors, V.truncate_authors), rp), rp(' ' + p.title + ' '), rp(p.venue, { italics: true })] });
 
 // ---- lookups with hard failure on unknown ids (a typo must not silently drop content) ----
 const jobById = Object.fromEntries(M.jobs.map(j => [j.id, j]));
@@ -46,7 +62,7 @@ kids.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 100
   children: [r(`E-mail: ${M.contact.email}     Phone: ${M.contact.phone}`)] }));
 
 kids.push(section('Summary'));
-V.summary.forEach(t => kids.push(bullet([r(t)])));
+V.summary.forEach(t => kids.push(Array.isArray(t) ? bullet([r(t[0], { bold: true }), r(t[1])]) : bullet([r(t)]))); // [label, text] -> bold label
 
 kids.push(section('Core Expertise'));
 V.core_expertise.forEach(([h, t]) => kids.push(bullet([r(h, { bold: true }), r(t)])));
@@ -69,17 +85,25 @@ const selSet = new Set(V.selected_publications);
 kids.push(section(V.selected_publications_title || 'Selected Publications'));
 sel.forEach(p => kids.push(pub(p)));
 const rest = M.publications.filter(p => !selSet.has(p.id));
-if (rest.length) { kids.push(section('Additional Publications')); rest.forEach(p => kids.push(pub(p))); }
+if (rest.length) { if (!V.single_pub_list) kids.push(section('Additional Publications')); rest.forEach(p => kids.push(pub(p))); }
 
 kids.push(section('Reviewer for Academic Journals'));
-const J = M.reviewer_journals, half = Math.ceil(J.length / 2), COLW = 5020;
+const NC = V.reviewer_columns || 2;
+const J = M.reviewer_journals.map(j => V.abbreviate_journal ? j.replace(/^Journal of /, 'J. ') : j);
+const per = Math.ceil(J.length / NC);
+const TOTW = 12240 - 2 * ((V.margin && V.margin.lr) || 1100);
+// column widths proportional to the longest name in each column (+ bullet indent), so names wrap as little as possible
+const colMax = Array.from({ length: NC }, (_, c) => Math.max(...J.slice(c * per, (c + 1) * per).map(x => x.length + 4)));
+const sumMax = colMax.reduce((a, b) => a + b, 0);
+const COLWS = V.reviewer_columns ? colMax.map(m => Math.floor(TOTW * m / sumMax)) : Array(NC).fill(Math.floor(TOTW / NC));
 const NB = { style: BorderStyle.NONE, size: 0, color: 'FFFFFF' };
 const noB = { top: NB, bottom: NB, left: NB, right: NB };
-const cell = (t) => new TableCell({ width: { size: COLW, type: WidthType.DXA }, borders: noB,
-  children: t ? [bullet([r(t)])] : [new Paragraph('')] });
-kids.push(new Table({ width: { size: COLW * 2, type: WidthType.DXA }, columnWidths: [COLW, COLW],
+const cell = (t, w) => new TableCell({ width: { size: w, type: WidthType.DXA }, borders: noB,
+  margins: V.reviewer_columns ? { top: 0, bottom: 0, left: 30, right: 30 } : undefined,
+  children: t ? [bullet([rp(t)])] : [new Paragraph('')] });
+kids.push(new Table({ width: { size: COLWS.reduce((a, b) => a + b, 0), type: WidthType.DXA }, columnWidths: COLWS,
   borders: { ...noB, insideHorizontal: NB, insideVertical: NB },
-  rows: Array.from({ length: half }, (_, i) => new TableRow({ children: [cell(J[i]), cell(J[i + half])] })) }));
+  rows: Array.from({ length: per }, (_, i) => new TableRow({ children: Array.from({ length: NC }, (_, c) => cell(J[i + c * per], COLWS[c])) })) }));
 
 const doc = new Document({
   creator: M.name.replace(/, PhD$/, ''),
@@ -87,7 +111,7 @@ const doc = new Document({
   numbering: { config: [{ reference: 'b', levels: [{ level: 0, format: LevelFormat.BULLET, text: '•',
     alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 360, hanging: 240 } } } }] }] },
   sections: [{
-    properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 1000, bottom: 1000, left: 1100, right: 1100 } } },
+    properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: (V.margin && V.margin.tb) || 1000, bottom: (V.margin && V.margin.tb) || 1000, left: (V.margin && V.margin.lr) || 1100, right: (V.margin && V.margin.lr) || 1100 } } },
     footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER,
       children: [new TextRun({ text: `${M.name}  |  ${M.contact.email}  |  ${M.contact.phone}`, font: FONT, size: 18 })] })] }) },
     children: kids,

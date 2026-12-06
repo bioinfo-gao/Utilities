@@ -46,6 +46,11 @@
      "evidence": "用户 1205 明确表示『应写成有丰富 WGS、WES 工作经验，这 100% 是真话』（取代 ath_wgs 的『至少 5 个』措辞，因其不像正常 CV）。支撑：本机 9 个 WGS 命名项目目录（见 ath_wgs 的 evidence）；Miami 时期 WES 流程与邮件见 mia_wes_v5。"
     },
     {
+     "id": "ath_wgs_v14",
+     "text": "Extensive hands-on whole-genome sequencing (WGS) experience across many projects: genome-editing and vector-integration verification, WGS quality and sample/species-identity assessment, each with a written analysis plan and archived prior versions.",
+     "evidence": "用户 1205 明确表示『应写成有丰富 WGS、WES 工作经验，这 100% 是真话』（取代 ath_wgs 的『至少 5 个』措辞，因其不像正常 CV）。支撑：本机 9 个 WGS 命名项目目录（见 ath_wgs 的 evidence）；Miami 时期 WES 流程与邮件见 mia_wes_v5。（v14：去掉 decision table 术语）"
+    },
+    {
      "id": "ath_agent",
      "text": "Built an LLM-agent analysis environment in which each assay’s expert SOP is written as a specification the agent loads before working: approved analysis flow, non-default parameters, known failure modes and executable self-audit assertions. Critical rules are enforced by tool-call hooks backed by a 115-case regression suite.",
      "evidence": "~/.claude/skills/；~/.claude/hooks/ 四套测试共 115 条（2026-10-27 实测）"
@@ -54,6 +59,11 @@
      "id": "ath_decision_table",
      "text": "Every formal analysis starts from a reviewable decision table (question → evidence unit → filters → metrics → permitted conclusions) with a filter-impact audit, mirroring an expert-signed agent specification.",
      "evidence": "Agent_Assets/instructions/SHARED_AGENT_RULES.md §2A"
+    },
+    {
+     "id": "ath_decision_table_v14",
+     "text": "Every formal analysis starts from a written analysis plan (question, evidence, filters, supportable conclusions), and each filter’s effect on the data is audited before results are reported.",
+     "evidence": "Agent_Assets/instructions/SHARED_AGENT_RULES.md §2A（v14：去掉箭头式术语，改成普通 CV 表述，事实同 ath_decision_table）"
     },
     {
      "id": "ath_spatial_pilot",
@@ -116,13 +126,18 @@
     },
     {
      "id": "bio_ot_splice",
-     "text": "Analyst for off-target assessment of small-molecule splice modulators (Huntington’s disease and spinal muscular atrophy programs): more than 300 RNA-seq samples across batches, cell systems and doses; differential splicing vs expression, batch-consistency checks, compound ranking against marketed modulators; presented to chemistry, biology and safety teams.",
+     "text": "Analyst for off-target assessment of small-molecule splice modulators (Huntington’s disease and spinal muscular atrophy programs): 300+ RNA-seq samples across batches, cell systems and doses; differential splicing vs expression, batch-consistency checks and compound ranking; presented to chemistry, biology and safety teams.",
      "evidence": "GitHub bioinfo-gao/Splicing_temp：Zhen_Gao/2022_06-28_ZG_tracker.xlsx、ZG_Presentation/HTT_team/*.pptx（2022-11…2023-03）、20230621/20230914 SMN2 pptx；幻灯片文字已读，未回原始结果表复核。整理见 Biogen_projects_inventory_cn.md（114+192 样本来自幻灯片 RNA-seq Study #1/#2；第 3 批样本数未列）"
     },
     {
      "id": "bio_splice_tools",
      "text": "Ran and extended an HPC pipeline combining three splicing algorithms (rMATS, LeafCutter, MAJIQ) with a merged result table and filter rules; reconciled differing PSI definitions across tools.",
      "evidence": "Code-Software/2022-03-02-ZG_verified/*.sh、sub.make_master_table_v2.R；Tools_Pipelines/updated_understanding_of_MAJIQ2023.pptx（2023-06-14 组会）。⚠ 流程原作者归属未确认（pipeline.py 文件名含 mry…DHmod），故写 ran and extended"
+    },
+    {
+     "id": "bio_hiring",
+     "text": "One of five core interviewers in hiring a new scientist into my group.",
+     "evidence": "用户 2026-12-05 口述：全程参与招聘，新员工在自己小组，自己是主要意见的五人之一。仓库旁证：Splicing_temp 的 Interview Criteria and Questions.pdf、interviewed_people.txt、候选人材料目录；SMN2 幻灯片致谢页 TDS 栏列 Zhen Gao 与 Yirui Chen。未核对面试评分表内容"
     }
    ]
   },
@@ -153,6 +168,11 @@
      "evidence": "用户 2026-12-05 口述（Takeda 岗位）：半数以上合作者是临床医生/临床科研；整理清洗不统一的临床数据经验很多；接触癌症 WGS、IBD、COVID 病人数据"
     },
     {
+     "id": "mia_clinical_v13",
+     "text": "Worked inside a clinical research environment: more than half of collaborators were physicians or clinical investigators; cleaned, harmonized and analyzed heterogeneous real-world clinical data from patient cohorts (tumor whole-exome sequencing, IBD patient RNA-seq including SARS-CoV-2 entry-gene expression).",
+     "evidence": "邮件核对 2026-12-05：IBD 病人 RNA-seq（17e2e1331d5a305b、17e289c19d116d05；Burgueno 2020 IBD 论文 ACE2/TMPRSS2）；肿瘤 WES（17e2de9e29f56448 等）。未找到 COVID-19 病人数据的邮件证据，故去掉 COVID-19 队列；Miami 邮件中的癌症数据是 WES 不是 WGS。原口述见 mia_clinical"
+    },
+    {
      "id": "mia_sysadmin",
      "text": "Served as system administrator for the core’s Linux computing environment.",
      "evidence": "用户 2026-12-05 口述（Takeda 岗位）：Miami 是系统管理员"
@@ -176,6 +196,16 @@
      "id": "mia_survival",
      "text": "Survival (time-to-event) analysis of a TCGA pancreatic adenocarcinoma cohort (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
      "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。"
+    },
+    {
+     "id": "mia_survival_v12",
+     "text": "Survival (time-to-event) analysis of public TCGA pancreatic adenocarcinoma data (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
+     "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。（v12：明确为公共数据，用户 2026-12-05 指出 TCGA 是公共数据）"
+    },
+    {
+     "id": "mia_survival_v15",
+     "text": "Survival analysis of public TCGA pancreatic adenocarcinoma data (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
+     "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。（v12：明确为公共数据，用户 2026-12-05 指出 TCGA 是公共数据）（v15：去掉 time-to-event，用户要求）"
     },
     {
      "id": "mia_survival_dlbcl",
@@ -203,7 +233,7 @@
     {
      "id": "cw_bbb_first",
      "text": "Pioneered a new approach to blood–brain-barrier permeability prediction: all earlier models relied on the physicochemical properties of drugs, whereas this model predicts permeability from drugs’ clinical phenotypes (their biological effects), the first of its kind (Bioinformatics, 2017).",
-     "evidence": "用户 2026-12-05 口述：此前所有 BBB 研究都用理化性质预测，我用药物的生物效应，是第一个。论文标题 'Predict Drug Permeability to Blood-Brain-Barrier from Drug Clinical Phenotypes'。'first' 为用户断言，未做文献检索核实；用户 2026-12-05 追加确认：无已知反例，多年研究、审稿人对首创性无异议，方法的新颖性体现在论文标题（Drug Clinical Phenotypes），并因此发表于 Bioinformatics"
+     "evidence": "用户 2026-12-05 口述：此前所有 BBB 研究都用理化性质预测，我用药物的生物效应，是第一个。论文标题 'Predict Drug Permeability to Blood-Brain-Barrier from Drug Clinical Phenotypes'。'first' 为用户断言，未做文献检索核实；用户 2026-12-05 追加确认：无已知反例，多年研究、审稿人对首创性无异议，方法的新颖性体现在论文标题（Drug Clinical Phenotypes），并因此发表于 Bioinformatics；用户 2026-12-05 再次确认正文 “first/all earlier models relied on physicochemical…” 准确（标签不用 pioneer，用 Early explorer）"
     }
    ]
   },
