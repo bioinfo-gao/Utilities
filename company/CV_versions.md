@@ -51,3 +51,4 @@
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_20261206_v4.pdf`（**通用版当前有效版**） | 通用 | 通用 v3 | Scholar 网址改为最简形式 `https://scholar.google.com/citations?user=lzzVpQpzfqoC`（去掉 hl=zh-CN）。v3 保留 |
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_OmicsAI_20261206_v3.pdf`（**方向 A 当前有效版**） | 方向 A | 方向 A v2 | 同上 |
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_PatientDataAI_20261206_v4.pdf`（**方向 B 当前有效版**） | 方向 B | 方向 B v3 | 同上 |
+| 2026-12-06 | **Short form 定稿清理**（用户指示：微小修改不改版本号） | — | — | `CV/Short_form/` 只保留 3 份、已去掉版本后缀：`CV_Zhen_Gao_ShortForm_20261206.pdf`（通用）、`…_OmicsAI_20261206.pdf`（方向 A）、`…_PatientDataAI_20261206.pdf`（方向 B）；即原 v4 / v3 / v4 的内容。其余旧 PDF 已删（均可从 git 提交 `84f8c1b`、`3873615` 等取回）。上面各行里的 v1–v4 名称现已不存在。以后微小修改直接覆盖同名文件，不加版本号 |
