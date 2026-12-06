@@ -1,0 +1,123 @@
+{
+ "_readme": "Short form 方向版 B v2：淋巴瘤生存条目改为 mia_survival_dlbcl_s2（700+ patients）。其余同 v1。 | 新版：Scholar 链接显示完整网址（便于复制）。",
+ "headline": "Data Scientist  |  Patient Data Science with AI  |  Clinical Cohorts, Biomarkers & Machine Learning",
+ "font_size": 20,
+ "pub_size": 18,
+ "compact": true,
+ "margin": {
+  "tb": 640,
+  "lr": 900
+ },
+ "truncate_authors": 5,
+ "abbreviate_journal": true,
+ "summary_title": "Summary",
+ "summary": [
+  [
+   "PhD data scientist, 10+ years",
+   " in pharma (Biogen) and hospital-based cancer centers (Sylvester, Nevada); HIPAA-trained."
+  ],
+  [
+   "Patient data: ",
+   "IBD and oncology cohorts, tumor sequencing (WES/WGS) and survival analysis, with physician collaborators."
+  ],
+  [
+   "Machine learning & statistics: ",
+   "BBB-permeability models from clinical phenotypes, drug ADME, method benchmarking."
+  ],
+  [
+   "AI workflows: ",
+   "Claude Code/Codex agents with hooks and regression tests; written plans and filter-impact audits."
+  ],
+  [
+   "Engineering: ",
+   "Python, R, SQL, Git, AWS, Linux HPC; cleaning and harmonization of heterogeneous clinical data."
+  ]
+ ],
+ "core_expertise": [],
+ "jobs": [
+  {
+   "id": "athenomics",
+   "bullets": [
+    "ath_e2e_s",
+    "ath_wgs_s",
+    "ath_agent_s",
+    "ath_spatial_s",
+    "ath_ops_s"
+   ]
+  },
+  {
+   "id": "biogen",
+   "bullets": [
+    "bio_pkpd",
+    "bio_ot_splice_s",
+    "bio_scrnasequest",
+    "bio_hiring"
+   ]
+  },
+  {
+   "id": "miami",
+   "bullets": [
+    "mia_clinical_s",
+    "mia_ibd_s",
+    "mia_survival_v15",
+    "mia_survival_dlbcl_s2",
+    "mia_wes_s",
+    "mia_methods"
+   ]
+  },
+  {
+   "id": "cwru",
+   "bullets": [
+    "cw_bbb_s",
+    "cw_adme"
+   ],
+   "page_break_before": true
+  },
+  {
+   "id": "umass",
+   "inline": true,
+   "bullets": [
+    "um_aav"
+   ]
+  },
+  {
+   "id": "wustl",
+   "inline": true,
+   "bullets": [
+    "wu_mirna"
+   ]
+  },
+  {
+   "id": "nevada",
+   "inline": true,
+   "bullets": [
+    "nv_senescence"
+   ]
+  }
+ ],
+ "selected_publications_title": "Selected Publications",
+ "selected_only": true,
+ "single_pub_list": true,
+ "selected_publications": [
+  "Burgueno_IBD_2020",
+  "Jacobsen_GastroHep_2021",
+  "Arumov_CancerRes_2021",
+  "BBB_Bioinformatics_2017",
+  "Cai_AMIA_2016",
+  "Chen_BMCGenomics_2016",
+  "Moro_NatImmunol_2022",
+  "Dosch_MCT_2021",
+  "Gupta_CancerRes_2021",
+  "Stelekati_PNAS_2022",
+  "PathwaySplice_2018",
+  "coMethDMR_NAR_2019",
+  "scRNASequest_2023"
+ ],
+ "publications_footer": {
+  "text": "Complete publication list:",
+  "label": "https://scholar.google.com/citations?user=lzzVpQpzfqoC&hl=zh-CN",
+  "url": "https://scholar.google.com/citations?user=lzzVpQpzfqoC&hl=zh-CN"
+ },
+ "reviewer_inline": false,
+ "reviewer_columns": 3
+}
