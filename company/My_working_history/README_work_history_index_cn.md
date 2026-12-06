@@ -26,9 +26,15 @@
 | 2016-10 → 2021-12 | Univ. of Miami Sylvester，Senior Bioinformatics Scientist | Core 服务；RNA-seq、ChIP/ATAC-seq、WES、甲基化、剪接、生存、IBD | **Miami 文件** | 13 条，见 Miami 文档 §6 |
 | 2022-01 → 2023-10 | Biogen，Computational Biology Scientist | 剪接调节剂脱靶评估、scRNASequest、流程搭建 | Biogen 文件 | scRNASequest, BMC Genomics 2023（10） |
 | 2026-02 → 今 | Athenomics, LLC（独立承包） | 测序+分析一体服务：RNA-seq、scRNA、空间、WGS、剪接、宏基因组 | 当前 GitHub | — |
-| 2023-10 → 2026-02 | （空档/自学转型期，仓库显示 2024–2025 自学 Python/ML/LLM） | — | 当前 GitHub | — |
+| 2023-10 → 2026-02 | 职业空档期（你 2026-12-06 口述：学习、求职、在 Trader Joe's 打工）。证据：当前 GitHub 的 2024-07 → 2025-10 自学仓库（Shiny、ML、ISLP、Python/R 组学、LLM）；**Trader Joe's 打工与求职没有文档证据，只是你的陈述；唯一旁证是 `../TJ/suggestion.txt`（3 行店内工作笔记，文件日期 10-27，年份按目录列表为 2026 年，你 2026-12-06 确认：Trader Joe's 的工作一直延续到现在，与学术生涯无关，起始月份未提供）** | — | 当前 GitHub | — |
 
-> 2023-10 → 2026-02 的实际身份我**没有证据**，CV 对此段怎么写，请你自己定；我没有在任何文档里为这一段填写职位。
+> 空档期（2023-10 → 2026-02，约 28 个月）内部记录：学习、求职、在 Trader Joe's 打工（你口述）。岗位名称、起止月份我没有，**没有编造**。
+> **CV 写法建议（未写进任何 CV 文件，等你定）**：
+> 1. **Trader Joe's 不进 CV**（你确认它至今仍在做，与学术生涯无关；与 Athenomics 并行，所以空档期在 2026-02 Athenomics 开始时结束，Trader Joe's 不算空档的延续）：它与目标岗位无关，写上去既占篇幅又无加分；但也不必在面试里回避，被问到时一句话说实话即可（"期间做过一段体力工作维持生活，同时持续自学并求职"），真实而不窘迫。
+> 2. **空档期不要留白**：美国招聘方对超过 6 个月的空档会留意。建议在 Biogen 和 Athenomics 之间加一行：`11/2023–01/2026 Independent study and career transition`（月份请你核对），下面只写 2–3 条你确实做过的事：用 Python/R 系统复现统计学习与机器学习（ISLP，R 与 Python 双语对照）、LLM 与单细胞/组学代码练习、Shiny 应用；证据是 GitHub 公开仓库 `Python_Omics_DS`、`R_Omics_DS`、`R_Python_for_Same_Projects_ISLP`、`LLM` 等。不要写成"在职"。
+> 3. **求职申请表（Workday 等）若要求列全部工作**：如实填一行"Self-employed / Independent study"，Trader Joe's 如表单要求列全，就如实写公司名和岗位名（岗位名请你提供，不要我猜），一行即可，不必细写工作内容。
+> 4. **Cover letter / LinkedIn 一句话**：把空档说成"在 Biogen 项目结束后的转型期，补强 Python/ML，并重新回到独立承接分析项目（Athenomics）"，Athenomics 从 02/2026 起，就是转型的结果。
+> 5. 若你想让我把第 2 条加进 `CV_master.json` 作为可选条目，说一声；加之前我会先备份，现有版本不动。
 
 ## 3. 这次整理里需要你拍板或核对的事（汇总）
 

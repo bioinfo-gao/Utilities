@@ -64,6 +64,9 @@
 
 ### 3.1 Moro / Malek 实验室（Treg、IL-2、IL-33；Dept. Microbiology & Immunology）
 
+> **ATAC-seq 接手关系（你 2026-12-06 口述，用户陈述，非文档证据）**：ATAC-seq 流程最初由 Aimin Yan 做（GitLab `AtacSeq` 仓库 91 次提交全是他的，2017-09 → 2018-04；他是 Nat Immunol 2022 的作者之一）。他在 Miami 工作约一年半后离开，你接手并做了约三年半（约 2018-04 → 2021-12），**ATAC-seq 绝大部分工作由你完成**；当时你不会用 git，所以没有提交记录。
+> 与现有证据是否吻合：①提交截止 2018-04，与"他走后你接手"的时间一致；②2020 年邮件里你在做 ATAC-seq 相关矩阵、方法文档（Methods-2020-08-25.docx）、200 GB 原始数据共享；③Nat Immunol 作者行里你排第二（Moro, Gao, Wang, Yu, Hsiung, Ban, Yan…）。这些都支持"你是主要执行者"，但**没有一封我读过的邮件直接写出"由你负责 ATAC-seq 全流程"**，**你 2026-12-06 已确认**：简历可写"主导 ATAC-seq 分析"，你个人工作量 70% 以上，所以是 Nat Immunol 第二作者；已在 `CV_master.json` 新增素材 `mia_atac`（原文件备份为 `CV_master.before_mia_atac_20261206.json`，未改动任何现有 CV 版本）。
+
 | 项目 | 内容 | 我的角色 | 发表 | 证据 |
 | :--- | :---: | :---: | :---: | :---: |
 | 小鼠 Treg 转录组与染色质（RNA-seq + ATAC-seq，IL-2R 信号时间过程） | 邮件主题：Moro et al_Experimental procedures、STAR methods、Mouse Treg Gene Expression manuscript、ASPIRE IPA and PCA、metadata for GEO（GSE161158）、GEO Submission | 分析合作者；作者行第二位（Moro, Gao, Wang, Yu, Hsiung, Ban...）；负责方法/GEO 提交材料之一 | **Nat Immunol 23(5):802-813（2022）**，Scholar 引用 40；JI 摘要 2020/2022 | E2 + P |

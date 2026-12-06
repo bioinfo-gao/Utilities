@@ -11,12 +11,12 @@
 
 | 项目 | 创建 / 最后活动 | 提交 | 内容 | 谁写的 | 对应工作 |
 | :--- | :---: | :---: | :--- | :---: | :---: |
-| `AtacSeq` | 2018-05-17 / 2018-06-26 | 91 次，2017-09-10 → 2018-04-13 | R 包 + bash 流程：安装 conda 环境（cutadapt、sambamba、samtools、picard、idr、pysam）、在 Pegasus 集群与本地运行 ATAC-seq（`atac_dnase_pipelines`，小鼠 mm10，样本如 IL2-at-16）、上传结果到 Dropbox、做 count 表、DESeq2 差异分析（`deseq2_wrappers`）、热图、ChIPseeker 注释、ChromHMM 注释、可及性与表达关联图；`inst/doc/todo.txt`；`DESCRIPTION` 仍是模板（作者栏未填） | **全部 91 次提交都是 Aimin Yan（用户名 aiminy）**；你是项目成员（Owner 50），另一成员 lilyAtGitlab（Lily Wang，Maintainer 30） | 对应 Malek 实验室的小鼠 ATAC-seq 时间序列项目。**这是同事 Aimin Yan 的流程，你是使用者或合作者；仓库里没有你的提交，不能写成你开发的** |
+| `AtacSeq` | 2018-05-17 / 2018-06-26 | 91 次，2017-09-10 → 2018-04-13 | R 包 + bash 流程：安装 conda 环境（cutadapt、sambamba、samtools、picard、idr、pysam）、在 Pegasus 集群与本地运行 ATAC-seq（`atac_dnase_pipelines`，小鼠 mm10，样本如 IL2-at-16）、上传结果到 Dropbox、做 count 表、DESeq2 差异分析（`deseq2_wrappers`）、热图、ChIPseeker 注释、ChromHMM 注释、可及性与表达关联图；`inst/doc/todo.txt`；`DESCRIPTION` 仍是模板（作者栏未填） | **全部 91 次提交都是 Aimin Yan（用户名 aiminy）**；你是项目成员（Owner 50），另一成员 lilyAtGitlab（Lily Wang，Maintainer 30） | 对应 Malek 实验室的小鼠 ATAC-seq 时间序列项目。**仓库里 91 次提交都是 Aimin Yan（2017-09 → 2018-04），没有你的提交。你 2026-12-06 口述：Aimin 在 Miami 做了约一年半后离开，你接手做了约三年半，ATAC-seq 绝大部分工作是你做的，当时不会用 git，所以没有提交记录。**（口述，仓库本身不能证明；旁证见 Miami 文档 §3.1）流程的初版是 Aimin 写的，你是接手后的主要执行与维护者 |
 | `getClusters` | 2018-03-26 | 3 次：Lily Wang 2017-12-31 初始化，你 2018-03-26 两次（"init"、"add to saparate folders"） | R 函数：`clusterLinePlot.R`、`combineDMRcpgs.R`、`corrHeatMap.R`、`pairwiseCorrPlot.R`；`SauravData/`、`data/` | Lily Wang（代码来源）；你整理目录 | 与 GitHub `getClusters` 同一份内容的 GitLab 镜像；DMR 方法评估（Mallik 等 2019） |
 | `MethyUtil` | 2018-03-26 | 0（空项目） | 无 | — | 与甲基化工具相关的空项目，无信息 |
 | `bio_backup` | 2023-10-25 | 1 次 "Initial commit" | 只有 GitLab 模板 README | — | 2023-10-25 与 GitHub `Splicing_temp` 同日建立，推测是 Biogen 离职时准备的备份仓库，**但里面没有内容** |
 
-**结论**：GitLab 里与"你本人做的工作"有关的只有 `getClusters` 的 2 次整理提交；`AtacSeq` 是证明你参与过 ATAC-seq 项目、并接触过完整分析流程的旁证，不是你的作品。
+**结论**：GitLab 的提交记录里只有 `getClusters` 的 2 次整理提交是你的。`AtacSeq` 的提交全是 Aimin Yan 的，但据你口述，2018-04 之后的 ATAC-seq 工作主要由你接手完成（没有用 git 记录）；这部分工作的证据在邮件和 Nat Immunol 论文里，不在 GitLab。
 
 ## 2. GitHub bioinfo-gao：21 个仓库，按工作阶段归类
 

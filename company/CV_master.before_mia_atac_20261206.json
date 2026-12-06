@@ -1,0 +1,473 @@
+{
+ "_readme": "简历事实母版（SSOT）。只放经核实的事实和可复用的条目；各职位的版本配置只决定选哪些条目、用什么措辞。新增事实先写进这里，并在 evidence 里写明来源。",
+ "name": "Zhen Gao, PhD",
+ "contact": {
+  "email": "zhen.gao@yahoo.com",
+  "phone": "+1 (617) 318-8078"
+ },
+ "education": [
+  {
+   "degree": "PhD",
+   "field": "Cancer Biology, University of Iowa, IA.",
+   "date": "Dec. 2007"
+  },
+  {
+   "degree": "MS",
+   "field": "Computer Information Systems, Boston University, MA.",
+   "date": "May 2013"
+  },
+  {
+   "degree": "BS",
+   "field": "Biopharmaceutics, Nanjing University, China.",
+   "date": "Jul. 1999"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "athenomics",
+   "dates": "02/2026–Current",
+   "title": "Manager, Principal Scientist AI & Omics",
+   "org": "Athenomics, LLC (Independent Contractor)",
+   "original_cv_field": "Automation of Omics Analysis and Data Processing workflow",
+   "bullets": [
+    {
+     "id": "ath_e2e",
+     "text": "Lead end-to-end analysis for a sequencing-plus-analysis service: bulk RNA-seq, scRNA-seq, spatial transcriptomics, WGS (genome-editing and vector-integration verification), differential splicing and shotgun metagenomics, delivered as decision-ready reports.",
+     "evidence": "projects_2026M7 / projects_2026Q4 项目目录；客户一律匿名"
+    },
+    {
+     "id": "ath_wgs",
+     "text": "Delivered at least five whole-genome sequencing projects in the past year (genome-editing and vector-integration verification; WGS quality and sample/species-identity assessment), each with a decision table, filter-impact audit and archived prior versions.",
+     "evidence": "用户 1205 口述『最近一年至少 5 个 WGS』。本机 WGS 命名的项目目录实测 9 个：/home/gao/projects_2026H2/{13_Ellen_knockin_wgs,14_geneedit_lats12_wgs,16_Wenliang_Pan_wgs,2_jingpeng_wgs_quality,3_cho_wgs_species_confirm,4_wgs_human_immu}，/home/gao/projects_2026M7/{29_Keqiang_Xie_wgs_5_vectors,31_Yeji_Park_RPE1_CRISPR_dual_cut_wgs,41_Vedict_18_wgs}；另有 /srv/external_data/gao_projects/46_park_wgs_*（数据目录）。个别项目是质控/物种确认性质，故只写『至少 5 个』且不写客户名。正文只写目录名可支持的类别（编辑/载体整合验证、质量与样本/物种身份），未写 SV/CNV 等未逐项目复核的内容。"
+    },
+    {
+     "id": "ath_wgs_v7",
+     "text": "Extensive hands-on whole-genome sequencing (WGS) experience: genome-editing and vector-integration verification, WGS quality and sample/species-identity assessment, delivered across many projects with a decision table, filter-impact audit and archived prior versions for each.",
+     "evidence": "用户 1205 明确表示『应写成有丰富 WGS、WES 工作经验，这 100% 是真话』（取代 ath_wgs 的『至少 5 个』措辞，因其不像正常 CV）。支撑：本机 9 个 WGS 命名项目目录（见 ath_wgs 的 evidence）；Miami 时期 WES 流程与邮件见 mia_wes_v5。"
+    },
+    {
+     "id": "ath_wgs_v14",
+     "text": "Extensive hands-on whole-genome sequencing (WGS) experience across many projects: genome-editing and vector-integration verification, WGS quality and sample/species-identity assessment, each with a written analysis plan and archived prior versions.",
+     "evidence": "用户 1205 明确表示『应写成有丰富 WGS、WES 工作经验，这 100% 是真话』（取代 ath_wgs 的『至少 5 个』措辞，因其不像正常 CV）。支撑：本机 9 个 WGS 命名项目目录（见 ath_wgs 的 evidence）；Miami 时期 WES 流程与邮件见 mia_wes_v5。（v14：去掉 decision table 术语）"
+    },
+    {
+     "id": "ath_agent",
+     "text": "Built an LLM-agent analysis environment in which each assay’s expert SOP is written as a specification the agent loads before working: approved analysis flow, non-default parameters, known failure modes and executable self-audit assertions. Critical rules are enforced by tool-call hooks backed by a 115-case regression suite.",
+     "evidence": "~/.claude/skills/；~/.claude/hooks/ 四套测试共 115 条（2026-10-27 实测）"
+    },
+    {
+     "id": "ath_decision_table",
+     "text": "Every formal analysis starts from a reviewable decision table (question → evidence unit → filters → metrics → permitted conclusions) with a filter-impact audit, mirroring an expert-signed agent specification.",
+     "evidence": "Agent_Assets/instructions/SHARED_AGENT_RULES.md §2A"
+    },
+    {
+     "id": "ath_decision_table_v14",
+     "text": "Every formal analysis starts from a written analysis plan (question, evidence, filters, supportable conclusions), and each filter’s effect on the data is audited before results are reported.",
+     "evidence": "Agent_Assets/instructions/SHARED_AGENT_RULES.md §2A（v14：去掉箭头式术语，改成普通 CV 表述，事实同 ath_decision_table）"
+    },
+    {
+     "id": "ath_spatial_pilot",
+     "text": "Spatial transcriptomics pilot (Visium): independent cross-checks and double-run tests exposed silent defects that passed every standard check – uninitialized p-values in Squidpy spatial autocorrelation (inflating FDR-significant counts 20–40×), an unseeded random state in Tangram, and an unreliable deconvolution estimate (ρ = −0.01) traced to 15 reference cells.",
+     "evidence": "projects_2026M7/37_spatial_visium_heart_pilot 文档 §8c；数字取自项目记录，未回原始产物复核"
+    },
+    {
+     "id": "ath_splicing",
+     "text": "Benchmarked five differential-splicing methods against ENCODE knockdown ground truth and per-method permutation false-positive baselines (0.1%–18.2%), defining each method’s role in the production workflow.",
+     "evidence": "projects_2026M7/34_exon_splicing_pipeline_dev"
+    },
+    {
+     "id": "ath_nfcore",
+     "text": "Run production nf-core pipelines (rnaseq, sarek, taxprofiler, mag) under shared-server resource caps with automated early-failure monitoring.",
+     "evidence": "watchdog / corun skill"
+    },
+    {
+     "id": "ath_sysadmin",
+     "text": "Administer the Linux HPC analysis server (software environments, shared compute and storage, job monitoring) for the analysis service.",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：现在 contract 位置是系统管理员"
+    }
+   ]
+  },
+  {
+   "id": "biogen",
+   "dates": "01/2022–10/2023",
+   "title": "Computational Biology Scientist",
+   "org": "Translational Data Science Group, BIOGEN Inc.",
+   "reporting": "Baohong Zhang（Director）是约 20 人大组的负责人；Dan Huh（Associate Director）带其中 7 人。用户每周向 Dan 汇报，每两个月也直接向 Baohong 汇报一次（用户 2026-11-17 说明）。称 Baohong 为老板也没错，措辞用 'in your group, working under Dan Huh' 最准确。",
+   "bullets": [
+    {
+     "id": "bio_ngs",
+     "text": "High-dimensional NGS data analysis across genomics, epigenomics and spatial transcriptomics.",
+     "evidence": "原简历"
+    },
+    {
+     "id": "bio_bulk_sc",
+     "text": "Bulk and single-cell RNA-seq, splicing, proteomics and multi-omics data integration.",
+     "evidence": "原简历"
+    },
+    {
+     "id": "bio_pkpd",
+     "text": "On/off-target and PK/PD assessment of novel compounds for neurodegenerative diseases.",
+     "evidence": "原简历"
+    },
+    {
+     "id": "bio_gt_splicing",
+     "text": "Evaluated differential splicing changes induced by a novel gene therapy strategy.",
+     "evidence": "原简历"
+    },
+    {
+     "id": "bio_scrnasequest",
+     "text": "Co-author of scRNASequest, an ecosystem for scRNA-seq analysis, visualization and publishing (BMC Genomics, 2023).",
+     "evidence": "发表 scRNASequest_2023"
+    },
+    {
+     "id": "bio_aws",
+     "text": "Performed all analyses on AWS, where the group’s data and analysis software were hosted.",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：AWS 是 Biogen 的工作平台，数据和分析软件都在 AWS 上"
+    },
+    {
+     "id": "bio_ot_splice",
+     "text": "Analyst for off-target assessment of small-molecule splice modulators (Huntington’s disease and spinal muscular atrophy programs): 300+ RNA-seq samples across batches, cell systems and doses; differential splicing vs expression, batch-consistency checks and compound ranking; presented to chemistry, biology and safety teams.",
+     "evidence": "GitHub bioinfo-gao/Splicing_temp：Zhen_Gao/2022_06-28_ZG_tracker.xlsx、ZG_Presentation/HTT_team/*.pptx（2022-11…2023-03）、20230621/20230914 SMN2 pptx；幻灯片文字已读，未回原始结果表复核。整理见 Biogen_projects_inventory_cn.md（114+192 样本来自幻灯片 RNA-seq Study #1/#2；第 3 批样本数未列）"
+    },
+    {
+     "id": "bio_splice_tools",
+     "text": "Ran and extended an HPC pipeline combining three splicing algorithms (rMATS, LeafCutter, MAJIQ) with a merged result table and filter rules; reconciled differing PSI definitions across tools.",
+     "evidence": "Code-Software/2022-03-02-ZG_verified/*.sh、sub.make_master_table_v2.R；Tools_Pipelines/updated_understanding_of_MAJIQ2023.pptx（2023-06-14 组会）。⚠ 流程原作者归属未确认（pipeline.py 文件名含 mry…DHmod），故写 ran and extended"
+    },
+    {
+     "id": "bio_hiring",
+     "text": "One of five core interviewers in hiring a new scientist into my group.",
+     "evidence": "用户 2026-12-05 口述：全程参与招聘，新员工在自己小组，自己是主要意见的五人之一。仓库旁证：Splicing_temp 的 Interview Criteria and Questions.pdf、interviewed_people.txt、候选人材料目录；SMN2 幻灯片致谢页 TDS 栏列 Zhen Gao 与 Yirui Chen。未核对面试评分表内容"
+    }
+   ]
+  },
+  {
+   "id": "miami",
+   "dates": "10/2016–12/2021",
+   "title": "Senior Bioinformatics Scientist",
+   "org": "Biostatistics & Bioinformatics Core, Sylvester Comprehensive Cancer Center, University of Miami",
+   "bullets": [
+    {
+     "id": "mia_multiomics",
+     "text": "Multi-omics data analysis for oncology, inflammatory disease and immunology research, including patient-derived IBD tissue cohorts.",
+     "evidence": "原简历 + IBD 系列发表"
+    },
+    {
+     "id": "mia_partner",
+     "text": "Analysis partner on studies published in Nature Immunology, PNAS, Cancer Research, Cell Reports and Molecular Cancer Therapeutics.",
+     "evidence": "发表列表"
+    },
+    {
+     "id": "mia_methods",
+     "text": "Co-developed methods and R packages for alternative-splicing pathway analysis (PathwaySplice) and differential methylation (coMethDMR).",
+     "evidence": "发表 PathwaySplice_2018 / coMethDMR_NAR_2019"
+    },
+    {
+     "id": "mia_clinical",
+     "text": "Worked inside a clinical research environment: more than half of collaborators were physicians or clinical investigators; cleaned, harmonized and analyzed heterogeneous real-world clinical data from patient cohorts (cancer whole-genome sequencing, IBD, COVID-19).",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：半数以上合作者是临床医生/临床科研；整理清洗不统一的临床数据经验很多；接触癌症 WGS、IBD、COVID 病人数据"
+    },
+    {
+     "id": "mia_clinical_v13",
+     "text": "Worked inside a clinical research environment: more than half of collaborators were physicians or clinical investigators; cleaned, harmonized and analyzed heterogeneous real-world clinical data from patient cohorts (tumor whole-exome sequencing, IBD patient RNA-seq including SARS-CoV-2 entry-gene expression).",
+     "evidence": "邮件核对 2026-12-05：IBD 病人 RNA-seq（17e2e1331d5a305b、17e289c19d116d05；Burgueno 2020 IBD 论文 ACE2/TMPRSS2）；肿瘤 WES（17e2de9e29f56448 等）。未找到 COVID-19 病人数据的邮件证据，故去掉 COVID-19 队列；Miami 邮件中的癌症数据是 WES 不是 WGS。原口述见 mia_clinical"
+    },
+    {
+     "id": "mia_sysadmin",
+     "text": "Served as system administrator for the core’s Linux computing environment.",
+     "evidence": "用户 2026-12-05 口述（Takeda 岗位）：Miami 是系统管理员"
+    },
+    {
+     "id": "mia_wes",
+     "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR annotation; maftools), including sample-level tuning of cores and memory for batch runs and in-house mutation-burden and similarity statistics.",
+     "evidence": "/home/gao/Utilities/Bioinfo/Cancer_wgs/Miami/Analysis_WES-matched-normal-2020-09-09.md（用户 2019-10-22 起写，2020-09 补充；项目目录 WES_Endometrial_CA_JayWeiss，是 WES 不是 WGS；文档内无宫颈癌/生存分析内容）"
+    },
+    {
+     "id": "mia_wes_v5",
+     "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR annotation; maftools); delivered per-sample annotated mutation tables, variant-classification summaries and waterfall (oncoplot) figures to investigators and documented the FilterMutectCalls filtering parameters on request; advised colleagues on maftools oncoplots (mutation heatmap with frequency bars) for cohort mutation data.",
+     "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。 【1205补：Cancer_wgs_wes/Miami/ 两张 waterfall 图核查——waterfall1jpg.jpg=maftools 示例 LAML(193 样本，FLT3/DNMT3A/NPM1，AML 基因谱，与 maftools 教程数据一致，推断为教程示例而非用户队列)；waterfall2.png=已发表论文式 CMML 图(136 患者，CMML-1/CMML-2/sAML，是同事 PI 想要的参考样式)。两图均不是宫颈癌，也不含生存预测。该目录 WES 文档项目为 WES_Endometrial_CA_JayWeiss，无 cervical/survival 字样。】"
+    },
+    {
+     "id": "mia_wes_v8",
+     "text": "Built and documented a tumor whole-exome sequencing pipeline for clinical cancer cohorts (GATK4 Mutect2 with panel-of-normals, no-control and matched tumor–normal designs; ANNOVAR; maftools); delivered annotated mutation tables, variant-classification summaries and waterfall (oncoplot) figures to investigators.",
+     "evidence": "邮件(biologygao@gmail.com, uid 17e2de9e29f56448 / 17e2e1f1096abd7d / 17e2892688907643；正文已读，附件/内嵌图因 IMAP 取件被权限拦截未读)：2020-09 Tumoroid WES 数据交接；2020-12 交付 WES 结果与 summary(1_Summary_of_result.docx)，同事核对 Mutect2 变异计数、要求补 FilterMutectCalls 参数文档与 norm-lod 列；2021-09 用户向同事 Deukwoo Kwon 推荐 maftools oncoplot 作 waterfall。邮件中无：宫颈癌、生存预测、队列规模、分组、WGS。 【1205补：Cancer_wgs_wes/Miami/ 两张 waterfall 图核查——waterfall1jpg.jpg=maftools 示例 LAML(193 样本，FLT3/DNMT3A/NPM1，AML 基因谱，与 maftools 教程数据一致，推断为教程示例而非用户队列)；waterfall2.png=已发表论文式 CMML 图(136 患者，CMML-1/CMML-2/sAML，是同事 PI 想要的参考样式)。两图均不是宫颈癌，也不含生存预测。该目录 WES 文档项目为 WES_Endometrial_CA_JayWeiss，无 cervical/survival 字样。】（v8 缩短版，事实同 mia_wes_v5）"
+    },
+    {
+     "id": "mia_survival",
+     "text": "Survival (time-to-event) analysis of a TCGA pancreatic adenocarcinoma cohort (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
+     "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。"
+    },
+    {
+     "id": "mia_survival_v12",
+     "text": "Survival (time-to-event) analysis of public TCGA pancreatic adenocarcinoma data (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
+     "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。（v12：明确为公共数据，用户 2026-12-05 指出 TCGA 是公共数据）"
+    },
+    {
+     "id": "mia_survival_v15",
+     "text": "Survival analysis of public TCGA pancreatic adenocarcinoma data (177 patients): Kaplan–Meier comparisons of stroma-defined groups across four clinical endpoints (OS, DFI, DSS, PFI), plus differential expression and pathway analysis.",
+     "evidence": "邮件 17e2daf930fb1c28（2020-09-26 用户原话：生存图有 OS、DFI、DSS、PFI 多个终点；177/185 患者有 stroma score）、17e2e1d6860a775e（TCGAbiolinks/GDCquery_clinic、TCGA-CDR 论文 PMID 29625055）、17e2e1c0a4ba2b41（4 张生存图交 Lily Wang 评审）。HR/p 值与图在附件中未读，故正文不写结果数字。整理见 /home/gao/Utilities/Bioinfo/Survival/Miami/Miami_projects_from_email_cn.md。用户 1205 亦明确表示『我做过 survival』。（v12：明确为公共数据，用户 2026-12-05 指出 TCGA 是公共数据）（v15：去掉 time-to-event，用户要求）"
+    },
+    {
+     "id": "mia_survival_dlbcl",
+     "text": "Survival analysis of a diffuse large B-cell lymphoma cohort (753 patients; overall survival with censoring): expression-quartile stratification within genomic risk groups, re-modeled on reviewer request; published in Cancer Research (2021).",
+     "evidence": "邮件 17e23d62581f2214 / 17e2e3d6ea00f1f5（正文已读）：EGA 数据 775 例 RNA-seq，753 例有风险分组，总生存期+删失；TFRC/GAK 四分位最高 vs 最低；2020-07 用 SurvExpress 最大化风险组重建模；发表 Arumov 等 Cancer Res 2021;81(3)（母版发表列表 Arumov_CancerRes_2021）。HR/p 值图在附件未读，正文不写。整理见 Takeda_supporting_projects_inventory_cn.md P1"
+    }
+   ]
+  },
+  {
+   "id": "cwru",
+   "dates": "07/2015–07/2016",
+   "title": "Postdoctoral Associate, Modeling & Simulation",
+   "org": "Center for AI in Drug Discovery, Case Western Reserve University School of Medicine",
+   "bullets": [
+    {
+     "id": "cw_adme",
+     "text": "High-dimensional ADME data mining and computational drug repositioning.",
+     "evidence": "原简历"
+    },
+    {
+     "id": "cw_bbb",
+     "text": "Predicted compound druggability and CNS/blood–brain-barrier permeability with AI/ML approaches (Bioinformatics, 2017).",
+     "evidence": "原简历 + BBB_Bioinformatics_2017"
+    },
+    {
+     "id": "cw_bbb_first",
+     "text": "Pioneered a new approach to blood–brain-barrier permeability prediction: all earlier models relied on the physicochemical properties of drugs, whereas this model predicts permeability from drugs’ clinical phenotypes (their biological effects), the first of its kind (Bioinformatics, 2017).",
+     "evidence": "用户 2026-12-05 口述：此前所有 BBB 研究都用理化性质预测，我用药物的生物效应，是第一个。论文标题 'Predict Drug Permeability to Blood-Brain-Barrier from Drug Clinical Phenotypes'。'first' 为用户断言，未做文献检索核实；用户 2026-12-05 追加确认：无已知反例，多年研究、审稿人对首创性无异议，方法的新颖性体现在论文标题（Drug Clinical Phenotypes），并因此发表于 Bioinformatics；用户 2026-12-05 再次确认正文 “first/all earlier models relied on physicochemical…” 准确（标签不用 pioneer，用 Early explorer）"
+    }
+   ]
+  },
+  {
+   "id": "umass",
+   "dates": "02/2015–07/2015",
+   "title": "Postdoctoral Associate, Bioinformatics",
+   "org": "Horae Gene Therapy Center and Viral Vector Core, UMass Chan Medical School",
+   "bullets": [
+    {
+     "id": "um_aav",
+     "text": "Gene therapy AAV/CRISPR optimization; long-read NGS data analysis.",
+     "evidence": "原简历"
+    }
+   ]
+  },
+  {
+   "id": "wustl",
+   "dates": "08/2010–04/2012",
+   "title": "Postdoctoral Associate, Cancer Biology",
+   "org": "Washington University in St. Louis",
+   "bullets": [
+    {
+     "id": "wu_mirna",
+     "text": "miRNA target screening and biomarker discovery.",
+     "evidence": "原简历"
+    }
+   ]
+  },
+  {
+   "id": "nevada",
+   "dates": "07/2008–07/2010",
+   "title": "Postdoctoral Fellow, Pharmacology",
+   "org": "Dept. of Drug Development, Nevada Cancer Institute",
+   "bullets": [
+    {
+     "id": "nv_senescence",
+     "text": "Induced cancer senescence by natural products and mechanism.",
+     "evidence": "原简历"
+    }
+   ]
+  }
+ ],
+ "publications": [
+  {
+   "id": "scRNASequest_2023",
+   "authors": "Kejie Li, Yu H Sun, Zhengyu Ouyang, Soumya Negi, Zhen Gao, Jing Zhu, … Andrew Gehrke, Mark Sheehan, Dann Huh, Fergal Casey, Xinmin Zhang, Baohong Zhang (2023)",
+   "title": "scRNASequest: an ecosystem of scRNA-seq analysis, visualization, and publishing.",
+   "venue": "BMC Genomics 24(1), 1-13."
+  },
+  {
+   "id": "Moro_NatImmunol_2022",
+   "authors": "Alejandro Moro, Zhen Gao, Lily Wang, Aixin Yu, Sunnie Hsiung, Yuguang Ban, Aimin Yan, Corneliu Sologon, Xi Steve Chen, Thomas R. Malek (2022)",
+   "title": "Dynamic transcriptional activity and chromatin remodeling of regulatory T cells after varied duration of IL-2 receptor signaling.",
+   "venue": "Nature Immunology 23(5), 802-813."
+  },
+  {
+   "id": "BBB_Bioinformatics_2017",
+   "authors": "Zhen Gao, Yang Chen, Xiaoshu Cai and Rong Xu (2017)",
+   "title": "Predict Drug Permeability to Blood-Brain-Barrier from Drug Clinical Phenotypes.",
+   "venue": "Bioinformatics 33(6):901-908."
+  },
+  {
+   "id": "PathwaySplice_2018",
+   "authors": "Aimin Yan, Yuguang Ban, Zhen Gao, Xi Steven Chen, Lily Wang (2018)",
+   "title": "PathwaySplice: An R package for unbiased pathway analysis of alternative splicing in RNA-Seq data.",
+   "venue": "Bioinformatics 34(18):3220-3222."
+  },
+  {
+   "id": "Malek_BriefBioinf_2019",
+   "authors": "Saurav Malek, Gabriel Odom, Zhen Gao, Lissette Gomez, Xi Chen, Lily Wang (2019).",
+   "title": "An evaluation of supervised methods for identifying differentially methylated regions in Illumina methylation arrays.",
+   "venue": "Briefings in Bioinformatics 20:62224-2235."
+  },
+  {
+   "id": "Chen_BMCGenomics_2016",
+   "authors": "Yang Chen, Zhen Gao, BingCheng Wang and Rong Xu (2016)",
+   "title": "Towards precision medicine-based therapies for glioblastoma: interrogating human disease genomics and mouse phenotypes.",
+   "venue": "BMC Genomics 17(7): 516."
+  },
+  {
+   "id": "Moro_iScience_2025",
+   "authors": "Alejandro Moro, Aixin Yu, Luis Nivelo, Zhen Gao, Yuguang Ban, Alejandro V. Villarino, Thomas R. Malek (2025)",
+   "title": "Growth of human regulatory CD4+ T cells is more tightly controlled than T effector cells due to distinctive molecular programming.",
+   "venue": "iScience. Accepted 2025."
+  },
+  {
+   "id": "Gokulan_CellRep_2023",
+   "authors": "Ravindran Caspa Gokulan, Kodisundaram Paulrasu, Jamal Azfar, Wael El-Rifai, Jianwen Que, Olivier G. Boutaud, Yuguang Ban, Zhen Gao, Monica Garcia Buitrago, Sergey I. Dikalov, Alexander I. Zaika (2023)",
+   "title": "Protein adduction causes non-mutational inhibition of p53 tumor suppressor.",
+   "venue": "Cell Reports 42(1):112024."
+  },
+  {
+   "id": "Stelekati_PNAS_2022",
+   "authors": "Erietta Stelekati, Zhangying Cai, Sasikanth Manne, Zeyu Chen, Jean-Christophe Beltra, Lance Alec Buchness, Xuebing Leng, Svetlana Ristin, Kito Nzingha, Viktoriya Ekshyyan, Christina Niavi, Mohamed S. Abdel-Hakeem, Mohammed-Alkhatim Ali, Sydney Drury, Chi Wai Lau, Zhen Gao, Yuguang Ban, Mark Ansel, Makoto Kurachi, Martha S. Jordan, Alejandro V. Villarino, Shin Foong Ngiow, and E. John Wherry (2022)",
+   "title": "MicroRNA-29a attenuates CD8 T cell exhaustion and induces memory-like CD8 T cells during chronic infection.",
+   "venue": "PNAS. DOI: 10.1073/pnas.2106083119"
+  },
+  {
+   "id": "Arumov_CancerRes_2021",
+   "authors": "Artavazd Arumov, Piumi Y Liyanage, Asaad Trabolsi, Evan Roberts, Lingxiao Li, Braulio CLB Ferreira, Zhen Gao, Yuguang Ban, Austin Newsam, Melissa W Taggart (2021)",
+   "title": "Optimized doxorubicin chemotherapy for diffuse Large B-Cell lymphoma exploits nanocarrier delivery to transferrin receptors.",
+   "venue": "Cancer Research 81(3):763-775."
+  },
+  {
+   "id": "Gupta_CancerRes_2021",
+   "authors": "Vineet Gupta, Nikita Sharma, Brittany Durden, Vanessa Garrido, Kousik Kesh, Dujon Edwards, Dezhen Wang, Ciara Myer, Beatriz Mateo-Victoriano, Sai Sundeep Kollala, Yuguang Ban, Zhen Gao, Sanjoy K Bhattacharya, Ashok Saluja, Pankaj K Singh, Sulagna Banerjee (2021)",
+   "title": "Hypoxia-driven oncometabolite L-2HG maintains stemness-differentiation balance and facilitates immune evasion in pancreatic cancer.",
+   "venue": "Cancer Research 81(15), 4001-4013."
+  },
+  {
+   "id": "Dosch_MCT_2021",
+   "authors": "Austin Dosch, Samara Singh, Xizi Dai, Siddharth Mehra, Anna Bianchi, Iago De Castro Silva, Supriya Srinivasan, Zhen Gao, Yuguang Ban, Xi Chen, Sulagna Banerjee, Nagaraj Nagathiahalli, Jashodeep Datta, and Nipun B. Merchant (2021)",
+   "title": "Targeting tumor-stromal IL-6/STAT3 signaling through IL-1 receptor inhibition in pancreatic cancer.",
+   "venue": "Molecular Cancer Therapeutics 20(11), 2280-2290."
+  },
+  {
+   "id": "Cai_AMIA_2016",
+   "authors": "Xiaosu Cai, Yang Chen, Zhen Gao and Rong Xu (2016)",
+   "title": "Explore Small Molecule-induced Genome-wide Transcriptional Profiles for Novel Inflammatory Bowel Disease Drug Discovery.",
+   "venue": "AMIA 2016 Joint Summits on Translational Science (Marco Ramoni Distinguished Paper Award Finalist)."
+  },
+  {
+   "id": "Burgueno_IBD_2020",
+   "authors": "Juan F Burgueño, Adrian Reich, Hajar Hazimi, Maria A Quintero, Irina Fernandez, Julia Fritsch, Ana M Santander, Nivis Brito, Oriana M Damas, Amar Deshpande, … Zhen Gao ... Maria T Abreu (2020).",
+   "title": "Expression of SARS-CoV-2 entry molecules ACE2 and TMPRSS2 in the gut of patients with IBD.",
+   "venue": "Inflammatory Bowel Diseases 26(6):797-808."
+  },
+  {
+   "id": "Jacobsen_GastroHep_2021",
+   "authors": "Gillian E Jacobsen, Irina Fernández, Maria A Quintero, Ana M Santander, … , Zhen Gao, Lily Wang, Ashley H Beecham, Jacob L McCauley, Juan F Burgueño, Maria T Abreu (2021)",
+   "title": "Lamina propria phagocyte profiling reveals targetable signaling pathways in refractory inflammatory bowel disease.",
+   "venue": "Gastro Hep Advances 1(3), 380-392."
+  },
+  {
+   "id": "Jacobsen_Gastro_2022",
+   "authors": "Gillian E Jacobsen, Irina Fernández, Maria Quintero, Ana M Santander, Judith Pignac-Kobinger, Oriana M Damas, David H Kerman, Amar R Deshpande, Yuguang Ban, Zhen Gao, Tiago C Silva, Lily Wang, Juan F Burgueno, Maria T Abreu (2022)",
+   "title": "Mo1511: Isolated Crohn’s disease intestinal immune cells reveal precision medicine approaches in medication refractory patients.",
+   "venue": "Gastroenterology 162(7), S-797."
+  },
+  {
+   "id": "Burgueno_Gastro_2022",
+   "authors": "Juan F Burgueno, Julia Fritsch, Hajar Hazime, Ana M Santander, Nivis Brito, Irina Fernández, Zhen Gao, Yuguang Ban, Lily Wang, Judith Pignac-Kobinger, Maria T Abreu (2022)",
+   "title": "Sa1146: The microbiota and bile acids promote the development of duodenal adenomas.",
+   "venue": "Gastroenterology 162(7), S-322."
+  },
+  {
+   "id": "Xie_MolTher_2017",
+   "authors": "Jun Xie, Qin Mao, Ran He, Phillip Tai, Qin Su, Ye Zhu, Hong Ma, Jia Li, Dan Wang, Zhen Gao, Mengxin Li, Li Zhong, Heather Zhou, and Guangping Gao (2017)",
+   "title": "Short DNA Hairpin directs the Adeno associated Virus Genome replication.",
+   "venue": "Molecular Therapy 25(6):1365-1374."
+  },
+  {
+   "id": "Garikapati_2021_submitted",
+   "authors": "Koteswararao Garikapati, Kilan Ashad-Bishop, Pingping Chen, Megan E. Rieger, Linsey E. Lindley, Bin Wang, Diana Azzam, Mahsa Khanlari, Mehrad Nadji, Susan Kesmode, Chaitanya Jain, Deukwoo Kwon, Yuguang Ban, Zhen Gao, Steven X. Chen, Andrew H. Sims, Joyce Slingerland, and Karoline J. Briege (2021)",
+   "title": "LBH is a key factor for cancer stemness promoting metastasis and chemoresistance in Triple-Negative Breast Cancer.",
+   "venue": "Submitted to Cancer Cell."
+  },
+  {
+   "id": "coMethDMR_NAR_2019",
+   "authors": "Lissette Gomez, Gabriel Odom, Juan I Yong, Eden R Martin, Lizhong Liu, Xi Chen, Anthony J Griswold, Zhen Gao, Lanyu Zhang, Lily Wang (2019).",
+   "title": "coMethDMR: accurate identification of co-methylated and differentially methylated regions in epigenome-wide association studies with continuous phenotypes.",
+   "venue": "Nucleic Acids Research 47(17): e98."
+  },
+  {
+   "id": "Jiang_RNA_2013",
+   "authors": "Zhou Jiang, Weijun Liu, Yuhui Wang, Zhen Gao, Ge Gao and Xiaowei Wang. (2013)",
+   "title": "Rational design of microRNA-siRNA chimeras for multifunctional target suppression.",
+   "venue": "RNA 19(12):1745-54."
+  },
+  {
+   "id": "Gao_BBRC_2011a",
+   "authors": "Zhen Gao, Tamara Barnett, and C. Wilson Xu. (2011)",
+   "title": "Resveratrol induces senescence of human glioma cells through epigenetical modification in histone.",
+   "venue": "Biochem Biophys Res Commun 407(2):271-276."
+  },
+  {
+   "id": "Gao_BBRC_2011b",
+   "authors": "Zhen Gao and C. Wilson Xu. (2011)",
+   "title": "Glucose metabolism induces mono-ubiquitination of H2B in human glioma cells.",
+   "venue": "Biochem Biophys Res Commun 404(1):428-433."
+  },
+  {
+   "id": "Nelson_NAR_2011",
+   "authors": "Nelson, Peter; Wang, Wang-Xia; Mao, Guogen; Wilfred, Bernard; Xie, Kevin; Jennings, Mary; Gao, Zhen; Wang, Xiaowei. (2011)",
+   "title": "Specific sequence determinants of miR-15/107 microRNA gene group targets.",
+   "venue": "Nucleic Acids Research 39(18):8163-8172."
+  },
+  {
+   "id": "Du_CBT_2009",
+   "authors": "Changbin Du, Zhen Gao, Venkatasubbaiah A. Venkatesha, Amanda L. Kalen, Leena Chaudhuri, Douglas R. Spitz, Joseph J. Cullen, Larry W. Oberley and Prabhat C. Goswami. (2009)",
+   "title": "Mitochondrial ROS and radiation induced transformation in mouse embryonic fibroblasts.",
+   "venue": "Cancer Biology & Therapy 8(20):1-9."
+  },
+  {
+   "id": "Gao_FRBM_2008",
+   "authors": "Zhen Gao, Ehab H. Sarsour, Maneesh G. Kumar, Amanda L. Kalen, Ling Li, and Prabhat C. Goswami. (2008)",
+   "title": "Delayed ROS-accumulation and Radiosensitivity in CuZnSOD Overexpressing Human Glioma Cells.",
+   "venue": "Free Radical Biology & Medicine 45(11):1501-1509."
+  }
+ ],
+ "reviewer_journals": [
+  "Bioinformatics",
+  "Journal of Biomedical Informatics",
+  "Statistical Methods in Medical Research",
+  "BMC Medical Informatics & Decision Making",
+  "Journal of Experimental Pharmacology",
+  "Bioinformatics and Biology Insights",
+  "Current Cancer Drug Targets",
+  "Nutrition and Metabolic Insights",
+  "Research and Reports in Biology",
+  "Biomarkers in Cancer",
+  "Cancer Growth and Metastasis",
+  "PLOS One"
+ ],
+ "self_reported": [
+  "单细胞和 spatial 的水平远高于一般人（用户 2026-11-17 自述）——相关职位里放在最前面",
+  "【1205 口述】医院/癌症中心工作 >7 年（Nevada Cancer Institute + Miami Sylvester），长期接受 HIPAA 定期考核（培训/考核，≠ HIPAA 合规项目负责人）",
+  "【1205 口述】SQL 高度熟悉；亲手做过病人 survival 分析；对混合效应、Bayesian、因果推断『有一定理解』（working knowledge，不写成做过项目）",
+  "【1205 口述】做过根据黑人女性宫颈癌 WGS 数据预测死亡的临床研究（所属岗位/是否发表待确认） 【1205 更正：用户自述『我的记忆错误很多』；邮件(biologygao@gmail.com)与文档均未发现宫颈癌/死亡预测。用户改口为『可以说我做过 WES、做过 survival、最近一年至少 5 个 WGS』——这三项有证据，本条不写入简历】",
+  "【1205 口述】BBB 机器学习 10 年前的开创性工作，对模型性能评价有深入理解；Claude Code/Codex/Gemini agent 高度熟练；多背景团队、指导过新员工；人在 Boston 可长期 onsite",
+  "【1205 口述·已核实】做过 WES（邮件+Analysis_WES 文档）、做过 survival（TCGA-PAAD，邮件）、最近一年至少 5 个 WGS（本机 9 个 WGS 命名项目目录）。证据与邮件索引：Utilities/Bioinfo/Survival/Miami/"
+ ],
+ "pending_questions": [
+  "用过的 spatial 平台：目前只能写 Visium；Xenium / Visium HD / CosMx / MERFISH 是否用过？",
+  "neighborhood / ligand-receptor 分析、深度学习分割、SpatialData、HALO / QuPath 是否用过？",
+  "Moro_iScience_2025 是否已正式发表（卷期页码）？",
+  "Garikapati_2021_submitted（Submitted to Cancer Cell）的现状？",
+  "Malek_BriefBioinf_2019 页码疑似应为 20(6):2224-2235",
+  "2023-10 到 2026-02 这段时间怎么写？",
+  "'10+ years' 的年数口径请确认",
+  "【Takeda 1205 余项】仍无证据故未写：GxP / 21 CFR Part 11 / CSV / ALCOA+ 实际经验；CDISC(SDTM/ADaM)、OMOP；NLP/RAG/embeddings 项目；MLOps（模型版本/监控）。是否有？",
+  "【已了结 1205】宫颈癌 WGS 死亡预测：用户确认记忆有误，不再追问；简历改写为 WES/survival/近一年≥5 WGS（均有证据）。",
+  "survival 分析具体用在哪些项目（Cox？KM？）；混合效应/Bayesian/因果推断是否在任何项目里实际使用过（目前只写 working knowledge）？",
+  "指导新员工：在哪个岗位、几人？HIPAA 考核是 Nevada/Miami 各自的机构培训吗（证书名称/年份）？"
+ ]
+}
