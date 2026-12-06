@@ -271,6 +271,16 @@
           "id": "mia_wes_s",
           "text": "Built a tumor whole-exome sequencing pipeline (GATK4 Mutect2, ANNOVAR, maftools) delivering annotated mutation tables and oncoplots to investigators.",
           "evidence": "Short-form 2026-12-06：缩写自 mia_wes_v8，事实同源，未新增事实；证据见原条目。"
+        },
+        {
+          "id": "mia_survival_dlbcl_s",
+          "text": "Survival analysis of a diffuse large B-cell lymphoma cohort (overall survival with censoring): expression-quartile stratification within genomic risk groups, re-modeled on reviewer request; published in Cancer Research (2021).",
+          "evidence": "缩写自 mia_survival_dlbcl，故意去掉病例数（753 vs 邮件 775 未核对）。邮件 17e2e3e1d8977837。"
+        },
+        {
+          "id": "mia_ibd_s",
+          "text": "IBD patient-cohort RNA-seq (CD11b-enriched intestinal cells): sample-level QC with PCA and clustering to resolve tissue-type labels and duplicate samples; ACE2/TMPRSS2 expression by tissue and inflammation (Inflammatory Bowel Diseases, 2020).",
+          "evidence": "邮件 17e2e1331d5a305b（2020-03/10，Judith Pignac-Kobinger 与你的往来：5 个 NA 样本归类、重复样本 73/504/98、回肠 vs 结肠 ACE2/TMPRSS2、炎症分层；'RNA-seq is from UM analysis done by Gao and James'）。按用药分层在邮件里只是请求（'still waiting'），故不写。"
         }
       ]
     },

@@ -1,0 +1,123 @@
+{
+ "_readme": "Short form 方向版 A：Omics Data Analysis with AI。组学与方法学、AI agent 工作流在前；病人数据细节后置。2 页。",
+ "headline": "Computational Biologist  |  Omics Data Analysis with AI  |  Single-Cell, Spatial, Genomics & Splicing",
+ "font_size": 20,
+ "pub_size": 18,
+ "compact": true,
+ "margin": {
+  "tb": 640,
+  "lr": 900
+ },
+ "truncate_authors": 5,
+ "abbreviate_journal": true,
+ "summary_title": "Summary",
+ "summary": [
+  [
+   "PhD computational biologist, 10+ years",
+   " of omics analysis in pharma (Biogen) and cancer centers."
+  ],
+  [
+   "Omics: ",
+   "bulk/single-cell RNA-seq, spatial, ATAC/ChIP-seq, WGS/WES, differential splicing, methylation, proteomics."
+  ],
+  [
+   "Methods: ",
+   "benchmarking against ground truth, permutation baselines; R packages PathwaySplice and coMethDMR."
+  ],
+  [
+   "AI workflows: ",
+   "Claude Code/Codex agents run assay SOPs as executable specifications, with hooks and regression tests."
+  ],
+  [
+   "Engineering: ",
+   "Python, R, SQL, Git, AWS, Linux HPC, Nextflow/nf-core; every analysis planned, audited and versioned."
+  ]
+ ],
+ "core_expertise": [],
+ "jobs": [
+  {
+   "id": "athenomics",
+   "bullets": [
+    "ath_e2e_s",
+    "ath_agent_s",
+    "ath_wgs_s",
+    "ath_splicing_s",
+    "ath_spatial_s",
+    "ath_ops_s"
+   ]
+  },
+  {
+   "id": "biogen",
+   "bullets": [
+    "bio_ot_splice_s",
+    "bio_splice_tools_s",
+    "bio_gt_splicing",
+    "bio_scrnasequest",
+    "bio_pkpd"
+   ]
+  },
+  {
+   "id": "miami",
+   "bullets": [
+    "mia_atac_s",
+    "mia_wes_s",
+    "mia_methods",
+    "mia_partner",
+    "mia_clinical_s"
+   ]
+  },
+  {
+   "id": "cwru",
+   "bullets": [
+    "cw_bbb_s"
+   ],
+   "page_break_before": true
+  },
+  {
+   "id": "umass",
+   "inline": true,
+   "bullets": [
+    "um_aav"
+   ]
+  },
+  {
+   "id": "wustl",
+   "inline": true,
+   "bullets": [
+    "wu_mirna"
+   ]
+  },
+  {
+   "id": "nevada",
+   "inline": true,
+   "bullets": [
+    "nv_senescence"
+   ]
+  }
+ ],
+ "selected_publications_title": "Selected Publications",
+ "selected_only": true,
+ "single_pub_list": true,
+ "selected_publications": [
+  "Moro_NatImmunol_2022",
+  "scRNASequest_2023",
+  "PathwaySplice_2018",
+  "coMethDMR_NAR_2019",
+  "BBB_Bioinformatics_2017",
+  "Stelekati_PNAS_2022",
+  "Gokulan_CellRep_2023",
+  "Gupta_CancerRes_2021",
+  "Burgueno_IBD_2020",
+  "Xie_MolTher_2017",
+  "Arumov_CancerRes_2021",
+  "Dosch_MCT_2021",
+  "Chen_BMCGenomics_2016"
+ ],
+ "publications_footer": {
+  "text": "Complete publication list (all other papers and abstracts):",
+  "label": "Google Scholar",
+  "url": "https://scholar.google.com/citations?user=lzzVpQpzfqoC&hl=en&view_op=list_works&sortby=pubdate"
+ },
+ "reviewer_inline": false,
+ "reviewer_columns": 3
+}
