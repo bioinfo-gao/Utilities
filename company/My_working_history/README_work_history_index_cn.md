@@ -9,7 +9,7 @@
 | :--- | :---: | :---: |
 | [Miami_2016-2021_work_history_cn.md](Miami_2016-2021_work_history_cn.md) | Univ. of Miami，2016-10 → 2021-12 | 邮件为主要来源；按实验室列项目、角色、发表；工具方法；评审服务；待核对点 |
 | [GitHub_bioinformatics-gao_work_history_cn.md](GitHub_bioinformatics-gao_work_history_cn.md) | BU 硕士、UMass、Case Western、Miami 早期仓库 | 旧账号 10 个仓库；含 BBB 预测论文数据与代码、UMass PacBio HDR、Miami 咨询项目早期代码 |
-| [GitHub_bioinfo-gao_and_GitLab_inventory_cn.md](GitHub_bioinfo-gao_and_GitLab_inventory_cn.md) | 当前 GitHub 21 个仓库、GitLab | 按阶段归类；GitLab 公开项目 0 个 |
+| [GitHub_bioinfo-gao_and_GitLab_inventory_cn.md](GitHub_bioinfo-gao_and_GitLab_inventory_cn.md) | 当前 GitHub 21 个仓库、GitLab 4 个私有项目 | 按阶段归类；GitLab 已用只读令牌读取（AtacSeq 是同事 Aimin Yan 写的，不是你的作品） |
 | [Biogen_projects_inventory_cn.md](Biogen_projects_inventory_cn.md) | Biogen，2022-01 → 2023-10 | 此前已有，未改动 |
 
 ## 2. 全职业时间线
@@ -38,6 +38,6 @@
 | 2 | 邮箱里有第三方明文密码（Schatz 的 EGA 数据账号）和 `.smbcredentials`、`fstab` 转发件；是否需要处理由你定 | Miami 文档开头 |
 | 3 | DLBCL 病例数：简历 Takeda v8 写 753，邮件原文 775 | Miami 文档 §5 |
 | 4 | `MEME-Motif-Analysis` 归属 David 项目是推断 | 旧 GitHub 文档 §1 |
-| 5 | GitLab 私有项目看不到；需要你导出清单 | 当前 GitHub/GitLab 文档 §1 |
+| 5 | GitLab 令牌用完请 Revoke（含对话里贴过的那个）；`AtacSeq` 的作者归属已核对为 Aimin Yan | 当前 GitHub/GitLab 文档 §1 |
 | 6 | Miami 的 60 封未读转发件是否需要逐封读（耗时较大） | Miami 文档 §8 |
 | 7 | 2023-10 → 2026-02 的经历如何表述 | 本文 §2 |

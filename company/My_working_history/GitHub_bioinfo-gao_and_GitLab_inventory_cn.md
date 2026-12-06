@@ -4,13 +4,19 @@
 > 另一个旧账号 `bioinformatics-gao`（2015–2017，10 个仓库）见同目录 `GitHub_bioinformatics-gao_work_history_cn.md`。
 > 证据级别：**G** = 仓库根目录/README；**M** = 仅仓库元数据（名称、描述、日期、语言）。
 
-## 1. GitLab：Zhen-Gao
+## 1. GitLab：Zhen-Gao（2026-12-06 用只读令牌 `read_api`/`read_repository` 读取）
 
-| 项 | 结果 |
-| :--- | :---: |
-| 账号 | https://gitlab.com/Zhen-Gao，id 1743080，名字 Zhen Gao，**2017-11-01 起活跃** |
-| 公开项目 | **0 个**（GitLab API 返回空列表） |
-| 结论 | 里面如果有工作数据，全部是**私有项目**，我无权限看到。需要你导出项目清单（或在登录状态下给出 `https://gitlab.com/users/Zhen-Gao/projects` 的列表）才能整理 |
+> 账号 id 1743080，2017-11-01 注册；**共 4 个私有项目，0 个 group**。只读了项目元数据、文件列表、提交记录和 README，没读脚本逻辑。令牌存于 `~/.gitlab_readonly_token`（权限 600），**用完请到 GitLab 页面 Revoke**；对话里曾贴出过一个令牌，也请一并作废。
+> 你说的"Miami 期间加入的集体项目离职后被移除"在这里得到印证：`members/all` 里能看到的项目只有这 4 个，被移出的项目不会出现。
+
+| 项目 | 创建 / 最后活动 | 提交 | 内容 | 谁写的 | 对应工作 |
+| :--- | :---: | :---: | :--- | :---: | :---: |
+| `AtacSeq` | 2018-05-17 / 2018-06-26 | 91 次，2017-09-10 → 2018-04-13 | R 包 + bash 流程：安装 conda 环境（cutadapt、sambamba、samtools、picard、idr、pysam）、在 Pegasus 集群与本地运行 ATAC-seq（`atac_dnase_pipelines`，小鼠 mm10，样本如 IL2-at-16）、上传结果到 Dropbox、做 count 表、DESeq2 差异分析（`deseq2_wrappers`）、热图、ChIPseeker 注释、ChromHMM 注释、可及性与表达关联图；`inst/doc/todo.txt`；`DESCRIPTION` 仍是模板（作者栏未填） | **全部 91 次提交都是 Aimin Yan（用户名 aiminy）**；你是项目成员（Owner 50），另一成员 lilyAtGitlab（Lily Wang，Maintainer 30） | 对应 Malek 实验室的小鼠 ATAC-seq 时间序列项目。**这是同事 Aimin Yan 的流程，你是使用者或合作者；仓库里没有你的提交，不能写成你开发的** |
+| `getClusters` | 2018-03-26 | 3 次：Lily Wang 2017-12-31 初始化，你 2018-03-26 两次（"init"、"add to saparate folders"） | R 函数：`clusterLinePlot.R`、`combineDMRcpgs.R`、`corrHeatMap.R`、`pairwiseCorrPlot.R`；`SauravData/`、`data/` | Lily Wang（代码来源）；你整理目录 | 与 GitHub `getClusters` 同一份内容的 GitLab 镜像；DMR 方法评估（Mallik 等 2019） |
+| `MethyUtil` | 2018-03-26 | 0（空项目） | 无 | — | 与甲基化工具相关的空项目，无信息 |
+| `bio_backup` | 2023-10-25 | 1 次 "Initial commit" | 只有 GitLab 模板 README | — | 2023-10-25 与 GitHub `Splicing_temp` 同日建立，推测是 Biogen 离职时准备的备份仓库，**但里面没有内容** |
+
+**结论**：GitLab 里与"你本人做的工作"有关的只有 `getClusters` 的 2 次整理提交；`AtacSeq` 是证明你参与过 ATAC-seq 项目、并接触过完整分析流程的旁证，不是你的作品。
 
 ## 2. GitHub bioinfo-gao：21 个仓库，按工作阶段归类
 
