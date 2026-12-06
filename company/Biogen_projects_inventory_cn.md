@@ -50,7 +50,11 @@
 | PacBio 长读长 | `Tools_Pipelines/Pacbio/` | 2022-04 的一张基因表；平台任务里提到"长读长+短读长"，实际做了多少未核实 |
 | QuickOmics | `RNAseq-QuickOmics/` | 把 RNA-seq 结果交付到 QuickOmics 展示 |
 | LeafViz | `Tools_Pipelines/LeafViz*` | LeafCutter 的可视化 |
-| 培训与招聘材料 | `Module 1…`、`Interview Criteria and Questions.pdf` | 药物发现培训课件；面试材料可能说明你参与过招聘，未核实 |
+| 培训课件 | `Module 1…` | 药物发现培训课件 |
+| 招聘 | `Interview Criteria and Questions.pdf`、`interviewed_people.txt` | 已由你确认（见 B6） |
+
+#### B6. 招聘新员工 ｜ 2022–2023 ｜ 级别：用户口述 + 仓库旁证
+- 你全程参与招聘过程，新员工分在你的小组（TDS，SMN2 幻灯片致谢页与你并列），你是主要意见的五位面试官之一。日期、岗位名、候选人数未知。简历里写成通用表述，不写姓名。
 
 ## 3. 对应 Takeda 岗位（Data Scientist）的程度
 | JD 方向 | 可用项目 | 说明 |
@@ -67,4 +71,4 @@
 1. B1 的署名：流程是你"建立"还是"在已有流程上运行并扩展"？
 2. B2/B4 里你是"分析负责人"还是"分析人员之一"？幻灯片里你是汇报人，工作清单里你是 TB 联系人。
 3. 长读长（PacBio）你做过多少？
-4. 招聘/面试材料：是否参与过面试？（如有，可作"指导新员工"的证据。）
+4. ~~招聘/面试~~：已确认（B6）。
