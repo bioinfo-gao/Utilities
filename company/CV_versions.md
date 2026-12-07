@@ -52,3 +52,4 @@
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_OmicsAI_20261206_v3.pdf`（**方向 A 当前有效版**） | 方向 A | 方向 A v2 | 同上 |
 | 2026-12-06 | `CV/Short_form/CV_Zhen_Gao_ShortForm_PatientDataAI_20261206_v4.pdf`（**方向 B 当前有效版**） | 方向 B | 方向 B v3 | 同上 |
 | 2026-12-06 | **Short form 定稿清理**（用户指示：微小修改不改版本号） | — | — | `CV/Short_form/` 只保留 3 份、已去掉版本后缀：`CV_Zhen_Gao_ShortForm_20261206.pdf`（通用）、`…_OmicsAI_20261206.pdf`（方向 A）、`…_PatientDataAI_20261206.pdf`（方向 B）；即原 v4 / v3 / v4 的内容。其余旧 PDF 已删（均可从 git 提交 `84f8c1b`、`3873615` 等取回）。上面各行里的 v1–v4 名称现已不存在。以后微小修改直接覆盖同名文件，不加版本号 |
+| 2026-12-06 | `CV/Short_form/` 通用版与方向 B（同名覆盖，不改版本号） | 通用 / 方向 B | 同名文件 | 用户指示：删去 Biogen 的 “One of five core interviewers…”（配置去掉 `bio_hiring`；母版条目保留，Takeda v15 未动）。重建后与旧版 `pdftotext` 逐行比对只少这一行，仍 2 页 |

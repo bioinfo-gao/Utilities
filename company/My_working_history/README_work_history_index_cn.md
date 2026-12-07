@@ -8,6 +8,7 @@
 | 文件 | 覆盖 | 说明 |
 | :--- | :---: | :---: |
 | [Miami_2016-2021_work_history_cn.md](Miami_2016-2021_work_history_cn.md) | Univ. of Miami，2016-10 → 2021-12 | 邮件为主要来源；按实验室列项目、角色、发表；工具方法；评审服务；待核对点 |
+| [Miami_methylation_projects_summary_cn.md](Miami_methylation_projects_summary_cn.md) | Miami 甲基化项目（胃癌签名、DMR 方法评估、coMethDMR） | 2026-12-06 首次单独总结；邮件 2 封 + DMR-comparison/getClusters 仓库；写明未读部分 |
 | [GitHub_bioinformatics-gao_work_history_cn.md](GitHub_bioinformatics-gao_work_history_cn.md) | BU 硕士、UMass、Case Western、Miami 早期仓库 | 旧账号 10 个仓库；含 BBB 预测论文数据与代码、UMass PacBio HDR、Miami 咨询项目早期代码 |
 | [GitHub_bioinfo-gao_and_GitLab_inventory_cn.md](GitHub_bioinfo-gao_and_GitLab_inventory_cn.md) | 当前 GitHub 21 个仓库、GitLab 4 个私有项目 | 按阶段归类；GitLab 已用只读令牌读取（AtacSeq 是同事 Aimin Yan 写的，不是你的作品） |
 | [Biogen_projects_inventory_cn.md](Biogen_projects_inventory_cn.md) | Biogen，2022-01 → 2023-10 | 此前已有，未改动 |
