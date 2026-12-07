@@ -118,9 +118,10 @@
 
 | 项目 | 内容 | 我的角色 | 发表 | 证据 |
 | :--- | :---: | :---: | :---: | :---: |
-| 胃癌甲基化签名（Goel / Kandimalla / Izumi） | 17,754 个 p<0.05 探针；要求用 β 值而非 M 值、delta-β>0.15、再 LASSO/SVM | 抄送、参与 | Izumi 等 Gastroenterology 摘要 2018（"Methylation-Based Nomogram Predicts Recurrence in Gastric Cancer"） | E1 17e2e6a99d8b577d；P |
-| DMR 方法评估 | `getClusters`（Bumphunter / LASSO / comb-p）、`DMR-comparison`（comb-p，论文稿 2018-02-26 v2、Table 3） | 运行方法、做比较表 | **Mallik 等 Brief Bioinform 20(6):2224（2019）**，引用 137 | G；P |
+| 胃癌甲基化签名（Goel / Kandimalla / Izumi） | 17,754 个 p<0.05 探针；要求用 β 值而非 M 值、delta-β>0.15、再 LASSO/SVM | **做过一轮初始分析**（2017-06-01 与 Lily 的结果不一致，之后样本集被修正）；后续抄送。详见 [Miami_methylation_projects_summary_cn.md](Miami_methylation_projects_summary_cn.md) | Izumi 等 Gastroenterology 摘要 2018（"Methylation-Based Nomogram Predicts Recurrence in Gastric Cancer"） | E1 17e2e6a99d8b577d；P |
+| DMR 方法评估 | `getClusters`（Bumphunter / LASSO / comb-p）、`DMR-comparison`（comb-p，论文稿 2018-02-26 v2、Table 3） | 运行 comb-p、对 50 组训练/测试数据计时、补全 Table 3 运行时间表（已读 3 个脚本）；方法设计不是你做的 | **Mallik 等 Brief Bioinform 20(6):2224（2019）**，引用 137 | G；P |
 | coMethDMR | — | 作者之一 | **Gomez 等 NAR 47(17):e98（2019）**，引用 46 | P |
+| RRBS 的 Bismark 流程（Xue Xiao） | 约 2019 年：她给你一份流程纸片，你们讨论，你在纸上做了批注 | **只是学习，没有亲自跑过**（你口述）；**不计入工作经历**，不写进简历 | — | 用户提供的纸片照片 + 口述，见 methylation 总结 §7 |
 | PathwaySplice | — | 作者之一（第三位） | **Yan 等 Bioinformatics 34(18):3220（2018）** | P |
 
 ### 3.9 其他线索（只见主题行，E2）

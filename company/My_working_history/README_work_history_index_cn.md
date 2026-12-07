@@ -10,7 +10,7 @@
 | [Miami_2016-2021_work_history_cn.md](Miami_2016-2021_work_history_cn.md) | Univ. of Miami，2016-10 → 2021-12 | 邮件为主要来源；按实验室列项目、角色、发表；工具方法；评审服务；待核对点 |
 | [Miami_methylation_projects_summary_cn.md](Miami_methylation_projects_summary_cn.md) | Miami 甲基化项目（胃癌签名、DMR 方法评估、coMethDMR） | 2026-12-06 首次单独总结；邮件 2 封 + DMR-comparison/getClusters 仓库；写明未读部分 |
 | [GitHub_bioinformatics-gao_work_history_cn.md](GitHub_bioinformatics-gao_work_history_cn.md) | BU 硕士、UMass、Case Western、Miami 早期仓库 | 旧账号 10 个仓库；含 BBB 预测论文数据与代码、UMass PacBio HDR、Miami 咨询项目早期代码 |
-| [GitHub_bioinfo-gao_and_GitLab_inventory_cn.md](GitHub_bioinfo-gao_and_GitLab_inventory_cn.md) | 当前 GitHub 21 个仓库、GitLab 4 个私有项目 | 按阶段归类；GitLab 已用只读令牌读取（AtacSeq 是同事 Aimin Yan 写的，不是你的作品） |
+| [GitHub_bioinfo-gao_and_GitLab_inventory_cn.md](GitHub_bioinfo-gao_and_GitLab_inventory_cn.md) | 当前 GitHub 21 个仓库、GitLab 4 个私有项目 | 按阶段归类；GitLab 已用只读令牌读取（`AtacSeq` 仓库的 91 次提交全是 Aimin Yan 的；据你口述，你接手后做了绝大部分 ATAC-seq 工作但当时没用 git，所以仓库不能证明你的贡献） |
 | [Biogen_projects_inventory_cn.md](Biogen_projects_inventory_cn.md) | Biogen，2022-01 → 2023-10 | 此前已有，未改动 |
 
 ## 2. 全职业时间线
@@ -45,6 +45,9 @@
 | 2 | 邮箱里有第三方明文密码（Schatz 的 EGA 数据账号）和 `.smbcredentials`、`fstab` 转发件；是否需要处理由你定 | Miami 文档开头 |
 | 3 | ~~DLBCL 病例数 753 vs 775~~ 已了结：临床数据有重复和缺失，申请数 775 与分析数 753 不同；简历写 700+ | Miami 文档 §5 |
 | 4 | `MEME-Motif-Analysis` 归属 David 项目是推断 | 旧 GitHub 文档 §1 |
-| 5 | GitLab 令牌用完请 Revoke（含对话里贴过的那个）；`AtacSeq` 的作者归属已核对为 Aimin Yan | 当前 GitHub/GitLab 文档 §1 |
+| 5 | GitLab 令牌用完请 Revoke（含对话里贴过的那个）；`AtacSeq` 提交作者是 Aimin Yan，你的贡献以口述为准（简历可写"主导 ATAC-seq 分析"）| 当前 GitHub/GitLab 文档 §1 |
 | 6 | Miami 的 60 封未读转发件是否需要逐封读（耗时较大） | Miami 文档 §8 |
 | 7 | 2023-10 → 2026-02 的经历如何表述 | 本文 §2 |
+| 8 | 甲基化已单独总结；**Bismark/RRBS 只是向 Xue Xiao 学习，没有亲自跑过，不写进简历**（你口述） | [Miami_methylation_projects_summary_cn.md](Miami_methylation_projects_summary_cn.md) |
+| 9 | `CV_master.json` 的 Brief Bioinform 条目：作者 "Saurav Malek" 应为 **Mallik**，页码 "20:62224" 应为 **20(6):2224**；**我没改**，等你确认 | 甲基化总结 §6 |
+| 10 | 邮箱里还有一封 2015 年 UMass 集群账号通知（uid `14b93fb60b9c7841`）含明文密码；请确认账号已停用、密码未复用 | 本文 §3 |
