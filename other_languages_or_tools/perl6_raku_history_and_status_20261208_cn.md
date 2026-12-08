@@ -14,6 +14,8 @@
    科研生产使用；**在生物信息学中可以视为不存在**。
 4. **它对 Perl 的最大影响是反向的**：漫长的"Perl 6 即将取代 Perl 5"预期让 Perl 5 在 2000s 被视为过时，
    是 Perl 整体衰落的主要原因之一。
+5. **当年学 Perl 5 时见到的"Perl 6 前瞻语法"多数没有留下来**：从 Perl 6 借进 Perl 5 的智能匹配 `~~` 与 `given/when`
+   经历了"实验 → 宣布失败、计划移除 → 改为保留但默认关闭"的反复（§5，已对照官方 perldelta 核实）。Perl 5 核心知识则全部仍有用。
 
 ## 1. 时间线
 
@@ -73,7 +75,52 @@
 5. **时间窗口**：2000–2015 年间正是 Python（科学计算、数据分析、机器学习）、Ruby（Rails）、JavaScript（Node.js）崛起期，
    Perl 原本的"文本处理 + 胶水 + Web"地盘被全部分走。
 
-## 5. 对我的意义
+## 5. Perl 5 学习者见过的"Perl 6 语法"，后来怎样了
+
+> 本节针对一个具体经历：2000s–2010s 学 Perl 5 时，会不断读到"Perl 6 的新语法"或"从 Perl 6 移植来的特性"，
+> 它们变化大、互不兼容，直到 Perl 6 发布也很难理清。**这种混乱是结构性的，不是学习方法的问题**：
+> 那十几年里 Perl 5 与 Perl 6 的边界本身一直在移动。
+
+### 5.1 三个来源与各自的结局
+
+| 来源 | 当时见到的语法 | 结局 |
+| :--- | :---: | :---: |
+| **Perl 5.10（2007）通过 `use feature` 移植回来的特性** | `say`、`state`、`//`（defined-or） | **留下来了**，至今稳定可用 |
+| 同上 | `given/when`（`switch` feature）、智能匹配 `~~`（smartmatch） | 实验特性 → 5.38 宣布"实验失败"并计划在 5.42 移除 → **5.42 又改为保留**，但默认关闭（见 §5.2） |
+| **CPAN 上的 `Perl6::*` 仿真模块** | `Perl6::Say`、`Perl6::Junction`、`Perl6::Form`、`Perl6::Slurp` 等 | 社区作者按当时的设计文档写的仿真，**不代表 Perl 6 最终的样子**；如今基本无人维护 |
+| **Apocalypse / Synopsis 设计文档、Pugs 时期示例代码与书籍** | sigil 不变（`@array[0]`）、`.` 做方法调用、`~` 做字符串连接、junction、grammar | 设计反复修改多轮；2015 年 6.c 与早期文档有不少出入，按旧文档写的代码在 Rakudo 上常常不能运行 |
+
+### 5.2 智能匹配与 given/when 的反复（官方 perldelta 核实）
+
+| Perl 版本 | 状态 | 官方原文要点 |
+| :--- | :---: | :---: |
+| 5.10.0（2007） | 引入，从 Perl 6 设计借来 | — |
+| 5.18（2013） | 重新标为 experimental，使用即警告 | 规则过于复杂、难以预测 |
+| **5.38（2023）** | **deprecated** | "we are declaring the experiment a failure"；"These features will be entirely removed from perl in v5.42.0" |
+| **5.42（2025）** | **未移除，改为放在 feature 开关后** | "After extensive discussion their removal has been indefinitely postponed" |
+
+5.42 之后的具体规则：
+
+- 智能匹配需要 `smartmatch` feature：在 5.40 及以前的 feature bundle 中默认开启，**5.41 及以后的 bundle（含 `use v5.42`）中关闭**，
+  可用 `use feature "smartmatch";` 单独打开。
+- `given/when` 需要 `switch` feature：在 v5.9.5–v5.34 的 bundle 中默认开启，**5.35 及以后关闭**，可用 `use feature "switch";` 单独打开。
+
+来源：[perl5380delta](https://perldoc.perl.org/perl5380delta)、[perl5420delta](https://perldoc.perl.org/perl5420delta)（2026-12-08 查阅）。
+
+**对本机的实际影响**：本机系统 perl 为 5.34.0、conda 环境内为 5.32.1，都早于 5.38 ⇒ 老代码里的 `given/when`、`~~`
+仍可运行（只出 experimental 警告）。将来若环境升级到 5.42 且脚本写了 `use v5.42`，这些语法会直接报错，需要显式打开对应 feature。
+
+### 5.3 当年学的哪些仍然有价值
+
+| 学过的内容 | 今天的价值 |
+| :--- | :---: |
+| Perl 5 核心：正则、哈希、引用、上下文、一行流、CPAN 模块用法 | **全部仍有用**：读 VEP、Bismark、RepeatMasker、AGAT、Trim Galore 源码与报错靠的就是它（见姊妹文档 §1） |
+| 正则思维、哈希驱动的数据处理习惯 | 直接迁移到 Python（`re`、`dict`）和 awk |
+| `say` / `state` / `//` | 仍是 Perl 5 的正式语法 |
+| `given/when`、`~~` | 只需能读懂老代码；新代码不要用 |
+| `Perl6::*` 模块与早期 Perl 6 设计文档里的语法 | 没有实际用途；它们追的是一个从未稳定过的目标 |
+
+## 6. 对我的意义
 
 | 问题 | 判断 |
 | :--- | :---: |
