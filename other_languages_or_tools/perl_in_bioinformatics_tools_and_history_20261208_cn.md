@@ -40,7 +40,7 @@ head -1 /home/gao/.conda/envs/regular_bioinfo/bin/fastqc     # => #!/usr/bin/env
 ### 1.1 按"Perl 在其中的角色"分三类
 
 | 角色 | 工具（✔ = 本机实测为 Perl） | 说明 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | **A. 整个工具就是 Perl** | AGAT ✔、RepeatMasker ✔、TRUST4 后处理 ✔、T1K 入口 ✔、Trim Galore、Bismark、Ensembl VEP、ANNOVAR、Prokka、MAKER、BRAKER、PASA / EVidenceModeler、Circos、vcftools 的 `vcf-*` 工具集、OrthoMCL | 改参数/排错都在 Perl 层 |
 | **B. 计算核心是 C/C++/Java，入口是 Perl 包装** | fastqc ✔（核心 Java）、hisat2 ✔、bowtie2 ✔（mag 环境 2.5.5）、kraken2 ✔、RSEM（`rsem-calculate-expression`）、Trinity（`Trinity` 主控脚本） | 性能与 Perl 无关；但参数解析、调子程序、报错信息来自 Perl |
 | **C. 附带的小工具脚本** | samtools 的 `*2sam.pl` / `wgsim_eval.pl` ✔、bcftools `plot-vcfstats` ✔、BLAST+ `update_blastdb.pl` ✔、cd-hit 的 `clstr2txt.pl` 等 | 可有可无，常被替代 |
@@ -59,7 +59,7 @@ head -1 /home/gao/.conda/envs/regular_bioinfo/bin/fastqc     # => #!/usr/bin/env
 ### 1.3 排错时要认得的 Perl 报错
 
 | 报错 | 根因 | 处理 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | `Can't locate Foo/Bar.pm in @INC` | 缺 Perl 模块；或 `#!/usr/bin/env perl` 解析到了**系统 perl**（环境未激活）而模块装在 conda perl 里 | 用 `conda run -n <env>` 跑；`which perl` 确认；缺模块就 `mamba install perl-foo-bar` |
 | `perl: warning: Setting locale failed` | `LANG`/`LC_ALL` 指向系统未生成的 locale | 无害，可 `export LC_ALL=C.UTF-8` 消除 |
 | 两个环境的模块互相污染 | 用户 shell 里设置了 `PERL5LIB`，被所有 perl 继承 | `env | grep PERL` 检查，运行前 `unset PERL5LIB` |
@@ -68,7 +68,7 @@ head -1 /home/gao/.conda/envs/regular_bioinfo/bin/fastqc     # => #!/usr/bin/env
 ## 2. Perl 语言本身的兴衰
 
 | 时期 | 事件 | 意义 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | 1987 | Larry Wall 发布 Perl 1.0 | 定位：比 awk/sed 强、比 C 快写的"报表与文本处理语言" |
 | 1994 | Perl 5 | 引入模块、引用、面向对象 → 可写大型程序；CPAN（1995）成为最早的大型语言包仓库 |
 | 1995–2003 | Web 早期 CGI 的事实标准 | "互联网的胶带"（duct tape of the Internet）；LAMP 中的 P 最早就指 Perl |
@@ -109,7 +109,7 @@ head -1 /home/gao/.conda/envs/regular_bioinfo/bin/fastqc     # => #!/usr/bin/env
 ### 3.3 衰落（约 2010 至今）：被三股力量分层接走
 
 | 被接走的层 | 接手者 | 关键原因 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | **统计分析** | R / Bioconductor（2001 起） | DESeq2、edgeR、limma 等统计方法只在 R 里有；Perl 从未进入这一层 |
 | **通用分析与新工具开发** | Python（Biopython 2000 起；NumPy/pandas/Jupyter；后来 scanpy、深度学习） | 可读性好、数值生态完整、教学首选；机器学习时代彻底拉开差距 |
 | **流程编排（胶水）** | Snakemake（2012）、Nextflow（2013）、WDL/CWL；nf-core（2018） | 这本来是 Perl 最核心的地盘；专用工作流引擎提供了断点续跑、容器、集群调度，手写 Perl 胶水失去存在理由 |
@@ -134,7 +134,7 @@ head -1 /home/gao/.conda/envs/regular_bioinfo/bin/fastqc     # => #!/usr/bin/env
 ## 4. 对我工作的建议
 
 | 情景 | 建议 |
-| :--- | :--- |
+| :--- | :---: |
 | 写新脚本 / 新分析 | 不用 Perl；Python 为主，统计用 R |
 | 碰到 Perl 工具报错 | 先 `which perl` + `head -1 <工具>` 确认用的是哪个 perl，再看 §1.3 表 |
 | 要改 VEP / AGAT / RepeatMasker 行为 | 优先查命令行参数与插件；确需改源码时只读懂相关子程序，不重写 |

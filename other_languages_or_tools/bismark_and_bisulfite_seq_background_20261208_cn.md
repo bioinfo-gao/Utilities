@@ -50,7 +50,7 @@
 ### 1.3 实验类型
 
 | 类型 | 原理 | 覆盖范围 | Bismark 关键差异 |
-| :--- | :---: | :---: | :--- |
+| :--- | :---: | :---: | :---: |
 | WGBS | 全基因组 | 约 2800 万个人类 CpG 中的大部分 | 需去重；比对率通常 50–80% |
 | RRBS | MspI（CCGG）酶切 + 片段大小选择 | 富集 CpG island / 启动子，约占 CpG 的 5–10% | **禁止去重**；Trim Galore 需 `--rrbs` |
 | PBAT / 单细胞 BS（scBS-seq 等） | 先转化后加接头，随机引物 | 视测序量 | `--pbat` 或 `--non_directional`；常用 `--local` 或单端比对 |
@@ -61,7 +61,7 @@
 BS 转化后两条链不再互补，PCR 后存在 4 种可能的链来源：
 
 | 缩写 | 含义 |
-| :--- | :--- |
+| :--- | :---: |
 | OT | original top strand |
 | CTOT | complementary to original top |
 | OB | original bottom strand |
@@ -86,7 +86,7 @@ BS 转化后两条链不再互补，PCR 后存在 4 种可能的链来源：
 6. 结果写入 BAM 的 **`XM` 标签**（甲基化调用字符串），每个字符对应 read 一个位点：
 
 | 字符 | 含义 |
-| :--- | :--- |
+| :--- | :---: |
 | `Z` / `z` | CpG 中的 C，甲基化 / 未甲基化 |
 | `X` / `x` | CHG，甲基化 / 未甲基化 |
 | `H` / `h` | CHH，甲基化 / 未甲基化 |
@@ -100,7 +100,7 @@ BS 转化后两条链不再互补，PCR 后存在 4 种可能的链来源：
 ## 3. 标准流程
 
 | 步骤 | 命令 | 产物 | 要点 |
-| :--- | :---: | :---: | :--- |
+| :--- | :---: | :---: | :---: |
 | 0. 修剪 | `trim_galore`（RRBS 加 `--rrbs`；PBAT / EM-seq 按 Trim Galore 文档调整 `--clip_r1/--clip_r2`） | 修剪后 FASTQ | Trim Galore 同为 Krueger 开发、同样是 Perl；RRBS 需去掉 MspI 末端补平引入的人工 C |
 | 1. 建索引 | `bismark_genome_preparation <genome_dir>` | `Bisulfite_Genome/` | 一次性；可用 `--hisat2` 建 HISAT2 版 |
 | 2. 比对 | `bismark --genome <dir> -1 R1 -2 R2` | `*_bismark_bt2_pe.bam` + 比对报告 | `--parallel N`、`--non_directional`、`--pbat`、`--local` |
@@ -112,7 +112,7 @@ BS 转化后两条链不再互补，PCR 后存在 4 种可能的链来源：
 ### 3.1 关键输出格式：`.bismark.cov.gz`
 
 | 列 | 内容 |
-| :--- | :--- |
+| :--- | :---: |
 | 1 | chromosome |
 | 2 | start（1-based） |
 | 3 | end |
@@ -132,7 +132,7 @@ BS 转化后两条链不再互补，PCR 后存在 4 种可能的链来源：
 ## 4. 下游分析与替代工具
 
 | 环节 | 常用工具 | 说明 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | 比对（替代 Bismark） | bwa-meth | 基于 BWA-MEM，更快，适合大规模 WGBS |
 | 甲基化提取（配 bwa-meth） | MethylDackel | 也可读 Bismark BAM |
 | 一体化 | Biscuit | 同时做 SNP 与甲基化 |
@@ -143,7 +143,7 @@ BS 转化后两条链不再互补，PCR 后存在 4 种可能的链来源：
 ## 5. 常见陷阱（重点）
 
 | 陷阱 | 后果 | 规避 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | **RRBS 做了去重** | 大量真实 reads 被删除，覆盖度锐减；结果仍"看起来正常" | RRBS / 扩增子跳过 `deduplicate_bismark` |
 | **库类型设错** | 比对率异常低，程序不报错 | 先查试剂盒说明；看报告中 4 种链分布 |
 | **用 CHH 甲基化率估计转化率** | 神经元、ES 细胞、卵母细胞中非 CpG 甲基化真实存在 ⇒ 低估转化率 | 用 **unmethylated lambda DNA spike-in**（转化率通常要求 ≥ 99%）；或线粒体 DNA 作为参考（有争议） |

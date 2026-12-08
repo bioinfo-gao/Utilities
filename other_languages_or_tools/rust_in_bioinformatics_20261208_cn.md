@@ -28,7 +28,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 截至 2026-12-08 扫描 `/home/gao/.conda/envs/*/bin/` 的结果：
 
 | 工具 | 所在环境 | 用途 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | salmon 2.7.0 | splicing | 转录本定量（Rust 重写版，见 §1.2） |
 | skani 0.2.0 | mag_biobakery | 基因组 / MAG 间 ANI 计算 |
 | uv / uvx | splicing | Python 包管理器 |
@@ -55,7 +55,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 `site-packages` 中含 Rust 运行时的扩展模块：
 
 | 包 | 所在环境 | 作用 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | polars | majiq、qc_env、regular_bioinfo、splicing | 高性能 DataFrame（pandas 替代） |
 | pydantic_core | 5 个环境 | 数据校验（很多工具的依赖） |
 | rpds | 6 个环境 | 持久化数据结构（jsonschema 依赖） |
@@ -64,7 +64,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 ## 2. Rust 语言本身
 
 | 年份 | 事件 |
-| :--- | :--- |
+| :--- | :---: |
 | 2006 | Graydon Hoare 个人项目起步 |
 | 2009 | Mozilla 开始赞助（目标：写一个更安全的浏览器引擎，即后来的 Servo） |
 | **2015** | **Rust 1.0** 发布，承诺稳定性向后兼容 |
@@ -76,7 +76,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 ### 2.1 核心设计
 
 | 特性 | 说明 | 对比 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | **所有权与借用检查** | 编译期保证没有悬垂指针、重复释放、数据竞争 | C/C++ 的这些错误是运行期 segfault 或静默错误结果 |
 | **无垃圾回收** | 内存在所有者离开作用域时释放 | 性能可预测，与 C/C++ 同级；Java/Go 有 GC 停顿 |
 | **零成本抽象** | 迭代器、泛型、trait 编译后与手写循环一样快 | Python 的抽象有运行开销 |
@@ -97,7 +97,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 ### 3.2 主要工具与库（按领域）
 
 | 领域 | 工具 / 库 | 说明 |
-| :--- | :---: | :--- |
+| :--- | :---: | :---: |
 | **基础库** | rust-bio | 通用算法库（序列比对、FM-index、模式匹配）；Köster 2016 *Bioinformatics* |
 | | rust-htslib | htslib 的 Rust 绑定（读写 BAM/VCF/CRAM），依赖 C 库 |
 | | **noodles** | **纯 Rust** 实现 SAM/BAM/CRAM/VCF/BCF/GFF/GTF/FASTA/FASTQ 等格式；salmon 2.x 即使用它 |
@@ -130,7 +130,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 ### 3.4 局限
 
 | 局限 | 说明 |
-| :--- | :--- |
+| :--- | :---: |
 | 统计与可视化生态弱 | 没有对应 Bioconductor / scanpy / ggplot2 的东西；Rust 不会进入"分析层" |
 | htslib 仍是 C | 很多工具仍通过 rust-htslib 依赖 C 库；noodles 是纯 Rust 替代但功能覆盖仍在追赶 |
 | 开发门槛 | 学术项目人手少，借用检查器让快速原型变慢 |
@@ -149,7 +149,7 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 ## 5. 对我工作的建议
 
 | 情景 | 建议 |
-| :--- | :--- |
+| :--- | :---: |
 | 选工具 | 同等功能下 Rust 实现通常更快、更少崩溃，可优先考虑；但 0.x 版本要关注输出格式变动 |
 | salmon 版本 | **同一批样本不混用 1.x 与 2.x**；Methods 写具体版本；与 nf-core/rnaseq（1.10.1）结果对比前先确认版本 |
 | 安装 | 一律 `mamba install -c bioconda <tool>`（预编译二进制），无需 Rust 工具链；本机未装 `cargo` / `rustc` |
