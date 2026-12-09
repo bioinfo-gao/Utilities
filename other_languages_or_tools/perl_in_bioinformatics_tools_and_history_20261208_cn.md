@@ -111,9 +111,15 @@ head -1 /home/gao/.conda/envs/regular_bioinfo/bin/fastqc     # => #!/usr/bin/env
 | 被接走的层 | 接手者 | 关键原因 |
 | :--- | :---: | :---: |
 | **统计分析** | R / Bioconductor（2001 起） | DESeq2、edgeR、limma 等统计方法只在 R 里有；Perl 从未进入这一层 |
-| **通用分析与新工具开发** | Python（Biopython 2000 起；NumPy/pandas/Jupyter；后来 scanpy、深度学习） | 可读性好、数值生态完整、教学首选；机器学习时代彻底拉开差距 |
+| ~~**通用分析与新工具开发**~~ | ~~Python（Biopython 2000 起；NumPy/pandas/Jupyter；后来 scanpy、深度学习）~~ | ~~可读性好、数值生态完整、教学首选；机器学习时代彻底拉开差距~~ |
+| **日常分析（2010s）**（更正） | **R + Bash**：R 做下游统计与作图，Bash 串上游流程与集群作业 | 用户亲历：2016 年起职业工作与同行交流中 R 绝对主导、Bash 工作量与 R 相当（见[反思文档](python_mainstream_claim_2015_reflection_20261208_cn.md)） |
+| **新工具开发与机器学习**（更正） | Python 逐步上升；2018 年 scanpy、深度学习之后明显扩大 | 在开发者与 CS / ML 背景人群中先上升，进入分析者的日常主力要晚得多 |
 | **流程编排（胶水）** | Snakemake（2012）、Nextflow（2013）、WDL/CWL；nf-core（2018） | 这本来是 Perl 最核心的地盘；专用工作流引擎提供了断点续跑、容器、集群调度，手写 Perl 胶水失去存在理由 |
 | **高性能核心** | C/C++、Rust、Java | Perl 从来不负责这一层，没有变化 |
+
+**一手时间点（用户亲历，2026-12-08 补充）**：2013 年工作中 Perl、R、Bash 并用，Perl 用得最多；2016 年成为职业分析师时，
+R 已是下游绝对主流，Perl 基本消失，很多分析师开始尝试 Python。⇒ 在日常分析层面，Perl 的退出集中发生在 **2013–2016 年**，
+比上表"约 2010 至今"的笼统说法更晚、更快。详见[反思文档 §2.0](python_mainstream_claim_2015_reflection_20261208_cn.md)。
 
 另外两个推力：
 
