@@ -142,9 +142,12 @@ grep -ca '/rustc/' /home/gao/.conda/envs/<env>/bin/<tool>     # >0 即含 Rust �
 | 层 | 1990s–2000s | 2010s | 2020s |
 | :--- | :---: | :---: | :---: |
 | 高性能核心 | C / C++ | C / C++、Java | C / C++、**Rust** |
-| 胶水与流程 | **Perl**、shell | Python、Snakemake、Nextflow | Nextflow / nf-core、Snakemake |
+| 胶水与流程 | **Perl**、shell | ~~Python、Snakemake、Nextflow~~ → **Bash 为主**；Snakemake、Nextflow 已出现 | Nextflow / nf-core、Snakemake |
 | 统计分析 | S / R | R / Bioconductor | R / Bioconductor、Python |
-| 通用分析 / ML | Perl、Python | Python | Python（底层大量 Rust / C++ 扩展） |
+| 通用分析 / ML | Perl、Python | ~~Python~~ → **日常分析 R 主导**；Python 在工具开发与 ML 人群中上升 | Python（底层大量 Rust / C++ 扩展） |
+
+> 2010s 列已按用户亲历更正（原说法划去保留），理由见
+> [python_mainstream_claim_2015_reflection_20261208_cn.md](python_mainstream_claim_2015_reflection_20261208_cn.md)。
 
 ## 5. 对我工作的建议
 
