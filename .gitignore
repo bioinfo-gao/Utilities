@@ -27,4 +27,6 @@ Server/nextflow_pipeline/logs/watchdog_migrate_H2_0729.log
 Server/nextflow_pipeline/logs/drop_old_source_H2_0730.log
 
 # --- pre-commit hook 自动追加 2026-12-10 ---
+
+# --- pre-commit hook 自动追加 2026-12-10 ---
 /work_logs/Working_History/Biogen_2022-2023/reconstructed/00_config/pipeline.env
