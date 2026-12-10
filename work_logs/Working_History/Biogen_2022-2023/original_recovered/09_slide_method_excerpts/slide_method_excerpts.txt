@@ -1,0 +1,843 @@
+# Verbatim slide text (and speaker notes) of the slides that the reconstructed scripts 03/10-15 cite.
+# Extracted 2026-12-08 from the .pptx files in github.com/bioinfo-gao/Splicing_temp @ b389d13 with a stdlib zip/XML
+# reader (a:t runs joined, one paragraph per line). Lines containing URLs were removed. Figures/tables-as-images are not
+# captured; table cells come out one per line in row order.
+
+====================================================================================================
+SOURCE: 01_Projects/TST11872/analysis/HTT_OT_20221122_ZG.pptx
+WHY: dose design / IC50 fold table; donor-site sequences of on/off targets  (used by script 14, 11)
+====================================================================================================
+--- slide 3 ---
+RNA-seq Study #1
+7189L WT Cell lines:
+iPSCs (100K) 
+NGN2 (DIV14, 200K)
+Treatment:
+24hr
+Replicates:
+3 biological
+Total Samples:
+114 (9 cpds + DMSO)
+Goal:  Transcriptome-wide RNA-seq of Benchmark/competitor HTT splice modulators and current BIIB lead compounds in neurons and proliferating cell type for off-target profiling.
+Compound
+CRL HTRF IC50 (nM)
+Internal HTRF IC50 (nM)
+Internal iPSC qPCR IC50 (nM)
+Internal NGN2 qPCR IC50 (nM)
+~3x IC50 Dose (nM)
+Actual X-fold IC50 (iPSC)
+Actual X-fold IC50 (NGN2)
+~10x IC50 Dose (nM)
+Actual X-fold IC50 (iPSC)
+Actual X-fold IC50 (NGN2)
+Notes
+BIO-1755497
+121
+4
+10.75
+3.023
+12
+1.12
+3.97
+40
+3.72
+13.23
+Branaplam
+BIO-2006152
+87
+15
+14.14
+7.6185
+45
+3.18
+5.91
+150
+10.61
+19.69
+PTC-518 guess
+BIO-2059811
+87
+Expected <100nM
+101.5
+65.19
+261
+2.57
+4.00
+870
+8.57
+13.35
+PTC different core
+BIO-2135644
+100
+Expected <100nM
+81.68
+68.31
+300
+3.67
+4.39
+1000
+12.24
+14.64
+PTC different core
+BIO-2136770
+100
+Expected <100nM
+41
+24.59
+300
+7.32
+12.20
+1000
+24.39
+40.67
+Close PTC518 analog
+BIO-1949634
+1500
+6200
+357.55
+289
+3000
+8.39
+10.38
+10000
+27.97
+34.60
+Risdiplam
+BIO-2060573
+5780
+670
+298.2
+271.5
+3000
+10.06
+11.05
+10000
+33.53
+36.83
+Internal lead/different core
+BIO-2070692
+560
+50
+140.4
+104.4
+1680
+11.97
+16.09
+5600
+39.89
+53.64
+Remix example
+BIO-2060884
+370
+240
+113.8
+105.9
+3700
+32.51
+34.94
+10000
+87.87
+94.43
+Internal lead
+DMSO
+-
+-
+-
+-
+-
+-
+-
+Determined after RNAseq study
+Determined after RNAseq study
+Determined after RNAseq study
+*Dosed correctly and used as reference across RNAseq studies
+[notes] 6
+--- slide 6 ---
+On-Targets and Off-Targets sequences
+Doner Splice Site Consensus
+AG|GTRAG
+Gene Names
+Risdiplam Consensus Binding sequence 
+HTT
+                   AGA|GTTAG
+APLP2
+GA|GTAAG
+FOXM1-inside
+GA|GTAAG
+FOXM1-border
+CA|GTAAG
+SLC25A17-inside
+GA|GTAAG
+SLC25A17-border
+AG|GTTAA
+ref: 
+Ratni Roche review, Progress Medicinal Chem V58, 2019 
+Anuradha Bhattacharyya et. Al. Nature Comm. 2021
+[notes] 16
+--- slide 43 ---
+On-Targets and Off-Targets sequences
+Doner Splice Site Consensus
+AG|GURAGU
+Gene Names
+Risdiplam Consensus Binding sequence 
+SMN2
+GA|GTAAGT
+APLP2
+GA|GTAAGT
+FOXM1-inside
+GA|GTAAGT
+FOXM1-border
+CA|GTAAGT
+SLC25A17-inside
+GA|GTAAGA
+SLC25A17-border
+AG|GTTAAA
+(ref: Ratni Roche review, Progress Medicinal Chem V58, 2019)
+
+====================================================================================================
+SOURCE: 04_Presentations/20230621_SMN2_analysis_plan.pptx
+WHY: PSI definition, tool thresholds (notes), union of DSG, worked PSI example, 5'ss motif and mismatch analysis  (used by script 13, 03, 11)
+====================================================================================================
+--- slide 7 ---
+Percent Spliced In (PSI) is used as a measure of local exon usage
+7
+ Measure1: Percent Spliced In : e.g., exon skipping: PSI= 
+C1
+C2
+C1+C3
+C1+2*C2+C3
+Measure2: dPSI = PSItreatment - PSIcontrol
+Focus on local splicing event rather than quantification of full splice isoforms 
+C3
+Example: SMN2 exon7
+	      PSI(Risd)=1.0 (100% inclusion)
+              PSI(DMSO)=0.4 (40% inclusion)
+           dPSI=0.6 (60 percent-point difference)
+C1
+C1+C2
+≈
+[notes] 8
+--- slide 8 ---
+Three different algorithms are used for local splice analysis
+8
+Input: read counts from RNA-seq
+Output: PSI, dPSI, statistical significance
+[with Eric Marshall, Ellen Tsai, Jessica Hurt]
+Each algorithm uses  
+              (1) different definition of PSI
+              (2) different statistical models
+Which algorithm is the best?
+If not identified, what do we do?
+[notes] rMATS: FDR<0.05, dPSI> 0.30             
+Leafcutter: FDR<0.05, dPSI > 0.20
+Majiq: P(dPSI) > 0.90, E(dPSI)>0.30
+9
+--- slide 9 ---
+Union of DSGs from three algorithms are used
+9
+*|dPSI|>0.3, 0.2 (lc) / p.adj<0.05 / PdPSI>0.9 (mj)
+004nM
+iPSC-MN
+(GM24468D)
+040nM (EC50)
+120nM
+400nM
+Risdiplam:
+Pass filter*
+Not passed
+Not all genes overlap across algorithms
+There is no clear single result that encompasses the rest
+	(2.1) some discrepancy can be explained by annotated vs novel exon usage
+(3) Actual pile ups of sequencing reads support the detected genes
+ All the genes passed filter from three algorithms are considered as DSG. 
+Genes with at least one event that pass significance and dPSI filter*
+                                  (“gene-level summary”)
+Union per dose
+[notes] rMATS: FDR<0.05, dPSI> 0.30             
+Leafcutter: FDR<0.05, dPSI > 0.20
+Majiq: P(dPSI) > 0.90, E(dPSI)>0.30
+10
+--- slide 20 ---
+The difference in SMN2 dPSI between algorithms comes from varying definitions of “PSI”
+rMATS : does not even use the word PSI, just called “Inclusion Level Difference”
+Leafcutter: “Percent Spliced In”
+Majiq: “Percent Selected Index” (one junction at a time)
+Example: 
+C3=29
+C1=16
+C2=20
+<DMSO>
+C3=79
+C1=54
+C2=0
+<RG7916>
+rMATS
+C1+C3
+C1+2*C2+C3
+ Leafcutter
+ C1+C3
+  C1+C2+C3
+                Majiq
+       C1                   C3
+    C1+C2              C2+C3   
+or
+0.53
+1.0
+0.69
+1.0
+0.44 or 0.59
+1 or 1
+Delta
+0.47
+0.31
+0.56 or 0.41
+--- slide 27 ---
+Off-target splicing statistics for three compounds tested in SMA fibroblast and iPSC-MN
+Fibroblast: more splice off-targets
+     are detected than reported
+Fibroblast ≠ iPSC-MN:  
+~25% of DSG are shared
+iPSC-MN: ~40% off-targets 
+   are cell-line specific 
+Off-targets can have    
+   mismatched motifs
+Risdiplam has fewer off-targets 
+    than Branaplam
+Cell lines
+Number of DSG
+Current expr only
+Publication[1] only
+     |dPSI|>0.3
+In both
+Unique to cell line
+In all 3
+In 2 cell lines
+Number of off-targets is 
+      similar to fibroblast
+BIO
+1790727
+Branaplam
+Risdiplam
+1
+2
+3
+…
+Number of DSG
+Fibroblast only
+iPSC-MN only
+Shared
+Number of DSG
+Most enriched
+3-mismatch
+5-mismatch
+(*EC50)
+[1] Sivaramakhrisian, 2017
+--- slide 28 ---
+Near 5’SS, AnGA|GTAAG is found as enriched motif
+Homer, background matched by ±5bp from random exons
+HNDS0006_01, dPSI>0.3
+40nM
+120nM
+400nM
+(The other cell lines showed very similar results)
+(±100bp also showed very similar result)
+iPSC-MN + Risdiplam, “Spliced Exon” from rMATS only, ±5bp from the end of the exon
+HNDS0006_01, dPSI>0.1
+comparison: Sivaramakrishnan, 2017
+(“AAAAAGAAAGAAA” was not detected in the internal dataset)
+--- slide 29 ---
+Campagne 2019
+A-1G becomes an off-target only when canonical TAAG is not in place
+SMN-C5
+Risdiplam
+num. mismatch
+From AnGAGTAAG
+6
+5
+4
+3
+2
+1
+0
+-5-4-3-2-1 1 2 3 4 5 
+-5-4-3-2-1 1 2 3 4 5 
+ splicing of off-targets with mismatches might have different structure with compound-bound form
+Probably GGTnnn became a weak binding site as it lost AAG to nnn, and splicing on this weak site can be enhanced by risdiplam. If the sequence were GGTAAG, it would have been spliced well to begin with, just like Campagne paper. (Sue Swalley)
+--- slide 30 ---
+Genes with mismatches often have high PSI in DMSO
+iPSC-MN from HNDS0030-01 cell line
+(1x EC50)
+(10x EC50)
+Num.mismatch
+dPSI=0.3
+dPSI=-0.3
+(DMSO)
+(risdiplam)
+Many of genes with < 2 mismatches (blue and teal ) have PSI_ref<0.5
+(1.1) Genes with <2 mismatches often have dPSI>0.3  (as in slide 18)
+Most of the genes with >3 mismatches (orange~red) have PSI_ref > 0.8, hence only have ~0.2 dPSI room to change. 
+        (2.1) This is consistent with “G|GT” – the ‘canonical’ site -  that appears for genes with > 3 mismatches. 
+(2.2) At 10x EC50, some of genes with >3 matches also have low PSI_ref, and low PSI_alt.
+--- slide 31 ---
+Off-targets can have mismatched motifs, across all doses of risdiplam in iPSC-MN
+num. mismatch
+From AnGAGTAAG
+6
+5
+4
+3
+2
+1
+0
+1. 0.1 vs 0.3: Low dPSI threshold allows more fraction of mismatched motifs 
+             => mismatched motifs have lower probability of getting spliced. 
+2. Across dose: Fraction of num.mismatch do not change much as a fnc 
+        of increasing dose => off-target motifs are expected to have similar EC50
+-5-4-3-2-1 1 2 3 4 5 
+-5-4-3-2-1 1 2 3 4 5 
+Position
+1~2 : always GT 
+   -1 : AG, canonical 5’ss?
+3~5 : AAG fades 
+    -3: AN from 1 mismatch on. 
+dose
+dPSI
+dose
+dPSI
+>
+speculation:
+HTT:   CAGAGTAAGGGGG
+
+====================================================================================================
+SOURCE: 04_Presentations/ZG/For_Dann_personal_meet/HTT_20220713_ZG.pptx
+WHY: 2022 version of the three PSI formulas (LeafCutter written as C1/(C1+C2+C3))  (used by script 13)
+====================================================================================================
+--- slide 6 ---
+Differential Algorithm 
+51
+50
+49
+49N
+48
+C2
+rMATS
+C1
+C3
+   C1+C3
+-------------
+C1+2C2+C3
+leafcutter
+     C1
+-------------
+C1+C2+C3
+rMATS
+   C1
+------------  + 
+C1+C2
+   C3
+-------------
+C2+C3
+
+====================================================================================================
+SOURCE: 04_Presentations/ZG/For_Dann_personal_meet/SMA/Bioinformatics_consideration-1005-2022.pptx
+WHY: RASL-seq rationale, donor sequences, genes with largest |dPSI|, sashimi examples  (used by script 15)
+====================================================================================================
+--- slide 2 ---
+What is RASL-seq and Why use RASL-seq 
+RNA-mediated oligonucleotide Annealing, Selection, and Ligation with Next-Gen sequencing (RASL-seq)
+Screen dozens to  hundreds genes under thousands 
+or more conditions.
+More like a microarray with high flexibility
+[notes] 3
+--- slide 3 ---
+1-RASL-seq primers design (1)?
+[notes] 4
+--- slide 4 ---
+2-What value can RASL-seq provide (1)?
+[notes] 5
+--- slide 5 ---
+4-What value can RASL-seq provide (2)?
+[notes] 6
+--- slide 6 ---
+(2021)
+ 5-What value can RASL-seq provide (3)?
+[notes] 7
+--- slide 7 ---
+6-RASL-seq primers design (3)
+[notes] 8
+--- slide 8 ---
+On-Targets and Off-Targets sequences
+Doner Splice Site Consensus
+AG|GURAGU
+Gene Names
+Risdiplam Consensus Binding sequence 
+SMN2
+GA|GTAAGT
+APLP2
+GA|GTAAGT
+FOXM1-inside
+GA|GTAAGT
+FOXM1-border
+CA|GTAAGT
+SLC25A17-inside
+GA|GTAAGA
+SLC25A17-border
+AG|GTTAAA
+(ref: Ratni Roche review, Progress Medicinal Chem V58, 2019)
+[notes] 9
+--- slide 9 ---
+Genes with largest |dPSI|
+Row.names
+dPSI_RG7916_10x
+dPSI_RG7916_03x
+dPSI_LMI070_10x
+dPSI_LMI070_03x
+PDXDC2P
+0.973107072
+0.826747387
+0.97245737
+0.972808118
+RP11-419C5.1
+0.973147084
+0.823670887
+0.972441415
+0.972765321
+POMT2
+0.962
+0.460619955
+0.971
+0.956
+STRN3
+0.842
+0.499
+0.87
+0.844
+LARP7
+0.862
+0.455
+0.954
+0.934
+MFN2
+0.799
+0.305
+0.389
+0.395
+UBAP2L
+0.786145234
+0.316381631
+0.467136866
+0.443633539
+RAPGEF1
+0.71
+0.352
+0.387
+0.349
+SMN2
+0.523
+0.523
+0.517
+0.513
+SNAP23
+0.794
+0.213
+0.355
+0.379
+ASCC3
+0.695500402
+0.182709524
+0.479443487
+0.165006258
+VPS29
+0.55
+0.318
+0.838
+0.791
+COPS7B
+0.615
+0.252
+0.495
+0.438
+TRIM65
+0.525
+0.313
+0.525
+0.525
+DDX42
+0.612397195
+0.188200088
+0.784825057
+0.827833031
+FOXM1
+0.464455496
+0.274398508
+0.309370517
+0.313948008
+RAP1A
+0.44
+0.293
+0.292
+0.368
+SENP6
+0.363
+0.275
+0.555
+0.547
+SPATA18
+0.464
+0.159
+0.165
+0.16
+CECR7
+0.331307764
+0.281873587
+0
+0.319379644
+DENND5A
+0.494
+0.106
+0.206
+0.188
+APLP2
+0.396
+0.199
+0.341
+0.339
+C19orf24
+0.308369038
+0.26195883
+0.234696657
+0
+FAM162A
+0.466
+0.102311958
+0.13
+0.135
+VAV2
+0.384897629
+0.172990113
+0.138263938
+0
+SREK1
+0.388
+0.159
+0.844
+0.79
+FBN2
+0.365461786
+0.135659125
+0.184294391
+0.190675511
+UBE2V1
+0.258
+0.219
+0.232
+0.235
+DGKA
+0.348
+0.123
+0.41
+0.434
+TNS3
+0.353431964
+0.116996996
+0.228711976
+0
+EVC
+0.317318119
+0.149942933
+0.474409976
+0.511829497
+PPHLN1
+0.269
+0.18
+0.224
+0.226
+GGCT
+0.225
+0.216
+0.225
+0.225
+EXTL2
+0.24133903
+0.194194488
+0
+0
+ADAMTS14
+0.216
+0.216
+0
+0
+GAPVD1
+0.278827932
+0.147568693
+0.183296818
+0.165774983
+FAM174A
+0.245889595
+0.176829311
+0.206754536
+0.166728819
+FBXO31
+0.184129934
+0.23493396
+0.20333213
+0.325846065
+TARBP1
+0.209
+0.189
+0.197694987
+0.129149385
+NGF
+0.173924978
+0.215680513
+0.148841958
+0.149614623
+C11orf73
+0.275
+0.104
+0.188
+0.201
+APIP
+0.187727078
+0.178975927
+0.146039588
+0.169213776
+PAPD4
+0.239905666
+0.103521781
+0.30803524
+0.408188937
+PAN2
+0.162
+0.161
+0.176
+0.16
+MYPN
+0
+0.322
+0.235
+0
+ZNF326
+0.132
+0.187
+0
+0.198
+GRAMD3
+0.198
+0.115793891
+0.146976474
+0.13908277
+WIZ
+0
+0.295
+0.295
+0
+FAHD2A
+0.15
+0.144
+0
+0.165
+FAM198B
+0.118
+0.164979151
+0.523680074
+0.50929153
+[notes] 10
+--- slide 10 ---
+Example Sashimi-plots 
+FoxM1
+[notes] 11
+--- slide 11 ---
+Example Sashimi-plots 
+SENP6
+[notes] 12
+--- slide 12 ---
+Example Sashimi-plots 
+FBXO31
+[notes] 13
+--- slide 13 ---
+Example Sashimi-plots 
+SREK1
+UBAP2L
+DDX42
+[notes] 16
+
+====================================================================================================
+SOURCE: 04_Presentations/ZG/For_Dann_personal_meet/updated_understanding_of_MAJIQ.pptx
+WHY: MAJIQ LSV examples at the HTT locus; LSV type notation  (used by script 12)
+====================================================================================================
+--- slide 3 ---
+Sample Output:event_info
+LSV Type:t|1e1.1o5|2e1.1o5|Exons coords:3180515-3180794;3182354-3182470|IR coords:
+LSV Type:t|1e1.1o2|2e1.1o2|Exons coords:3132562-3132720;3132781-3132911|IR coords:
+LSV Type:t|1e1.1o2|2e1.1o2|Exons coords:3206807-3206983;3207281-3207466|IR coords:
+LSV Type:s|1e1.1o3|1e1.2o3|1e1.3o3|1e2.1o4|1e2.3o4|1e2.4o4|Exons coords:3212564-3213055;3213490-3213736;3213958-3214156|IR coords:
+LSV Type:t|1e1.1o7|2e1.1o7|3e1.1o7|1e2.1o1|Exons coords:3212564-3213055;3213490-3213736;3213958-3214156|IR coords:
+LSV Type:s|1e1.1o1|1e2.1o4|1e2.4o4|Exons coords:3199732-3199939;3202977-3203066;3204007-3204148|IR coords:
+LSV Type:t|1e1.1o2|1e2.1o3|2e2.1o3|1e3.1o1|Exons coords:3188951-3189093;3199732-3199939;3202977-3203066;3204007-3204148|IR coords:
+LSV Type:t|1e1.1o2|1e2.1o3|2e2.1o3|1e3.1o1|Exons coords:3188951-3189093;3199732-3199939;3202977-3203066;3204007-3204148|IR coords:
+LSV Type:s|1e1.1o1|1e2.1o4|1e2.4o4|Exons coords:3199732-3199939;3202977-3203066;3204007-3204148|IR coords:
+LSV Type:t|2e1.1o2|1e2.1o2|2e2.1o2|Exons coords:3136226-3136326;3140510-3140656;3142745-3142886|IR coords:
+LSV Type:t|1e1.1o2|2e2.1o1|Exons coords:3238447-3238609;3238818-3238978;3239436-3243960|IR coords:
+LSV Type:t|2e1.1o2|1e2.1o2|2e2.1o2|Exons coords:3136226-3136326;3140510-3140656;3142745-3142886|IR coords:
+LSV Type:s|1e1.1o3|1e1.2o3|1e1.3o3|1e2.1o4|1e2.3o4|1e2.4o4|Exons coords:3212564-3213055;3213490-3213736;3213958-3214156|IR coords:
+LSV Type:t|2e1.1o2|1e2.1o2|2e2.1o2|Exons coords:3136226-3136326;3140510-3140656;3142745-3142886|IR coords:
+LSV Type:t|1e1.1o7|2e1.1o7|3e1.1o7|1e2.1o1|Exons coords:3212564-3213055;3213490-3213736;3213958-3214156|IR coords:
+LSV Type:t|1e1.1o2|2e2.1o1|Exons coords:3238447-3238609;3238818-3238978;3239436-3243960|IR coords:
+LSV Type:s|1e1.1o3|1e1.2o3|1e1.3o3|1e2.1o4|1e2.3o4|1e2.4o4|Exons coords:3212564-3213055;3213490-3213736;3213958-3214156|IR coords:
+--- slide 4 ---
+The central idea of MAJIQ: local splicing variations
+(0)          s|1e1.1o1|1e2.1o1|1e3.1o1
+(1)           t|1e1.1o1|1e2.1o1
+--- slide 5 ---
+The central idea of MAJIQ: local splicing variations
+(5)        t|1e1.1o2|1e2.1o1|1e3.1o1
+(9)        t|2e1.1o3|2e1.2o3|2e2.1o1
+--- slide 6 ---
+The central idea of MAJIQ: local splicing variations
+(16)             t|1e1.2o3|1e2.1o1|1e3.1o2|1e3.2o2
+(135)           s|1e1.1o1|i 
+t|2e1.1o1|3e1.1o1|3e2.1o2
+(1572)        t|1e1.1o3|2e1.1o3|i
+--- slide 7 ---
+The central idea of MAJIQ: local splicing variations
+(2)       s|1e1.1o1|1e2.1o1|1e3.1o1|i 
+(13)     s|1e1.1o1|1e2.2o2|1e3.1o1|1e4.2o2 
+(22)      s|1e1.1o1|1e2.2o2|2e2.2o2
+--- slide 8 ---
+The central idea of MAJIQ: local splicing variations
+(1779)   t|1e1.1o1|2e2.1o5|3e2.2o5|4e2.3o5
+(1573)              t|2e1.1o1|3e1.1o1|3e2.1o2
+(1645) t|1e1.1o1|2e2.1o6|2e2.2o6|3e2.3o6|4e2.3o6|4e2.4o6|5e2.5o6
+(1638) t|1e1.1o1|2e1.1o1|2e2.1o1|2e3.1o3|2e3.2o3|2e3.3o3
+--- slide 9 ---
+The central idea of MAJIQ: local splicing variations
+chr4	+	HTT	ENSG00000197386.12:s:3212564-3213055	 
+           LSV Type:s|1e1.1o3|1e1.2o3|1e1.3o3|1e2.1o4|1e2.3o4|1e2.4o4|         
+ Exons coords:3212564-3213055;
+                                                      3213490-3213736;
+                                                                                     3213958-3214156
+chr4	+	HTT	ENSG00000197386.12:t:3130305-3130423	
+           LSV Type:t|1e1.1o4|1e1.2o4|1e1.3o4|i|
+ Exons coords:3128339-3130062;
+                                                    3130063-3130304;                                                                                  3130305-3130423|IR coords:3130063-3130304
+--- slide 13 ---
+The central idea of MAJIQ: local splicing variations
+
+====================================================================================================
+SOURCE: 04_Presentations/2023_April_HTT_SM_discussion_data_for_Dann.pptx
+WHY: open questions 2023-05: DEG ranking, NGA 5'ss poison exons in DEGs  (used by script 10, 11)
+====================================================================================================
+--- slide 12 ---
+# of DEGs
+Comparison of small molecules and cell line
+DEG plot like this
+--- slide 13 ---
+May 1st
+Is there a value of matching the replicates used for RNA-seq between the DSG and DEG analysis?
+Maybe all 4 replicates will give us more statistical power to discover DEGs more sensitively
+Joon can continue the exploratory DEG work – but eventually we would like to know -----
+How many DEGs have a splicing change – especially with the NGA 5’splise site containing poison exons
+How much overlap of DEGs between different small molecules? – Heatmap 
+High priority is to finish the PTC518 table – providing the FC and P value information (Zhen)
+
