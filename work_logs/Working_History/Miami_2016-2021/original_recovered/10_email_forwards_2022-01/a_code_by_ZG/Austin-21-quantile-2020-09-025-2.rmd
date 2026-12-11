@@ -1,0 +1,227 @@
+---
+title: "Differential analysis template (11/04/2016)"
+author: "Zhen Gao"
+date: "Mar 14, 2020"
+output: 
+    html_document: 
+    fig_height: 10
+fig_width: 10
+---
+    
+    #### ZG updated based on 10082018 version
+    #### Directory of output (modify code her                                                                                                                     e for different output directory or other projects)
+    
+    ```{r, echo=FALSE}
+#rm(list=ls())
+setwd("/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/")
+Austin_Merchant_dir = "/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/"
+Date = Sys.Date()
+Project = paste0("Austin_Merchant_", Date)
+count_dir = file.path(Austin_Merchant_dir, "Count")
+Out_dir = paste0(Austin_Merchant_dir, "/Result/", Project, "/")
+dir.create(paste0(Austin_Merchant_dir, "/Result/"), showWarnings = F)
+dir.create(Out_dir, showWarnings = F)
+GSEA_folder = file.path(Austin_Merchant_dir, "Result/GSEA/")
+dir.create(GSEA_folder, showWarnings = F)
+#Out_dir = "/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/Result/Austin_Merchant_2020-07-25/"
+Out_dir 
+#ls()
+```
+
+#### Directory of sample information
+
+```{r}
+# data file
+#cat(paste(dir(count_dir)[!grepl(".summary",dir(count_dir))], collapse="\n"))
+#SampleInfo_dir = Austin_Merchant_dir
+SampleInfo_dir = "/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/raw_data/"
+```
+
+##### Packages 
+
+```{r, message=FALSE, eval=TRUE}
+require("devtools")
+require("pheatmap")
+require("limma")
+require(ggplot2)
+require(ggrepel)
+require(grid)
+require(plot3D)
+require(multtest)
+require(RColorBrewer)
+require(survival)
+require(limma)
+require(edgeR)
+require(plyr)
+require(scales)
+options(scipen=500)
+require(DESeq2)
+getwd()
+```
+
+### Load count files and normalized data
+#### Obtaining the sample information and cleaning and normalized raw data
+
+```{r, eval=TRUE}
+
+Austin_Merchant_pancreas_xCell                = read.table("/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/2020-08-31/xCell_FPKM_TCGAPAAD_forZhen_xCell_1137082420.txt",  sep = "\t", header = T)  # gene counts
+head(Austin_Merchant_pancreas_xCell)
+colnames(Austin_Merchant_pancreas_xCell)
+ dim(Austin_Merchant_pancreas_xCell)           # [1]  67 178
+
+Austin_Merchant_pancreas_xCell_StromaScore = Austin_Merchant_pancreas_xCell[which(Austin_Merchant_pancreas_xCell$X == "StromaScore"),]
+row.names(Austin_Merchant_pancreas_xCell_StromaScore) = Austin_Merchant_pancreas_xCell_StromaScore$X
+Austin_Merchant_pancreas_xCell_StromaScore$X = NULL
+head(Austin_Merchant_pancreas_xCell_StromaScore)
+
+Austin_Merchant_pancreas_xCell_StromaScore = t(Austin_Merchant_pancreas_xCell_StromaScore)
+  str(Austin_Merchant_pancreas_xCell_StromaScore)
+  dim(Austin_Merchant_pancreas_xCell_StromaScore)
+ head(Austin_Merchant_pancreas_xCell_StromaScore)
+class(Austin_Merchant_pancreas_xCell_StromaScore)
+
+Austin_Merchant_pancreas_xCell_StromaScore_df = data.frame(Austin_Merchant_pancreas_xCell_StromaScore)
+head(Austin_Merchant_pancreas_xCell_StromaScore_df)
+
+quantile = ntile(Austin_Merchant_pancreas_xCell_StromaScore[,1], 4)                  
+quantile  = data.frame(quantile)     
+dim(quantile)     
+
+Austin_Merchant_pancreas_xCell_StromaScore = cbind(         Austin_Merchant_pancreas_xCell_StromaScore, quantile)                
+head(Austin_Merchant_pancreas_xCell_StromaScore, 50)
+Austin_Merchant_pancreas_xCell_StromaScore <- Austin_Merchant_pancreas_xCell_StromaScore[ which(Austin_Merchant_pancreas_xCell_StromaScore$quantile == 1| Austin_Merchant_pancreas_xCell_StromaScore$quantile == 4), ]  # just keep only the 1st and 4th quantile
+dim(Austin_Merchant_pancreas_xCell_StromaScore)
+Austin_Merchant_pancreas_xCell_StromaScore$Highlow = ifelse(Austin_Merchant_pancreas_xCell_StromaScore$quantile >2, "High", "Low")              # large than 2 (essentially only 4) is marked as high, othersize as low 
+Austin_Merchant_pancreas_xCell_StromaScore$TYPE = Austin_Merchant_pancreas_xCell_StromaScore$Highlow
+Austin_Merchant_pancreas_xCell_StromaScore$ID = row.names(Austin_Merchant_pancreas_xCell_StromaScore)
+Austin_Merchant_pancreas_xCell_StromaScore
+ 
+Austin_pancreas_xCell.Stype = Austin_Merchant_pancreas_xCell_StromaScore
+dim(Austin_pancreas_xCell.Stype)
+head(Austin_pancreas_xCell.Stype)
+
+```
+### survival plot
+```{r}
+# install.packages("survminor")
+# devtools::install_github("kassambara/survminer")
+# install.packages("dplyr")
+# install.packages("simPH")
+library("survival")
+library("survminer")
+library("dplyr")
+library(DESeq2)
+library(simPH)
+require(xlsx)
+
+#read.xlsx("myfile.xlsx", sheetName = "Sheet1") read.xlsx2("myfile.xlsx", sheetName = "Sheet1")
+clinical_patient_table <-  read.xlsx("/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/raw_data/TableS1_survival_endpoints_Cell_2018.xlsx",  sheetName = "TCGA-CDR", header = T)  # gene counts
+colnames(clinical_patient_table)
+head(clinical_patient_table)
+
+clinical_patient_table_short2 = clinical_patient_table[, c("bcr_patient_barcode" ,      "type"  ,
+                                                           "OS"        ,             "OS.time"   ,
+                                                           "DSS"       ,             "DSS.time"  ,
+                                                           "DFI"       ,             "DFI.time"  ,
+                                                           "PFI"       ,             "PFI.time"  ) ]
+
+clinical_patient2          <-  clinical_patient_table_short2[ which(clinical_patient_table_short2$type == "PAAD"), ]
+
+clinical_patient2$ID = clinical_patient2$bcr_patient_barcode
+clinical_patient2$ID = gsub("-", ".", clinical_patient2$ID)
+head(clinical_patient2)
+dim(clinical_patient2)
+
+head(Austin_pancreas_xCell.Stype )
+Austin_pancreas_xCell.Stype$ID1 = Austin_pancreas_xCell.Stype$ID 
+Austin_pancreas_xCell.Stype$ID =sapply(strsplit(Austin_pancreas_xCell.Stype$ID1, '\\.'), function(x) paste(x[1:3], collapse = '.')) # https://stackoverflow.com/questions/51447942/split-and-re-concatenate-a-string
+head(Austin_pancreas_xCell.Stype )
+
+Austin_pancreas_xCell.Stype$ID %in%  clinical_patient2$ID
+# "TCGA.F2.A44G"  %in%  clinical_patient2$ID
+
+dim(clinical_patient2)  # [1] 185  11
+head(clinical_patient2)
+clinical_patient3 = left_join( Austin_pancreas_xCell.Stype, clinical_patient2 )   # clinical_patient3 = clinical_patient2[which(clinical_patient2$ID %in% Austin_pancreas_xCell.Stype$ID1), ] 
+clinical_patient3$Genomic.Risk.Model = clinical_patient3$TYPE
+table(clinical_patient3$Genomic.Risk.Model)
+dim(clinical_patient3)     
+head(clinical_patient3)     
+
+clinical_patient3$OS.month  = clinical_patient3$OS.time   * 12 / 365.25     
+clinical_patient3$DSS.month = clinical_patient3$DSS.time  * 12 / 365.25     
+clinical_patient3$DFI.month = clinical_patient3$DFI.time  * 12 / 365.25     
+clinical_patient3$PFI.month = clinical_patient3$PFI.time  * 12 / 365.25     
+
+plot_out_dir= "/media/code_12T/Dropbox/BBSR_P/2020/Austin_Merchant_lab/Result/Austin_Merchant_2020-09-24/"
+dir.create(plot_out_dir, showWarnings = F)
+
+plotting = function(data, tt) {
+    kmfit <- survfit(Surv(`_TIME_TO_EVENT`, event) ~ Variable, data =  data_info)
+    print(kmfit)  # this chcking step is neede to make SURE THE COLORE OF GROUP is correct
+    ggsurvtable(kmfit, data = data_info, color = "strata",  y.text = FALSE, break.time.by = 5) # days use 100, year use 1 ,1.25, month use 5
+    
+    ### (6.2) =========== the log-rank test for high vs low
+    dim(data_info)
+    TEMP.test.cox = coxph(Surv(`_TIME_TO_EVENT`, event) ~ Variable, data = data_info)
+    coxph.result  = summary(TEMP.test.cox)
+    p.TEMP.test   = format(coxph.result$sctest[3], digits = 2)
+    print(coxph.result)
+    
+    ### (6.3) =========== the following table produce survival plot
+    pdf(file=paste0(plot_out_dir,"/", tt , ".pdf"), width=8, height=12)  ### change the length and height
+    
+    grp_name = names(table(data_info$Variable))
+    
+    col_grp = c("red", "green")[1:length(grp_name)]   # black to blue  2020-02-3
+    par(mar=c(12,5,4.1,2.1))
+    plot(survfit(Surv(`_TIME_TO_EVENT`, event) ~ Variable, data = data_info),# changed title ZG, 
+         mark.time=T, #
+         col=col_grp, 
+         lty=c(1,1), 
+         ylab = "Overall Survival (proportion)", 
+         xlab = "Month",   #       xlab = , 
+         bty="o", # show border
+         lwd = 2, 
+         main= tt, 
+         xaxt="n") 
+    
+    axis(side = 1, at = seq(0, 70, by = 5))
+    legend(x="topright", paste0("Stoma ", grp_name), lty=c(1,1), lwd =2, col=col_grp, bty = "o", title = legend_lab) #he type of box to be drawn around the legend. The allowed values are "o" (the default) and "n".
+    legend(-0.3, 0.2, paste0("log-rank p=", p.TEMP.test), text.font = 4, bty = "n" ) # text.font = 4 means Italic and bald
+    dev.off()
+}
+
+data_info = clinical_patient3
+data_info
+data_info$Variable         = as.character(data_info$Highlow)
+
+### (1) =========== OS
+tt         = "Overall survival in patients with high-low stroma score"        #
+data_info$`_TIME_TO_EVENT` = as.numeric(data_info$OS.month)
+data_info$event            = as.numeric(data_info$OS)
+
+plotting(data_info, tt) 
+
+### (2) =========== DSS
+tt         = "DSS in patients with high-low stroma score"        #
+data_info$`_TIME_TO_EVENT` = as.numeric(data_info$DSS.month)
+data_info$event            = as.numeric(data_info$DSS)
+plotting(data_info, tt) 
+
+### (3) =========== DFI
+tt         = "DFI in patients with high-low stroma score "        #
+data_info$`_TIME_TO_EVENT` = as.numeric(data_info$DFI.month)
+data_info$event            = as.numeric(data_info$DFI)
+plotting(data_info, tt) 
+
+### (4) =========== PFI
+tt         = "PFI in patients with high-low stroma score"        #
+data_info$`_TIME_TO_EVENT` = as.numeric(data_info$PFI.month)
+data_info$event            = as.numeric(data_info$PFI)
+plotting(data_info, tt) 
+```
+
+
+
+
