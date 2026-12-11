@@ -1,0 +1,7 @@
+1. openness comparision between FP and IL2 at each time point
+2. openness increase as time goes for each time for 2 Cytokines
+3. openness vs expression
+
+4. IL2 for autoimmuse disease
+5. concentrtion of IL2 has some effect on regulatort cell
+

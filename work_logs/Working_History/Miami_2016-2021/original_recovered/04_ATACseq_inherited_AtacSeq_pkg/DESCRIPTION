@@ -1,0 +1,14 @@
+Package: AtacSeq
+Type: Package
+Title: What the Package Does (Title Case)
+Version: 0.1.0
+Author: Who wrote it
+Maintainer: The package maintainer <yourself@somewhere.net>
+Description: More about what it does (maybe more than one line)
+    Use four spaces when indenting paragraphs within the Description.
+Imports: DESeq2,RColorBrewer,gplots,dplyr,BiocParallel,ggplot2,data.table,stringr,TxDb.Mmusculus.UCSC.mm10.knownGene,
+        ChIPseeker,GenomeInfoDbData,DO.db,GO.db,GenomicAlignments,DelayedArray,bit64,blob,colorspace,devtools,roxygen2,
+        gtools,ggpubr
+License: What license is it under?
+Encoding: UTF-8
+LazyData: true

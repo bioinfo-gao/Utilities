@@ -1,0 +1,3 @@
+import(DESeq2,RColorBrewer,gplots,dplyr,BiocParallel,ggplot2,data.table,stringr,TxDb.Mmusculus.UCSC.mm10.knownGene)
+import(ChIPseeker,GenomeInfoDbData,DO.db,GO.db,GenomicAlignments,DelayedArray,bit64,blob,colorspace,devtools)
+importFrom(gtools,smartbind)
