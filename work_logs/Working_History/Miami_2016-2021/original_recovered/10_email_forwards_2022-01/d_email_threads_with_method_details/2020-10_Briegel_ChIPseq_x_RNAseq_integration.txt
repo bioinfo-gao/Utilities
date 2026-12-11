@@ -1,0 +1,415 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e1a07b372d98 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: ChIP-Seq/RNA-Seq data comparison + Karoline
+Date: Thu, 6 Jan 2022 06:36:02 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Wednesday, October 21, 2020 12:53 PM
+To: Briegel, Karoline <KBriegel@med.miami.edu>
+Cc: Hong, Sunhwa <sxh739@med.miami.edu>; Ban, Yuguang <Yuguang.ban@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>
+Subject: Re: ChIP-Seq/RNA-Seq data comparison
+
+Dear Karoline:
+
+This email is just a follow-up to the last one.
+As there are no enough genes in the intersection of 3 gene-sets.
+I used the intersection of RNA-seq to either me3 or Ac for pathway analysis.
+
+The pathway results were updated to our shared folder:
+
+/Karoline_Briegel_2020-03-03-Box/IPA-2010-10-21/
+
+Best regards,
+Zhen
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Tuesday, October 13, 2020 1:16 AM
+To: Briegel, Karoline <KBriegel@med.miami.edu>
+Cc: Hong, Sunhwa <sxh739@med.miami.edu>
+Subject: Re: ChIP-Seq/RNA-Seq data comparison
+
+Dear Karoline:
+
+I have updated 9 Venn-diagrams as well as the common gene names for these diagrams to our shared Box folder:
+
+/Karoline_Briegel_2020-03-03-Box/Karoline_Briegel_2020-10-11/
+
+If you like, may you please tell me which groups of data you want to perform pathway analysis?
+
+In general, at least a few hundreds of genes are needed to do pathway analysis.
+
+Best regards,
+Zhen
+
+________________________________
+From: Briegel, Karoline <KBriegel@med.miami.edu>
+Sent: Monday, October 5, 2020 6:04 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Subject: Re: ChIP-Seq/RNA-Seq data comparison
+
+Thanks, Zhen! I got it.
+
+Best,
+
+Karoline
+
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+Date: Monday, October 5, 2020 at 4:58 AM
+To: Karoline Briegel <KBriegel@med.miami.edu>, "Hong, Sunhwa" <sxh739@med.miami.edu>, "Garikapati, Koteswararao" <kxg534@med.miami.edu>
+Cc: "Ban, Yuguang" <Yuguang.ban@med.miami.edu>, "Wang, Lily" <lily.wang@med.miami.edu>
+Subject: Re: ChIP-Seq/RNA-Seq data comparison
+
+Dear Karoline:
+
+The results are uploaded to our shared Box folder:
+
+/BOX/CHIP-Seq data/Karoline_Briegel_2020-10-04/
+
+I guess the 6 results are self-explanatory by their names:
+
+============================
+
+MCF7_DE_down_Ac_down.csv
+
+MCF7_DE_down_me3_up.csv
+
+MCF7_DE_down_Ac_down_me3_up.csv
+
+MCF7_DE_up_Ac_up.csv
+
+MCF7_DE_up_me3_down.csv
+
+MCF7_DE_up_Ac_up_me3_down.csv
+
+=============================
+
+for example, the file "MCF7_DE_up_Ac_up_me3_down.csv" is about the genes are up-regulated in RNAseq
+
+compare to vector control, while Ac signals are also up-regulated in Ac-ChIPseq and me3 signals are down-regulated in me3-ChIPseq.
+
+This file is composed of 3 groups of columns, the columns before "Merged.Region.x" are from RNAseq
+
+after that are from Ac-ChIP, while the columns after "Merged.Region.y" are from me3-ChIP.
+
+Specially, I guess you may read the column "log2FoldChange" to notice the values are >0 for up-regulation,
+
+the column "Log2Ratio.H3K27Ac.LBH.Vector.x" > 0 for up-regulation, and "Log2Ratio.H3K27me3.LBH.Vector.y" <0 for down-regulation in the same file.
+
+===============================
+
+If you have rush time, you may just read the 1st column (the gene names) to see if these genes fit your expectation.
+
+===============================
+
+Please don't hesitate to ask If you have any questions,
+
+we may also set a short zoom meeting to explain the result to you.
+
+Best regards,
+
+Zhen
+
+________________________________
+
+From: Briegel, Karoline <KBriegel@med.miami.edu>
+Sent: Friday, September 25, 2020 4:02 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>; Hong, Sunhwa <sxh739@med.miami.edu>; Garikapati, Koteswararao <kxg534@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>
+Subject: Re: ChIP-Seq/RNA-Seq data comparison
+
+Hi Zhen,
+
+We got new ChIP-Seq data for active-repressive histone mark changes in MCF7-LBH versus MCF7-vector.
+
+There are significant changes in these histone marks (and hence the transcriptional landscapes)
+
+When LBH is ectopically expressed in MCF7.  Attached are two tables of genes with the greatest changes in H3K27Ac (table 1)
+
+And H3K27me3 patterns (table 2). The gene names are in column V. The fold changes for the respective histone mark are in column N
+
+Column J shows the simultaneous fold changes in the other Histone mark.
+
+Would it be possible to include these two gene lists in the current cross-comparison analysis and compare with the list of LBH regulated differential genes from The RNA-Seq of MCF7-LBH versus vector (UP and DOWN separately if possible) to see:
+
+  1.  If there is an overlap of LBH regulated genes and the genes, whose transcriptional landscapes change
+  2.  Which of these genes change in the same direction in the RNA-Seq and ChIP-Seq of Histone marks
+
+i.e. we expect LBH UP genes (RNA-Seq) to show increased H3K27ac (active) and/or reduced H3K27me3 (repressive) peaks
+
+conversely, LBH DOWN genes (RNA-Seq) should show reduced H3K27ac and/or increased H3K27me3.
+
+You can also bill us separately for it
+
+The only thing is that I need send an update of preliminary data for a grant application by Oct. 9.
+
+If there is an overlap between LBH regulated genes and those genes that show altered Histone mark patterns in the same direction,
+
+This would be important preliminary data to include.
+
+Thank you.
+
+Best,
+
+Karoline
+
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+Date: Monday, September 21, 2020 at 5:24 PM
+To: Karoline Briegel <KBriegel@med.miami.edu>, "Hong, Sunhwa" <sxh739@med.miami.edu>
+Cc: "Ban, Yuguang" <Yuguang.ban@med.miami.edu>, "Wang, Lily" <lily.wang@med.miami.edu>
+Subject: Re: ChIP-Seq/RNA-Seq data comparison
+
+Dear Dr. Karoline:
+
+Yes, we will try to send you the results by this weekend.
+
+Best,
+
+Zhen
+
+________________________________
+
+From: Briegel, Karoline <KBriegel@med.miami.edu>
+Sent: Thursday, September 17, 2020 8:24 AM
+To: Gao, Zhen <zhen.gao@med.miami.edu>; Hong, Sunhwa <sxh739@med.miami.edu>
+Subject: ChIP-Seq/RNA-Seq data comparison
+
+Good morning Zhen,
+
+I was wondering if you got a chance to the cross-comparison between the RNA-Seq with the LBH specific  ChIP-Seq data the data and where
+
+I can find this data.
+
+  1.  cross-comparison of RNA-Seq (differential genes, pathways) in TNBC lines -/+LBH (HCC1395 + MDA-MB-231- one direction vs BT549-opposite direction to the other two lines) and ChIP-Seq data (LBH) in HCC1187 and MCF7+LBH (all LBH bound genes).
+
+I am working on a grant and would need in particular the comparison between LBH-bound genes (ChIP-Seq) in MCF7-LBH cells
+
+with the differentially expressed genes in MCF7-LBH vs MCF7-vector (RNA-Seq) to test if there is an overlap.
+
+Specifically, I would need:
+
+  *   the list of genes that are significant and common LBH targets in Both RNA-Seq and ChIP-Seq
+  *   what is the direction of LBH regulation of these genes (fold change, p value, FDR)
+  *   and what are the enriched pathways among those overlapping genes.
+
+Thank you.
+
+Best,
+
+Karoline
+
+From: "Hong, Sunhwa" <sxh739@med.miami.edu<mailto:sxh739@med.miami.edu>>
+Date: Monday, May 18, 2020 at 12:38 PM
+To: "Ban, Yuguang" <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>
+Cc: "Briegel, Karoline" <KBriegel@med.miami.edu<mailto:KBriegel@med.miami.edu>>, "Chen, Xi Steven" <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>, "Gao, Zhen" <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>, "Sumner, Lola Juliette" <LSumner@med.miami.edu<mailto:LSumner@med.miami.edu>>
+Subject: Request service
+
+Dear James,
+
+This is Sunhwa from Dr. Briegel lab. I am writing to you regarding bioinformatic service.
+
+We have ChIP-seq data (H3K27Ac, H3K27me3 and LBH) in MCF7+LBH performed by Active Motif.
+
+But we missed ChIP-seq in MCF7+vector control. The summary of ChIP-seq data is in power point below and BAM files and gene lists in BOX of Dr. Briegel.
+
+I'd like to request five services for you.
+
+  1.  comparison of the global H3K27Ac and H3K27me patterns between parental MCF7 (Encode) and our MCF7+LBH data to see how the transcriptional landscape changes with LBH. It is possible that some genes are indirectly regulated by LBH which functions as a cofactor.
+  2.  comparison of H3K27Ac and H3K27Ac patterns (cell lines above) over all the ca 3,531 LBH bound genes in MCF7+LBH.
+  3.  comparison of H3K27Ac and H3K27me3 patterns (cell lines above) over all the ca 1,715 LBH bound genes in HCC1187.
+
+  1.  cross-comparison of RNA-Seq (differential genes, pathways) and ChIP-Seq data (LBH,H3K27Ac,H3K27Ac) in MCF7+LBH vs MCF7-Vector (or parental MCF7 in the case of ChIP) to identify direct LBH target genes in MCF7 specifically.
+
+  1.  cross-comparison of RNA-Seq (differential genes, pathways) in TNBC lines -/+LBH (HCC1395 + MDA-MB-231- one direction vs BT549-opposite direction to the other two lines) and ChIP-Seq data (LBH) in HCC1187 and MCF7+LBH (all LBH bound genes).
+
+Please send us a bioinformatics request form. We will pay for this project.
+
+Best,
+
+Sunhwa
+
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+Date: Monday, September 14, 2020 at 7:57 PM
+To: "Hong, Sunhwa" <sxh739@med.miami.edu>
+Cc: Karoline Briegel <KBriegel@med.miami.edu>
+Subject: Re: The comparisons in list-1 are uploaded to our shared box link: BOX/CHIP-Seq data/Karoline_2020-06-25
+
+Dear Sunhwa,
+
+Sorry for the delay in getting back to your email due to multiple concurrent projects.
+
+The non-integer value is normal.
+
+In fact, all values are supposed to be decimal values in regular omics experiments with repeats:
+
+We need to do within-group normalization first, then compare other sample groups to this sample-group.
+
+This experiment has no-repeat, no within-group normalization was performed consequently.
+
+Hence you will see one sample has integers, while another sample with different treatment has decimal values due to normalization.
+
+Best,
+
+Zhen
+
+________________________________
+
+From: Hong, Sunhwa <sxh739@med.miami.edu>
+Sent: Thursday, August 27, 2020 11:16 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Briegel, Karoline <KBriegel@med.miami.edu>
+Subject: Re: The comparisons in list-1 are uploaded to our shared box link: BOX/CHIP-Seq data/Karoline_2020-06-25
+
+Dear Zhen,
+
+I have a simple question about peak value.
+
+There are not integer values in MCF7 public_control for example.
+
+MCF7.LBH_H3K27Ac_rep1
+
+MCF7.H3K27Ac_public_control_rep1
+
+log2FC
+
+493
+
+0.779174
+
+9.305427
+
+402
+
+0.779174
+
+9.011035
+
+290
+
+0.779174
+
+8.539892
+
+Best,
+
+Sunhwa
+
+________________________________
+
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Tuesday, June 30, 2020 7:22 PM
+To: Briegel, Karoline <KBriegel@med.miami.edu>; Hong, Sunhwa <sxh739@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>; Chen, Xi Steven <steven.chen@med.miami.edu>
+Subject: The comparisons in list-1 are uploaded to our shared box link: BOX/CHIP-Seq data/Karoline_2020-06-25
+
+Dear Dr. Briegel and Hong:
+
+We have finished the comparisons in list-1:
+
+"MCF7_H3K27Ac”     vs   “MCF7-LBH_H3K27ac”
+
+“MCF7_H3K27me3”  vs   “MCF7-LBH_H3K27me3”
+
+==================================
+
+The results are uploaded to our shared box link BOX/CHIP-Seq data/Karoline_2020-06-25
+
+==================================
+
+=========================================================================
+
+The summary of this report
+
+(list-1 only, the formal one will be provided after all lists been finished)
+
+=========================================================================
+
+Sample-Info:
+
+Data provided by custom:
+
+    Samples-Name                                                                          Cell-Lines/Binding-Factor
+
+1_06HN_00W0UMiami_MCF7-LBH_H3K27Ac_hs_i69.fastq          MCF7-LBH / H3K27Ac
+
+2_06HO_00W0UMiami_MCF7-LBH_H3K27me3_hs_i70.fastq        MCF7-LBH / H3K27me3
+
+3_06HP_00W0UMiami_HCC1187_LBH_hs_i71.fastq                       HCC1187     / LBH
+
+4_06HQ_00W0UMiami_MCF7-LBH_LBH_hs_i72.fastq                   MCF7-LBH / LBH
+
+5_06HS_00W0UMiami_HCC1187_Input_hs_i73.fastq                       HCC1187     / Input
+
+6_06HT_00W0UMiami_MCF7-LBH_Input_hs_i73.fastq                   MCF7-LBH / Input
+
+Data From public database (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31755)
+
+GSM945854     USC_ChipSeq_MCF-7_H3K27ac_UCDavis
+
+GSM970218     USC_ChipSeq_MCF-7_H3K27me3B_UCDavis
+
+GSM945859     USC_ChipSeq_MCF-7_Input_UCDavis
+
+Samples-Name                                                                            Cell-Lines/Binding-Factor
+
+SRR504925.fastq                                                                      MCF7 / H3K27ac (part1)
+
+SRR504926.fastq                                                                      MCF7 / H3K27ac (part2)
+
+SRR504936.fastq                                                                      MCF7 / Input (part1)
+
+SRR504937.fastq                                                                      MCF7  / Input (part2)
+
+SRR524944.fastq                                                                      MCF7  / H3K27me3 (part1)
+
+SRR524945.fastq                                                                      MCF7  / H3K27me3 (part2)
+
+SRR524946.fastq                                                                      MCF7  / H3K27me3 (part3)
+
+Method:
+
+The quality of these fastq files were checked with FastQC(ver0.11.4) and MultiQC (ver1.7). Alignment of raw reads to hg 38 UCSC genomes was performed using BWA aligner (ver0.7.17).  The alignment bam files from different parts of the same samples (the different parts of public MCF7 ChipSeq files) were merged with samtools (ver1.3). The broad peaks ("H3K27me3") were called from SICER (ver0.1.1) while the narrow peaks ("H3K27ac" and "LBH) were called from MACS2 (ver2.1.1).
+
+The differential peaks were produced from DiffBind(ver1.20), and the peaks were annotated with goldmine (ver1.0)
+
+Results:
+
+SampleQC/
+
+This folder is for the fastq sample quality, the most important summary file is “multiqc_report_2.html” please check it
+
+ChIPQC/
+
+This is the ChIP quality, “ChIPQC.html”  is a summary file, you may ignore
+
+Norm_bw/
+
+This folder is for bigwig files
+
+Peak_anno/
+
+This folder is for peak annotation
+
+Peak_histone/
+
+This folder is for  broad peak histone bed files
+
+Peak_macs2_James/
+
+This folder is for the peaks called by MACS2 (the narrow peaks)
+
+Goldmine_dir/
+
+ This folder is the the “MCF7_H3K27Ac”  vs   “MCF7-LBH_H3K27ac”
+
+“MCF7_H3K27me3”  vs   “MCF7-LBH_H3K27me3”
+
+Because there are no replicates, no p-value could be produced, please check the log2foldchange (log2FC) column
+
+=========================================================
+
+Best regards,
+
+Zhen

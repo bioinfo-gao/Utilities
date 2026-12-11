@@ -1,0 +1,165 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e244a3e30736 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: The comparisons in list-1 are uploaded to our shared box link:
+  BOX/CHIP-Seq data/Karoline_2020-06-25
+Date: Thu, 6 Jan 2022 06:47:16 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Monday, September 14, 2020 7:57 PM
+To: Hong, Sunhwa <sxh739@med.miami.edu>
+Cc: Briegel, Karoline <KBriegel@med.miami.edu>
+Subject: Re: The comparisons in list-1 are uploaded to our shared box link: BOX/CHIP-Seq data/Karoline_2020-06-25
+
+Dear Sunhwa,
+
+Sorry for the delay in getting back to your email due to multiple concurrent projects.
+
+The non-integer value is normal.
+
+In fact, all values are supposed to be decimal values in regular omics experiments with repeats:
+We need to do within-group normalization first, then compare other sample groups to this sample-group.
+
+This experiment has no-repeat, no within-group normalization was performed consequently.
+Hence you will see one sample has integers, while another sample with different treatment has decimal values due to normalization.
+
+Best,
+
+Zhen
+
+________________________________
+From: Hong, Sunhwa <sxh739@med.miami.edu>
+Sent: Thursday, August 27, 2020 11:16 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Briegel, Karoline <KBriegel@med.miami.edu>
+Subject: Re: The comparisons in list-1 are uploaded to our shared box link: BOX/CHIP-Seq data/Karoline_2020-06-25
+
+Dear Zhen,
+I have a simple question about peak value.
+There are not integer values in MCF7 public_control for example.
+
+MCF7.LBH_H3K27Ac_rep1   MCF7.H3K27Ac_public_control_rep1        log2FC
+493     0.779174        9.305427
+402     0.779174        9.011035
+290     0.779174        8.539892
+
+Best,
+Sunhwa
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Tuesday, June 30, 2020 7:22 PM
+To: Briegel, Karoline <KBriegel@med.miami.edu>; Hong, Sunhwa <sxh739@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>; Chen, Xi Steven <steven.chen@med.miami.edu>
+Subject: The comparisons in list-1 are uploaded to our shared box link: BOX/CHIP-Seq data/Karoline_2020-06-25
+
+Dear Dr. Briegel and Hong:
+
+We have finished the comparisons in list-1:
+
+"MCF7_H3K27Ac”     vs   “MCF7-LBH_H3K27ac”
+
+“MCF7_H3K27me3”  vs   “MCF7-LBH_H3K27me3”
+
+==================================
+
+The results are uploaded to our shared box link BOX/CHIP-Seq data/Karoline_2020-06-25
+
+==================================
+
+=========================================================================
+
+The summary of this report
+
+(list-1 only, the formal one will be provided after all lists been finished)
+
+=========================================================================
+
+Sample-Info:
+
+Data provided by custom:
+
+    Samples-Name                                                                          Cell-Lines/Binding-Factor
+
+1_06HN_00W0UMiami_MCF7-LBH_H3K27Ac_hs_i69.fastq          MCF7-LBH / H3K27Ac
+
+2_06HO_00W0UMiami_MCF7-LBH_H3K27me3_hs_i70.fastq        MCF7-LBH / H3K27me3
+
+3_06HP_00W0UMiami_HCC1187_LBH_hs_i71.fastq                       HCC1187     / LBH
+
+4_06HQ_00W0UMiami_MCF7-LBH_LBH_hs_i72.fastq                   MCF7-LBH / LBH
+
+5_06HS_00W0UMiami_HCC1187_Input_hs_i73.fastq                       HCC1187     / Input
+
+6_06HT_00W0UMiami_MCF7-LBH_Input_hs_i73.fastq                   MCF7-LBH / Input
+
+Data From public database (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31755)
+
+GSM945854     USC_ChipSeq_MCF-7_H3K27ac_UCDavis
+
+GSM970218     USC_ChipSeq_MCF-7_H3K27me3B_UCDavis
+
+GSM945859     USC_ChipSeq_MCF-7_Input_UCDavis
+
+Samples-Name                                                                            Cell-Lines/Binding-Factor
+
+SRR504925.fastq                                                                      MCF7 / H3K27ac (part1)
+
+SRR504926.fastq                                                                      MCF7 / H3K27ac (part2)
+
+SRR504936.fastq                                                                      MCF7 / Input (part1)
+
+SRR504937.fastq                                                                      MCF7  / Input (part2)
+
+SRR524944.fastq                                                                      MCF7  / H3K27me3 (part1)
+
+SRR524945.fastq                                                                      MCF7  / H3K27me3 (part2)
+
+SRR524946.fastq                                                                      MCF7  / H3K27me3 (part3)
+
+Method:
+
+The quality of these fastq files were checked with FastQC(ver0.11.4) and MultiQC (ver1.7). Alignment of raw reads to hg 38 UCSC genomes was performed using BWA aligner (ver0.7.17).  The alignment bam files from different parts of the same samples (the different parts of public MCF7 ChipSeq files) were merged with samtools (ver1.3). The broad peaks ("H3K27me3") were called from SICER (ver0.1.1) while the narrow peaks ("H3K27ac" and "LBH) were called from MACS2 (ver2.1.1).
+
+The differential peaks were produced from DiffBind(ver1.20), and the peaks were annotated with goldmine (ver1.0)
+
+Results:
+
+SampleQC/
+
+This folder is for the fastq sample quality, the most important summary file is “multiqc_report_2.html” please check it
+
+ChIPQC/
+
+This is the ChIP quality, “ChIPQC.html”  is a summary file, you may ignore
+
+Norm_bw/
+
+This folder is for bigwig files
+
+Peak_anno/
+
+This folder is for peak annotation
+
+Peak_histone/
+
+This folder is for  broad peak histone bed files
+
+Peak_macs2_James/
+
+This folder is for the peaks called by MACS2 (the narrow peaks)
+
+Goldmine_dir/
+
+ This folder is the the “MCF7_H3K27Ac”  vs   “MCF7-LBH_H3K27ac”
+
+“MCF7_H3K27me3”  vs   “MCF7-LBH_H3K27me3”
+
+Because there are no replicates, no p-value could be produced, please check the log2foldchange (log2FC) column
+
+=========================================================
+
+Best regards,
+
+Zhen

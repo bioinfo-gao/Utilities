@@ -1,0 +1,34 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e3453baa973a (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: chipseq pipeline
+Date: Thu, 6 Jan 2022 07:04:47 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Sun, Xiaodian <Xiaodian.Sun@med.miami.edu>
+Sent: Saturday, February 8, 2020 1:01 AM
+To: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Chen, Xi Steven <steven.chen@med.miami.edu>
+Subject: Re: chipseq pipeline
+
+Hi James,
+
+Thanks. There is error of " ChIPQC error: 'names' attribute [9] must be the same length as the vector [7]" when running CHIPQCreport() in BBSR server. The reason may be the problem of QCmetrics in R  3.6 since it gets different number of items to that of the ChIPQCreport() function. I install CHIPQC package in the R-3.5.1 of my local computer and  it is said that can solve the problem.
+
+Best,
+
+Shirley
+
+From: "Ban, Yuguang" <Yuguang.ban@med.miami.edu>
+Date: Saturday, February 8, 2020 at 00:50
+To: "Gao, Zhen" <zhen.gao@med.miami.edu>, "Sun, Xiaodian" <Xiaodian.Sun@med.miami.edu>
+Cc: "Chen, Xi Steven" <steven.chen@med.miami.edu>
+Subject: chipseq pipeline
+
+Hi Zhen and Shirley,
+
+If you have any question or difficulty to use the pipeline, please email me the code, tell me where the output file is located, and send me a screenshot of the error messages. I will take a look by the end of the day.
+
+Thanks,
+
+James

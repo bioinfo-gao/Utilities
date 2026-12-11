@@ -1,0 +1,109 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e29190a71fab (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: The following is the steps I will send to Austin
+Date: Thu, 6 Jan 2022 06:52:30 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Sent: Friday, July 31, 2020 10:24 AM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Wang, Lily <lily.wang@med.miami.edu>
+Subject: Re: The following is the steps I will send to Austin
+
+Hi Zhen,
+
+That is fine. Maybe most of the samples have large activated stromal component, as indicated by your previous result. Could you do the following things additionally?
+
+  1.  Use cuttree (k=3) to cluster the samples into 3 groups (see example code below).
+  2.  Generate a table with sample in one column and the cluster/group number in another.
+  3.  Increase the width of the pdf file, reduce the font size of sample name at the bottom. Currently they are not aligned correctly.
+
+# Ward Hierarchical Clustering
+d <- dist(mydata, method = "euclidean") # distance matrix
+fit <- hclust(d, method="ward")
+plot(fit) # display dendogram
+groups <- cutree(fit, k=5) # cut tree into 5 clusters
+# draw dendogram with red borders around the 5 clusters
+rect.hclust(fit, k=5, border="red")
+
+Thanks,
+
+James
+
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+Date: Friday, July 31, 2020 at 4:12 AM
+To: "Ban, Yuguang" <Yuguang.ban@med.miami.edu>
+Cc: "Wang, Lily" <lily.wang@med.miami.edu>
+Subject: Re: The following is the steps I will send to Austin
+
+Dear James and Lily
+
+I used the fpkm provided by Austin and the top 50 weight activated and normal genes and get the heatmap.
+
+It looks like we might distinguish the two groups of patients samples，but the signal is not very strong.
+
+Please see the attached file (The code used to produce the plot is also attached).
+
+Do you think we could send the initial results to Austin?
+
+Best,
+
+Zhen
+
+________________________________
+
+From: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Sent: Wednesday, July 29, 2020 11:42 AM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Wang, Lily <lily.wang@med.miami.edu>
+Subject: Re: The following is the steps I will send to Austin
+
+Hi Zhen,
+
+Did you take log2 of the FPKM normalization? If not, please add this step. I also realized that he only wants to separate activated and normal stromal, and the paper used only top weighted genes. So to do that,
+
+  1.  Choose top 50 weighted genes from activated stromal
+  2.  Choose top 50 weighted genes from normal stromal
+  3.  Combine the 100 (or maybe less if there is overlap) and generate a heatmap based on the log2(FPKM) of these combined list of genes
+  4.  Let us see how the heatmap look, if we see clearly 3 clusters, we can use the hierarchical clustering to cluster the 3 groups of samples.
+
+Sorry for confusing you, I should have read the whole thing more carefully. Let me know if you have any question.
+
+Best,
+
+James
+
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+Date: Wednesday, July 29, 2020 at 2:30 AM
+To: "Ban, Yuguang" <Yuguang.ban@med.miami.edu>
+Subject: The following is the steps I will send to Austin
+
+Dear James
+
+The original paper from Austin is normalized to fpkm. As we have no raw bam files are available to us, I have to get a function to calculate.
+
+The following part is the steps I will send to Austin, the percentage files are attached.
+
+Do you think it's ok?
+
+====================
+
+1) The reads count matrix is cleaned by removing the lines with NA or blank string as gene symbols
+
+2) The gene counts are then normalized to fpkm value
+
+3) The genes were selected and sorted according to the signature file
+
+4) Then matrix multiplication was performed the fpkm value of each gene and signature value of that gene
+
+5) The resulting matrix was normalized to as the ratio of each collum to the sum of each row
+
+6) I guess each value in each row might mean the percentage of that cell type components
+
+=================
+
+Best,
+Zhen
+
+

@@ -1,0 +1,60 @@
+# Source: biologygao@gmail.com, Gmail message id 17e289da5b84d34e (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: about LOLA analysis + Alejandro + Malek
+Date: Wed, 5 Jan 2022 05:02:05 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Thursday, September 16, 2021 9:34 AM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu>; Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: Re: about LOLA analysis
+
+Dear Alejandro:
+
+Sorry for my late response; I got 2 urgent requests recently.
+The LOLA mouse database (mm10) is composed of 3 different databases:
+
+  1.  Codex database<http://codex.stemcells.cam.ac.uk/>
+  2.  Cistrome database
+  3.  Encode TFBS
+
+In fact, only the 3rd are TF database, the 1st and 2nd are not:
+
+The 1st is "A comprehensive and functional compendium of Next Generation Sequencing experiments.​"
+http://codex.stemcells.cam.ac.uk/
+
+The 2nd is the "factors bind in your interval or have a significant binding overlap with your peak set."
+http://cistrome.org/db/#/
+
+In short,  LOLA detects the protein binding to the sequence, but these proteins are not necessary TF.
+Although TF might be the most abundant category, other proteins may also bind to certain sequences.
+
+I have finished the writing of the LOLA method of the manuscript and will send you this afternoon after a little more editing.
+
+Best regards,
+
+Zhen
+
+________________________________
+From: Moro Soria, Alejandro <axm2128@med.miami.edu>
+Sent: Thursday, September 2, 2021 3:26 PM
+To: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Cc: Gao, Zhen <zhen.gao@med.miami.edu>
+Subject: about LOLA analysis
+
+Hi Zhen and James,
+
+I’m stuck writing the LOLA segment of the manuscript. There an was enrichment for factors like Stag1, Stag2, Smc3, and Rad21 at 72 hr but they are not transcription factors.
+
+If I understood correctly, you used LOLA to identify all genomic regions from our ATAC-seq  datasets at each time point that overlap with each region set in the reference database (I expected that it was a transcription factor database). Thus, I’m surprised to find this result now, thus I was wrong.
+
+Please, would you mind to e-mail me the criteria you followed to run LOLA to be included in the Materials and Methods and to be able to write and interpret this result?
+
+Thank you in advance,
+
+Best,
+
+Alejandro
+
+

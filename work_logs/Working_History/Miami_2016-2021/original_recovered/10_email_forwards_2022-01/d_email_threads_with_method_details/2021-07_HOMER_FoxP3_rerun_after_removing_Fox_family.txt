@@ -1,0 +1,162 @@
+# Source: biologygao@gmail.com, Gmail message id 17e28bf2bfe6e7a2 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: The new homer results
+Date: Wed, 5 Jan 2022 05:38:41 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Sent: Tuesday, July 13, 2021 3:59 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Subject: Re: The new homer results
+
+Zhen, I thought you are on vacation. You should let them know about it.
+
+James
+
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Date: Tuesday, July 13, 2021 at 12:28 PM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu>, Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: Re: The new homer results
+
+Dear Alejandro:
+
+I opened the online version of the results and checked again.
+
+There are 2 HTML files, please see the attached figure.
+
+You just need to download and open the 2 HTML files with a web browser.
+
+Best,
+
+Zhen
+
+________________________________
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu>
+Sent: Tuesday, July 13, 2021 9:46 AM
+To: Gao, Zhen <zhen.gao@med.miami.edu>; Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: RE: The new homer results
+
+Hi Zhen,
+
+I couldn’t find the txt files for de novo results. There are txt files for known results. Could you share them, please?
+
+Thanks
+
+Alejandro
+
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Saturday, July 10, 2021 5:01 PM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu>; Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: The new homer results
+
+Dear Alejandro:
+
+As your requirement, the FoxP3 ranks high after the removal of FoxL1, FoxG1, FoxO6, FoxO4, FoxD2, FoxK2, FoxI1, and FoxF1.
+
+https://www.dropbox.com/sh/ifv4b4hb1bde1ea/AABhORcJTY8aFdRhGHlbFYfva?dl=0
+
+[https://www.dropbox.com/static/images/spectrum-icons/generated/content/content-folder_dropbox-large.png]
+
+Final-Good_after_removal-of_FOXf1
+
+Shared with Dropbox
+
+www.dropbox.com
+
+I guess these results might meet your expectations.
+
+Best,
+
+Zhen
+
+________________________________
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Sent: Thursday, July 8, 2021 9:49 AM
+To: Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>
+Cc: Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>
+Subject: RE: A software to integrate ATAC-RNA-seq and make new discoveries
+
+When could you meet?
+
+From: Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>
+Sent: Thursday, July 8, 2021 9:38 AM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>
+Cc: Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>
+Subject: Re: A software to integrate ATAC-RNA-seq and make new discoveries
+
+Hi Alejandro,
+
+I think we should first discuss on what you want to achieve with the tool. I took a look of the methodology, and I think the ranking for regulatory network does not make much sense, for example, the regulators would rank higher with higher expression level according to the algorithm. Moreover, Taiji does not identify which parts of networks changed between multiple conditions. Please let us know in more details on your plan. Zhen and me can also meet you to discuss about it.
+
+Best,
+
+James
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Date: Tuesday, July 6, 2021 at 12:30 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>, Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>, Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>
+Cc: Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>
+Subject: A software to integrate ATAC-RNA-seq and make new discoveries
+
+Dear all,
+
+Could you do this Taiji analysis with our ATAC/RNA-seq data?
+
+What do you think about it?
+
+Alejandro
+
+Taiji.
+
+The Taiji software is an integrative multi-omics data analysis framework that integrates diverse data sets to construct regulatory networks and identify candidate
+
+driver genes. This package contains dependencies on the MACS2, BWA, and bedGraphToBigWig packages.
+
+Briefly, Taiji identifies active regulatory elements, including active promoters and active enhancers, defined by ATAC-seq peaks.
+
+Enhancers are then assigned to their promoters using EpiTensor predicted chromatin interactions. Transcriptional regulatory networks are constructed, by scanning
+
+regulatory elements for putative TF binding motifs supplied by the CIS-BP database, ultimately linking TFs to their target genes. Finally, the PageRank algorithm
+
+is used to assess the genome-wide influences of TFs. Furthermore, node and edge weights are used to personalize the ranking algorithm. Node weights are
+
+determined by the z scores of gene expression, ranking TFs higher if they regulate more differentially expressed genes. Edge weights are set to be proportional to a
+
+TFs’ expression levels, which filters out minimally expressed TFs.
+
+Thus, Taiji and the personalized PageRank analysis was performed using raw ATAC-seq data and RNA-seq gene expression tables comparing MBCs to NBCs.
+
+Only transcription factors with a PageRank score >0.05 in both sample groups were included to filter out less-important factors (Zhang et al. 2020).
+
+Zhang, K., Wang, M., Zhao, Y. & Wang, W. Taiji: System-level identification of key transcription factors reveals transcriptional waves in mouse embryonic
+
+development. Sci. Adv. 5, eaav3262 (2019).
+
+Example (taken from doi: 10.1038/s41467-020-19242-6):
+
+6h. RNA-Seq and ATAC-Seq data sets were integrated using the Taiji PageRank algorithm to generate PageRank activity scores and p-values for human TFs.
+
+All 421 TFs (p < 0.05) plotted in rank order according to their log2PageRank score ratio between MBCs vs. NBCs. Each TF PageRank −log10(p)
+
+is denoted by color-coding according to legend: more significance, red; less significance, blue
+
+Alejandro Moro,PhD
+
+Post doctoral associate
+
+University of Miami
+
+Dept. of Microbiology & Immunology
+
+1600 NW 10th Ave,
+
+Rosenstiel Medical Science Building, Room 3141A
+
+Miami, FL 33136
+
+United States
+
+

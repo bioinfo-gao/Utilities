@@ -1,0 +1,115 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e32f72391099 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: ChIP-Seq data analysis
+Date: Thu, 6 Jan 2022 07:03:17 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Williams, Sion Llewelyn <SLWilliams@med.miami.edu>
+Sent: Monday, February 10, 2020 10:36 PM
+To: Leclerc, Guy Jacques <gleclerc@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Barredo, Julio <jbarredo@med.miami.edu>; Karl, Daniel L <dkarl@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>
+Subject: Re: ChIP-Seq data analysis
+
+This is very encouraging.
+
+Would you be able to provide me access to the share?
+
+Cheers,
+Sion
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Monday, February 10, 2020 7:07:43 PM
+To: Leclerc, Guy Jacques <gleclerc@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Barredo, Julio <jbarredo@med.miami.edu>; Williams, Sion Llewelyn <SLWilliams@med.miami.edu>; Karl, Daniel L <dkarl@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>
+Subject: Re: ChIP-Seq data analysis
+
+Dear Dr. Leclerc:
+
+The PCA plot to show the ChipSeq peaks similarity among all samples is uploaded to our shared Box folder:
+https://miami.app.box.com/folder/98318601720
+
+It looks the specificity of each binding protein is quite good.
+The peaks called by the same protein among the three treatments (Control, NoGlu, NoGlu+A76) are consistent.
+
+The differential comparison results are also uploaded.  We used DESeq2 software for the analysis. There were 12 different comparisons
+
+I also need to work on some other projects this week and I'll get back to your project next week, I will run the motif enrichment analysis next.
+
+Best regards,
+
+Zhen
+
+________________________________
+From: Karl, Daniel L <dkarl@med.miami.edu>
+Sent: Monday, January 6, 2020 11:13 AM
+To: Leclerc, Guy Jacques <gleclerc@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>; Karl, Daniel L <dkarl@med.miami.edu>; Barredo, Julio <jbarredo@med.miami.edu>; Williams, Sion Llewelyn <SLWilliams@med.miami.edu>
+Subject: Re: ChIP-Seq data analysis
+
+Hi Guy,
+
+Attached is the proposal for this project as well as a Billing Authorization Form.  We will only charge after the results have been sent and have been adjusted based on the actual number of hours committed to the project.  Sion mentioned that he will cover the time for Fastq generation from the bcl2 files (~ 30 min).  I will warn you if the final number of hours are expected to change from this proposal.
+
+I expect to have the results back to you by the end of the week.
+
+Let me know if you have any questions.
+
+Best,
+Daniel
+
+On 2019/12 /05, at 3:35 PM, Leclerc, Guy Jacques <gleclerc@med.miami.edu<mailto:gleclerc@med.miami.edu>> wrote:
+
+Hi Daniel, Yuguang, and Zhen,
+
+Thank you so much for meeting with me. It was very nice talking to you all.
+As discussed, please find below information about our ChIP-Seq experiments (Note: this is to confirm our 1st set of ChIP-Seq data in CN2 cells).
+
+Cell line used:
+CN2 or CEM/NHA2 (CCRF-CEM is a T-cell acute lymphoblastic leukemia; T-ALL; CN2 is a CCRF-CEM stable cell line expressing HA-AMPK alpha2 (HA-tag); named also CCRF-CEM/NHA2, or CEM/NHA2).
+
+CN2 cells were treated as follows: (1) CTRL; (2) in RPMI No-glucose for 24h (glucose deprivation); and (3) in RPMI No-glucose (24h) + A769662 drug (A76; [100µM]/45 min). A769662 is an AMPK activator; CTRL = Control/untreated cells grown in regular RPMI (in presence of glucose).
+
+ChIP-Seq expts:
+HA = HA antibody (CS# 3724) to pull down AMPK alpha2-HA (tag) (done in duplicate: HA-1 and HA-2)
+INTS11 = Antibody (HPA028025) to pull down the integrator subunit INTS11 (member of the Integrator complex which contains nuclease activity)
+TAF1 = Antibody (SC-735) to pull down TAF1 which is a component of the TFIID protein complex, required for initiation of transcription by RNApol II)
+RNApol2 = RNA polymerase II antibody (CS# 14958) used as positive Control
+H3K4me3 = Antibody (Diagenode C15410003) to pull down H3K4me3 used as histone mark - used as positive Control
+H3K27ac = Antibody  (Diagenode C15410196) to pull down H3K27ac used as histone mark - used as positive Control
+
+Need to analyze:
+(1)    Normalize all samples with respective Inputs
+
+(2)    CTRL/HA vs No-Glucose/HA;  CTRL/HA vs No-Glucose+A76/HA
+
+(3)    CTRL/INTS11 vs No-Glucose/INTS11;  CTRL/INTS11 vs No-Glucose+A76/ INTS11
+
+(4)    CTRL/TAF1 vs No-Glucose/TAF1;  CTRL/TAF1 vs No-Glucose+A76/TAF1
+
+(5)    CTRL/RNApol2 vs No-Glucose/RNApol2;  CTRL/RNApol2 vs No-Glucose+A76/RNApol2
+
+(6)    CTRL/H3K4me3 vs No-Glucose/H3K4me3;  CTRL/H3K4me3 vs No-Glucose+A76/H3K4me3
+
+(7)    CTRL/H3K27ac vs No-Glucose/H3K27ac;  CTRL/H3K27ac vs No-Glucose+A76/H3K27ac
+
+Hope this help.
+Please contact me if you need more information.
+I also contacted Corneliu about creating a BOX folder to share the raw data.
+Hopefully these new ChIP-Seq data will confirm our previous observations in CN2 cells.
+Thank you very much for your time.
+Best Regards,
+
+Guy
+
+*********************************************
+Guy J. Leclerc, Ph.D.
+Associate Scientist
+University of Miami Miller School of Medicine
+Department of Pediatric Hematology-Oncology
+P.O. BOX 016960
+Miami, FL, 33101
+
+<image001.png>
+

@@ -1,0 +1,23 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e3fecac6e094 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: chipseq pipeline
+Date: Thu, 6 Jan 2022 07:17:26 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Sent: Wednesday, October 30, 2019 3:19 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Sun, Xiaodian <Xiaodian.Sun@med.miami.edu>; Chen, Xi Steven <steven.chen@med.miami.edu>
+Subject: chipseq pipeline
+
+Hi Zhen,
+
+The ChIPseq pipeline includes two scripts at the path /data/apps/chipseq/,
+
+  1.  preprocess, output filtered bam files (HQ.bam)---run_bbsr_NGS_pip_chipseq_ver.1.2.r (executable on terminal)
+  2.  call peaks, annotation, differential peak, motif analysis---Peng_chipseq_hmarker_0109.Rmd (run with Rstudio)
+
+I will make a tutorial later and add it to our GitLab page.
+
+James

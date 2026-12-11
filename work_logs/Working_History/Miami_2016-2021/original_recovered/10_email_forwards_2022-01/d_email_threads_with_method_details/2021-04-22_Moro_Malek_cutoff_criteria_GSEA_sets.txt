@@ -1,0 +1,420 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2db40c613ccd9 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: cutoff criteria + Malek + Alejandro
+Date: Thu, 6 Jan 2022 04:44:37 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Moro Soria, Alejandro <axm2128@med.miami.edu>
+Sent: Thursday, April 22, 2021 2:48 PM
+To: Wang, Lily <lily.wang@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>; Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: cutoff criteria
+
+Regarding cutoff:
+
+RNA-seq
+
+For IPA: Fold change > or equal to [2]
+
+FDR < 0.01
+
+For detecting unique and overlapping genes: FC > or equal to [1.5]
+
+FDR<0.01
+
+ATAC-seq
+
+FC> or equal to [1.5]
+
+P value <0.05
+
+Btw, one of the reviewers suggested to use the terms ‘more accessible’ or ‘less accessible’ instead of ‘opening’ or ‘closing’
+
+Thanks
+
+From: Wang, Lily <lily.wang@med.miami.edu>
+Sent: Thursday, April 22, 2021 11:00 AM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>; Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: RE: organizing answer to remark 1, reviewer 1
+
+For Tue at 10am
+
+Software for RNAseq data
+
+GSEA – look at pathways
+
+Use t-statistics to rank
+
+Gene sets: TFT:GTRD, C2:CP,
+
+IMMUNESIGDB
+
+PCA for all samples
+
+One figure for RNAseq
+
+One figure for atacseq
+
+QuaternaryProd
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Sent: Thursday, April 22, 2021 10:16 AM
+To: Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>
+Subject: RE: organizing answer to remark 1, reviewer 1
+
+From: Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>
+Sent: Tuesday, April 20, 2021 12:29 PM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>
+Subject: RE: organizing answer to remark 1, reviewer 1
+
+Also Alejandro - I just came across the collection of immunologic signature gene sets at the MSigDB database by Broad, they had some groups of genes affected by IL2. Perhaps you could better tell whether they’re useful for comparing with our results. You might need to register for access to the website.
+
+GSEA | MSigDB | Browse Gene Sets (gsea-msigdb.org)
+
+https://www.gsea-msigdb.org/gsea/msigdb/genesets.jsp?collection=IMMUNESIGDB
+
+For example GSE36888_STAT5_AB_KNOCKIN_VS_WT_TCELL_IL2_TREATED_6H_UP (gsea-msigdb.org)
+
+https://www.gsea-msigdb.org/gsea/msigdb/cards/GSE36888_STAT5_AB_KNOCKIN_VS_WT_TCELL_IL2_TREATED_6H_UP.html
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Sent: Tuesday, April 20, 2021 11:37 AM
+To: Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>
+Subject: RE: organizing answer to remark 1, reviewer 1
+
+Hi Lily,
+
+This Thursday 22 at 10 am works for me. Please, send the link and we can work together, great! To address some issues in advance:
+
+- Yes, I know, Supplementary Data File 1 is not useful. You may select those tables that fulfill our comparison purposes.
+
+-compare vs each time point, do not make a pool. The rationale is that maximum effects using mIL-2 (physiological) or mIL-2/CD25 (F.P; supraphysiological) are observed at 1.5 and 72 hr, respectively. Therefore, I am expecting to find major differences at these time points when compared vs Chorro et al (hypophysiological IL-2), yet it is important to know what happens at every time point. Are DEGs and chromatin similar to limited IL-2R signaling (as in Chorro et al) when IL-2R signaling decreases (either 16 hr (mIL-2) or 168 hr (mIL-2/CD25)?
+
+-To compare vs our DEGs, Supp Data 4 is better. The Supp Data 6 as I understand is association of gene expression vs chromatin accessibility (as we did in fig. 5a).
+
+Let me look up LOLA, but  I guess it works.
+
+Yes, I’m finishing the ppt with specifics. I’ll send it today
+
+Thanks Lily,
+
+Best,
+
+Alejandro
+
+From: Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>
+Sent: Tuesday, April 20, 2021 10:50 AM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>
+Subject: RE: organizing answer to remark 1, reviewer 1
+
+Hi Alejandro,
+
+Thanks for sending the information. Zhen, James and I met to discuss the next steps today, but we still have some questions. Will you be free this Thursday at 10am to join us for more specific discussions? Let me know and I can send you the zoom link
+
+for example, for the comparison with Chorro et al., there are a few issues
+
+- in Supp Data File 1, there is no atacseq peaks, only summary for the peaks.
+
+- to compare differentially expressed genes, our RNAseq data has several time points, which time point should we use? Or should we pool DE genes from all time points?
+
+- the DE genes from Supp File – which file, Supp Data 4 or 6 make more sense?
+
+Also, with regard to the comment of comparing with alternative bioinformatics software, we’re thinking of analyzing the atac-seq peaks using LOLA software LOLA (databio.org)  http://lolaweb.databio.org/ what do you think?
+
+Also, could you send us a list of comments that you need our help with? Perhaps the power point you showed yesterday highlighting the selected comments we discussed?
+
+Best,
+
+-Lily
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Sent: Monday, April 19, 2021 1:39 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>; Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>
+Subject: RE: organizing answer to remark 1, reviewer 1
+
+Hi Zhen,
+
+I got into Chorro et al (https://www.nature.com/articles/s41467-018-07806-6#Sec25) and they provide data as supplementary tables (see below). I guess this is enough to run our comparison.
+
+What do you think?
+
+Supplementary Data File 1 (related to Fig. 3b)| List of common and unique ATAC-seq peaks in WT and Il2ramut/mut thymic and LN Treg cells across gene organization.
+
+Supplementary Data File 2 (related to Fig. 3d)| List of genes with unique peaks in WT versus Il2ramut/mut thymic and LN Treg cells.
+
+Supplementary Data File 3 (related to Fig. 3e and Sup Fig. 3d)| List of Biological Process Gene Ontology (BP-GO) from genes with unique peaks (OCRs) in WT versus Il2ramut/mut thymic and LN Treg cells (all and 20kb from TSS).
+
+Supplementary Data File 4 (related to Fig. 4c)| List of genes up and downregulated in WT versus Il2ramut/mut Treg cells.
+
+Supplementary Data File 5 (related to Fig. 4d and Sup Fig. 4d,e)| List of Biological Process Gene Ontology (BP-GO) from genes upregulated in Il2ramut/mut versus WT Treg cells.
+
+Supplementary Data File 6 (related to Fig. 4e,g)| List of differentially expressed genes in WT versus Il2ramut/mut LN Treg cells compared to genes with unique peaks in WT and Il2ramut/mut Treg cells within 500 bp from TSS.
+
+Best,
+
+Alejandro
+
+From: Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>
+Sent: Monday, April 19, 2021 1:07 AM
+To: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>; Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>; Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>
+Subject: Re: organizing answer to remark 1, reviewer 1
+
+Dear Alejandro:
+
+I have downloaded all the GSE data, including the ATAC, microarray, and ChIPseq data during the past weekend. But there is quite a long distance between these raw data to the spreadsheet format data.  There are complex strategy problems left to be discussed.
+
+Best regards,
+
+Zhen
+
+________________________________
+
+From: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Sent: Friday, April 16, 2021 11:23 AM
+To: Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>; Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>
+Subject: organizing answer to remark 1, reviewer 1
+
+Hi Zhen,
+
+To gain some time over the weekend and to start answering first remark of reviewer 1 (…. To the degree possible, the authors should integrate and compare their results to the ATAC-seq and RNA-seq results reported by Chorro et al. from their hypomorphic Cd25 mutant mouse, in which they assess the impact of IL-2 insufficiency on the Treg epigenome and transcriptome. Doing so would provide a more valuable resource that compares the impact of IL-2 signaling along a spectrum from hypo-physiologic to physiologic to supra-physiologic), we would need to compare our data with data published on Chorro et al. Interleukin 2 modulates thymic-derived regulatory T cell epigenetic landscape. Nat Commun 2018 Dec 18;9(1):5368. PMID: 30560927.
+
+I would need to get their data on spreadsheets to perform comparisons to our own data. Would you think that it is possible to fetch them?
+
+Here are the accession numbers:
+
+GSM2757251
+
+WT_ATACseq_Treg1_LN
+
+GSM2757252
+
+WT_ATACseq_Treg2_LN
+
+GSM2757253
+
+Il2ramut/mut_ATACseq_Treg1_LN
+
+GSM2757254
+
+Il2ramut/mut_ATACseq_Treg2_LN
+
+GSM2757513
+
+WT_Microarrays_CD4+Treg1_LN
+
+GSM2757514
+
+WT_Microarrays_CD4+Treg2_LN
+
+GSM2757515
+
+WT_Microarrays_CD4+Treg3_LN
+
+GSM2757516
+
+Il2ramut/mut_Microarrays_CD4+Treg1_LN
+
+GSM2757517
+
+Il2ramut/mut_Microarrays_CD4+Treg2_LN
+
+GSM2757518
+
+Il2ramut/mut_Microarrays_CD4+Treg3_LN
+
+GSM3428984
+
+WT_ATACseq_Treg1_thymus
+
+GSM3428985
+
+WT_ATACseq_Treg2_thymus
+
+GSM3428986
+
+WT_ATACseq_Treg3_thymus
+
+GSM3428987
+
+WT_ATACseq_Treg4_thymus
+
+GSM3428988
+
+Il2ramut/mut_ATACseq_Treg1_thymus
+
+GSM3428989
+
+Il2ramut/mut_ATACseq_Treg2_thymus
+
+GSM3428990
+
+Il2ramut/mut_ATACseq_Treg3_thymus
+
+GSM3428991
+
+Il2ramut/mut_ATACseq_Treg4_thymus
+
+Thanks in advance,
+
+Best,
+
+Alejandro
+
+From: Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>
+Sent: Thursday, April 15, 2021 10:26 AM
+To: Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Yu, Aixin <AYu@med.miami.edu<mailto:AYu@med.miami.edu>>; Hsiung, Sunnie <sunniehsiung@miami.edu<mailto:sunniehsiung@miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>; Sologon, Corneliu Mihai <CSologon@med.miami.edu<mailto:CSologon@med.miami.edu>>; Aimin Yan <aimin.at.work@gmail.com<mailto:aimin.at.work@gmail.com>>
+Cc: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Subject: RE: [EXTERNAL] Decision on Nature Immunology submission NI-RS31718
+
+Thanks for the updates Dr. Malek. James, Zhen and I met this morning to go over updates on your projects.
+
+Sure we can meet again to discuss about the revision. Most of the comments seem to be addressable.
+
+Since we have quite a few people, perhaps a doodle poll can help with the scheduling, whenever Alejandro is ready.
+
+Best wishes,
+
+-Lily
+
+From: Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>
+Sent: Wednesday, April 14, 2021 9:28 AM
+To: Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>; Yu, Aixin <AYu@med.miami.edu<mailto:AYu@med.miami.edu>>; Hsiung, Sunnie <sunniehsiung@miami.edu<mailto:sunniehsiung@miami.edu>>; Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Chen, Xi Steven <steven.chen@med.miami.edu<mailto:steven.chen@med.miami.edu>>; Sologon, Corneliu Mihai <CSologon@med.miami.edu<mailto:CSologon@med.miami.edu>>; Aimin Yan <aimin.at.work@gmail.com<mailto:aimin.at.work@gmail.com>>
+Cc: Moro Soria, Alejandro <axm2128@med.miami.edu<mailto:axm2128@med.miami.edu>>
+Subject: FW: [EXTERNAL] Decision on Nature Immunology submission NI-RS31718
+
+Hi
+
+Below is the review of our paper. Although it was rejected, the editor may consider a resubmission as reviewer 2 misrepresented our work by indicating there were no replicates.
+
+Zhen, Lily, James and Steve. I think it would be very helpful if you would meet with Alejandro and me soon to discuss additional analysis. Alejandro will follow up to set a time.
+
+Thanks
+
+Tom
+
+Thomas Malek, Ph.D.
+
+Professor and Chair
+
+Department of Microbiology and Immunology
+
+Miller School of Medicine
+
+University of Miami
+
+1600 NW 10th Avenue
+
+Miami, FL 33136
+
+tmalek@med.miami.edu<mailto:tmalek@med.miami.edu>
+
+Tele: 305-243-5627
+
+RMSB 3045
+
+From: z.fehervari@nature.com<mailto:z.fehervari@nature.com> <z.fehervari@nature.com<mailto:z.fehervari@nature.com>>
+Sent: Thursday, April 8, 2021 7:11 AM
+To: Malek, Thomas, Ph.D. <TMalek@med.miami.edu<mailto:TMalek@med.miami.edu>>
+Cc: immunology@us.nature.com<mailto:immunology@us.nature.com>
+Subject: [EXTERNAL] Decision on Nature Immunology submission NI-RS31718
+
+CAUTION: This email originated from outside the organization. DO NOT CLICK ON LINKS or OPEN ATTACHMENTS unless you know and trust the sender.
+
+8th Apr 2021
+
+Dear Dr. Malek,
+
+We have now finished reviewing your manuscript entitled "Dynamic transcriptional activity and chromatin remodeling of regulatory T cells after varied duration of IL-2R signaling", reference number NI-RS31718.
+
+Although the editors thought that the manuscript was interesting enough to send out for in-depth review, the reviewers were not in favor of publishing the paper in Nature Immunology. The Referees cite multiple technical, experimental and conceptual concerns. Our sense is that judging by the extent of the requests and comments to the Editors, that the manuscript could not be meaningfully revised to secure an endorsement from these Referees. We are therefore returning the reviews to you with the hope that you find them useful when you prepare the paper for another journal.
+
+We realize that this is disappointing. I hope that you continue to consider Nature Immunology for your results most significant for the immunology community and wish you well in your future investigations.
+
+Sincerely,
+
+Zoltan Fehervari, Ph.D.
+Senior Editor
+Nature Immunology
+
+The Macmillan Building
+4 Crinan Street
+z.fehervari@nature.com<mailto:z.fehervari@nature.com>
+
+Reviewers' comments:
+
+Reviewer #1 (Remarks to the Author):
+
+In this manuscript, Moro et al. report an impressive amount of in vivo transcriptomic and genome accessibility data from Treg responding to two types of IL-2 treatment - acute stimulation using recombinant mIL-2 and sustained stimulation using mIL-2/anti-CD25 complexes - across multiple time points. The authors’ RNA-seq analyses indicated that acute and sustained IL-2 treatment show similar expression changes at early time points, while sustained IL-2 treatment continues to impact gene expression at later time points. Using IPA upstream regulator activity scores and IPA curated gene connections, the authors conclude that MYC, ZEB1 and MLXIPL are the three master regulators that drive transcriptional changes under sustained IL-2 signaling. IPA pathway activation scores suggested that metabolic reprogramming involving the electron transport chain (ETC) and oxidative phosphorylation is activated to a higher degree during sustained IL-2 treatment, which the authors validate using in
+vitro seahorse oxygen consumption rate assays. As mIL-2/CD25 stimulation influenced the expression of several chromatin remodelers, the authors performed ATAC-seq over similar time course under mIL-2/CD25 treatment, identified differentially accessible regions (DAR) through quantitative analysis, and assessed the relationship between changes in gene expression and chromatin accessibility. Transcription factor consensus motif enrichment analysis suggested that MYC and STAT5 were in chromatin remodeling at early time points, while CTCF motifs were associated with chromatin changes at late time points. The authors also address how IL-2 signaling impacts the Treg transcriptome during treatment in vivo vs. in vitro, in response to sustained mIL-2/CD25 stimulation vs. repeated administration of high dose mIL-2, and how Treg from mice treated with mIL-2/CD25 respond to in vivo restimulation.
+
+The data represent a useful resource that helps to bring mechanistic insight into how IL-2 signaling works through epigenomic and transcriptional mechanisms to regulate Treg proliferation and metabolism in mice. A number of significant issues that may limit the value of this resource are raised below, as well as a number of more minor issues that can be addressed by revision of the manuscript text:
+
+- This study is powered to assess the impact of an acute vs. sustained gain of IL-2 function resulting from in vivo IL-2 treatment, as compared to a physiologically normal IL-2 environment. While these data are clearly relevant to translational efforts to modulate IL-2 bioactivity in the clinic, the relevance of these data to the physiologic role of IL-2 in regulating Treg homeostasis is more suspect. To the degree possible, the authors should integrate and compare their results to the ATAC-seq and RNA-seq results reported by Chorro et al. from their hypomorphic Cd25 mutant mouse, in which they assess the impact of IL-2 insufficiency on the Treg epigenome and transcriptome. Doing so would provide a more valuable resource that compares the impact of IL-2 signaling along a spectrum from hypo-physiologic to physiologic to supra-physiologic.
+
+- Because all studies were performed in a mouse model, the human relevance of the reported resource is lacking. Can the authors relate their results to any published transcriptomic and/or epigenomic studies on human Treg IL-2 responsiveness?
+
+- An important concept not addressed in the manuscript is to what extent is the impact of IL-2 treatment on the Treg epigenome and transcriptome working through Foxp3 vs. working independently of Foxp3? For example, why is there no consensus motif enrichment for Foxp3 in the DAR in Figure 5? Is the ‘FOXL1’ motif enrichment observed at the early time point actually a Foxp3 motif that is being by Homer to FoxL1, or is the Foxp3 motif really not enriched in any of the DAR at any timepoints? Or is Foxp3 ignorant of IL-2 signaling with no partnering between Foxp3 and other IL-2-responsive TF? This is worth some further analysis and discussion.
+
+- Some analyses are too unsophisticated and/or narrowly curated to derive novel information from this rich dataset. The authors rely too heavily on IPA knowledge-based curation for the their gene-based analyses and for their conclusions. The authors should use more objective methods to identify upstream regulators and gene regulation networks, e.g., through transcriptional factor enrichment, and footprint differential analysis, then compare to IPA knowledge-based methods to power the studies to find both known and previously unknown regulatory networks.
+
+- There are a number of cases where the conclusions drawn by the authors in the text of the results are not substantiated by the data. An interesting finding is that later timepoints after IL-2 treatment are dominated by chromatin closing, leading the authors to wonder if these Treg would become refractory to further IL-2 stimulation. The authors found that many genes, including a small set of IL-2-responsive genes induced during primary IL-2 stimulation, are up- or down-regulated in response to IL-2 restimulation. However, the genes responding to primary vs. secondary IL-2 stimulation in vivo are largely distinct - the overlap is only ~4% (Fig. 7 C and E - also, the figure legend describes c and e in the same way, so it is unclear why they show distinct gene numbers) - the authors conclude that IL-2 responsiveness is intact in these Treg, but they largely ignore the fact that these primary vs. secondary IL-2 programs are very different. The authors need to delve into this more.
+Also, how does the open chromatin landscape pre-restimulation correlate with gene expression changes post-restimulation? It looks like many genes associated with closed chromatin in ‘contracted’ Treg are actually not re-expressed upon secondary IL-2 treatment. What are these genes, and what are the large number of genes responding to secondary IL-2 that did not respond to primary IL-2 treatment?
+
+- From their ATAC-seq and RNA-seq data integration, the authors note that gene expression changes are not always concordant with changes in chromatin accessibility (page 10 paragraph 1). From this, the authors concludes that “these results indicate progressive regulation of gene transcription in response to sustained IL-2R signaling by mIL-2/CD25 proceeds in two phases, first primarily supporting gene induction and cell proliferation, but later favoring gene repression.” How do the data support this conclusion? Similarly, more detail as to how the statement “These changes in chromatin accessibility as reflected by open and closed sites paralleled that observed for DEGs by RNAseq and their associated pathways” is needed to support. The issue of chromatin state and gene expression concordance is complex. This can be impacted by how open chromatin regions (OCR) are annotated to genes by investigators and algorithms. For example, in many cell types, >50% of cis-regulatory
+elements (defined by ATAC-seq and/or ChIP-seq) do not interact with and regulate the nearest gene in the 3D structure of the genome in the nucleus, so many/most of the OCR in datasets with no chromosome folding context are mis-annotated. Another factor is that the dynamics of chromatin remodeling and gene expression may be asynchronous. For example, what is the level of DAR-DEG concordance if the authors compare DAR at one time point to DEG at the next time point? This would ‘catch’ DAR-DEG pairs in which chromatin remodeling occurs before a change in gene expression.
+
+- In Figure 1J, the authors indicate that they “used MYC transcriptional activity on target genes as a proxy of MYC expression” instead of actual Myc mRNA abundance, because Myc mRNA abundance did not match what they wanted to see (Figure 1I)? The authors further rationalize this disconnect by stating “that mIL- 2/CD25 is stabilizing MYC protein by a post-transcriptional mechanism.” Both the justification and the method behind measuring Myc activity in their system is unclear and seems contrived, and given that Myc is identified as their top driving factor for IL-2 responsiveness in this entire study, the authors should provide new immunoblot and/or intracellular staining data (properly controlled) that supports their conclusion that Myc protein is present in Treg from IL-2/CD25 treated mice at later timepoints.
+
+- On page 10 paragraph 2 referring to Figure 5B, the authors state “At 168 hr, chromatin closing is significantly associated with genes mostly involved in cell signaling pathways. Thus, in the late phase response to persistent IL-2R signaling, genes in Tregs were silenced initially to primarily inhibit transcription, but also later to decrease metabolic activity.” Statements like this are highly speculative, and should not be written as though the authors have done the necessary experiments to indicate causality. Indeed, it is unclear how the identities of the genes and networks shown in this figure support this conclusion.
+
+- On page 11 paragraph 1 Figure 5E, the authors state “As MYC-targeted promoters are invariably associated with an active chromatin profile, this result suggests that the absence of MYC activity after 72 hr is not due to an inaccessible chromatin.” However the figure clearly shows a dramatic decrease in chromatin accessibility at MYC binding sites at 168hr.
+
+- In several cases, the binary overlaps of time-dependent DEG lists should be replaced by statistical differential analysis between direct relevant conditions. For example, on page 11 paragraph 2, differential analysis should be performed directly between in vitro and in vivo conditions. This should allow identification of endogenous signaling pathways responsible for the IL-2 response of Tregs in vivo, instead of speculating “other endogenous signaling pathway”. Similarly, differential analysis should be done directly between high-dose mIL-2 re-stimulation and single dose of mIL-2/CD25, and between single dose mIL-2/CD25 and mIL-2/CD25 re-stimulation.
+
+- On page 12 paragraph 1 referring to Figure 6I, the authors conclude that “DEGs related to oxidative phosphorylation were only induced by mIL-2/CD25”. Pathway enrichment is not enough to conclude this. Instead, the authors should plot the expression changes (log2FC 72hr vs 0hr) of all genes in oxidative phosphorylation pathway in response to mIL2 repeated administration and mIL-2/CD25.
+
+- Can the authors justify the use of short-life mIL-2 stimulation instead of mIL-2/CD25 in the in vitro experiments, given that the major findings in the paper re: activated TCR and costimulatory signaling were found in the sustained IL-2R signaling condition?
+
+- In many cases, it is not clear to the reader which data comparisons are being used in the conclusions described in the text. For example, in the last paragraph of page 4, how were these DEG determined? DEG can be derived from many different comparisons in these large datasets - e.g., DEG between mIL-2/CD25 and mIL-2 at individual timepoints, all DEGs across all time points, etc. From the description, these are DEG between post-IL-2 stimulation (1.5hr, 4hr, 16hr, 72hr and 168hr) and before (0hr) administering IL-2, but this needs to be more clearly stated in the text to avoid confusion.
+
+- The authors should explain how the different activity scores were calculated, since these scores constitute of most of current manuscript’s results. Throughout the paper, two different types of activity scores are used – upstream regulator activity z-score and pathway activity z-score. While IPA calculates these scores automatically, are the authors performing cross-timepoints normalization when combining all those scores for different DEG sets? How did the authors deal with scores for those pathway/upstream regulators that show no significance in certain time points? , I think it is reasonable to show readers how those scores are calculated.
+
+- The observation that “relatively low number of sites (~2,000-3,000) with a majority being open sites” is true at 0.75 hr, but not at 16 hr as stated.
+
+- For Figure 5 D and E, it will be more informative to plot the percentage of peaks among all identified peaks, instead of the absolute “number of peaks”, containing STAT binding sites. For example, it is not surprising to see a larger number of STAT5/MYC binding sequences were found at 72hr and 168 hr if there are 4-6 more differential peaks found at 72hr and 168 hr (Fig 4D).
+
+- In Fig 5 E-H, the label “mIL-2 (high dose)” should be “repeated administration of mIL-2” or the like.
+
+- The authors should be careful with their use of double- and triple-negative language throughout the text when describing the genome accessibility data from their ATAC-seq studies. For example, “…the number of chromatin closing regions, including those with STAT5 binding sites, highly increased…” is confusing. The authors should refer to the differential analyses by referring to genomic regions as becoming ‘more accessible’ or ‘less accessible’ as a function of time or between groups.
+
+- It should also be noted that ATAC-seq data highlights regions of the genome that are accessible enough for tagmentation, but does not necessarily denote euchromatin vs. heterochromatin. Conclusions about euchromatin vs. heterochromatin are commonly based upon histone modifications and HP1 occupancy. Euchromatin regions can be inaccessible to the transposases used in ATAC-seq protocols. The authors should avoid making conclusions about heterochromatin based on ATAC-seq data alone
+
+Reviewer #2 (Remarks to the Author):
+
+The premise of this study is sound (that surprisingly little is known of the effects of cytokine signaling on gene expression and the chromatin landscape), and the combination of time-course studies of gene expression and ATACseq to identify Accessible chromatin Regions (AR) is a pertinent approach. Unfortunately, there is not a lot of meat in this story, and there are major flaws in the data and their interpretation, such that this reviewer cannot recommend publication in Nature Immunology.
+- The ATACseq and RNAseq data all appear to be single replicates. The ATACseq is mentioned as technical replicates (this doesn’t count, biological duplicates or triplicates would be needed), and this reviewer could not find evidence of replication for the RNAseq (no duplicates shown anywhere). Hence, the reproducibility and statistical validity of the observations are very much in question, and it is hard to estimate what is technical noise and what is true variation.
+- There is an unquestioning reliance on predictions from the IPA package. IPA is a closed tool, with little/no substantiation of how its colorful network plots and regulatory inferences are deduced, and thus no way to assess whether its calls truly stand out from the rest of the regulatory hairball. IPA can be useful, not as an endpoint but as a hypothesis-forming starting point, to identify mechanistic candidates then followed up experimentally. This is not the case here, and the candidate networks in Figs 1g, 1k, 2a, 2b, 4b are unsubstantiated experimentally. All the calls made in the text on the role of specific candidates (Zeb1, p53, PLK1, TRRAP), which receive no validation, also do not stand (or are trite, no-one will be surprised that Myc is activated with cell cycling).
+- The IPA displays could simply be summarized by saying that sustained stimulation results in activation of the cell cycle by 72 hrs.
+- Comparative analyses that would be of interest (IL2 vs IL2/CD25, ATAC vs RNA, in vivo vs in vitro, single-injection vs restimulation) are performed in an overly rudimentary manner (simple correlation matrix, Venn). Venn diagrams are crude tools that under-discover true overlaps, and there are much more informative statistical or graphical approaches that could be brought to bear here (this reviewer will wager that 7c and 7e would show extensive overlap if done correctly - and with replicated datasets).
+- Whether the in vivo environment shapes the response to IL-2R signaling is an interesting question, but the experimental design of Fig. 6 is flawed, because no consideration seems to have been given to doses. A dose-response in both settings would achieve this, or at least running the experiment with doses in vivo and in vitro that resulted in the same levels of pSTAT5. As it is, the outcome could be ascribed to a dose effect (and, again, the comparison is done in an insufficiently informative manner)
+- The closing of activated sites at late times after stimulation would be interesting, but the data and the analysis are insufficient. Such an impression could merely result from a normalization artefact (again impossible to appreciate with N=1). A more integrated analysis than the scatter plots of Fig. 5a could show the effective trajectories of the ARs through time, for instance.
+Minor
+- Phospho-STAT5 analysis in vivo is interesting, but the authors should show the primary data.
+- Among the long list of genes and factors that are cherry-picked with no statistical justification from the IPA plots, the assignments are often overly simple or incorrect (neither ZEB1 nor Dnmt1 are chromatin remodeler, VDR is nt associated with cell cycle, CTCF is much more than a repressor).
+- Along the same lines “..growing understanding that gene activation depends on multiple regulatory regions, many of which are located far from the gene locus..” sounds naïve (a well established concept since the 1980s)
+
+*Our flexible approach during the COVID-19 pandemic*
+If you need more time at any stage of the peer-review process, please do let us know. While our systems will continue to remind you of the original timelines, we aim to be as flexible as possible during the current pandemic.
+
+This email has been sent through the Springer Nature Tracking System NY-610A-NPG&MTS
+
+Confidentiality Statement:
+
+This e-mail is confidential and subject to copyright. Any unauthorised use or disclosure of its contents is prohibited. If you have received this email in error please notify our Manuscript Tracking System Helpdesk team at http://platformsupport.nature.com .
+
+Details of the confidentiality and pre-publicity policy may be found here http://www.nature.com/authors/policies/confidentiality.html
+
+Privacy Policy | Update Profile
+DISCLAIMER: This e-mail is confidential and should not be used by anyone who is not the original intended recipient. If you have received this e-mail in error please inform the sender and delete it from your mailbox or any other storage mechanism. Springer Nature Limited does not accept liability for any statements made which are clearly the sender's own and not expressly made on behalf of Springer Nature Ltd or one of their agents.
+Please note that Springer Nature Limited and their agents and affiliates do not accept any responsibility for viruses or malware that may be contained in this e-mail or its attachments and it is your responsibility to scan the e-mail and attachments (if any).
+Springer Nature Ltd. Registered office: The Campus, 4 Crinan Street, London, N1 9XW. Registered Number: 00785998 England.

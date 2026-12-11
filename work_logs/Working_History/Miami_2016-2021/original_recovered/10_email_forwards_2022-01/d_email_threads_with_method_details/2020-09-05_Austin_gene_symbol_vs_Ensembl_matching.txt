@@ -1,0 +1,54 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e2060d925c8e (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: I figured out the problem of the gene_id matching to
+ ensemble_gene_id
+Date: Thu, 6 Jan 2022 06:43:00 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Gao, Zhen
+Sent: Saturday, September 5, 2020 5:46 AM
+To: Wang, Lily <lily.wang@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: I figured out the problem of the gene_id matching to ensemble_gene_id
+
+Dear James and Lily,
+
+I figured out the problem of the gene_id matching to "NA" in the ensemble_gene_id for the Austin results.
+
+It is simply because of the multiple names of the same gene.
+
+For example, the 1st gene LHFPL6 in the DE table mapping to "NA" in ensemble gene id,
+
+I found this "LHFPL6<https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/6586>" gene also has name of "LHFP", please look at the reference:
+https://en.wikipedia.org/wiki/LHFP
+
+==========================================================
+In our analysis:
+(1) The "LHFP6" presents in the dataframe provided by Austin, but not in our table_hs38:
+
+"LHFPL6"   %in%  row.names(rawdata.Austin_human.filtrcpms)  # ===>  TRUE
+"LHFPL6"   %in%  table_hs38ID$gene_id                                     # ===> FALSE
+
+(2) After getting the ensemble id: ENSG00000183722 of the LHFPL6 gene
+
+table_hs38ID[which(  sapply( strsplit(as.character(table_hs38ID$ensembl_gene_id), "\\."),  `[`,  1)   == "ENSG00000183722" ), ]
+
+#===> 36762 ENSG00000183722.7   ==> LHFP <== chr13 39342892 39603528      -
+
+"LHFP" %in% table_hs38ID$gene_id                      #===> TRUE
+
+====================================================
+That means the only reason is the different naming systems.
+
+1) Hence, I plan to provide the data to Austin and explain the reason.
+(./Dropbox/BBSR_P/2020/Austin_Merchant_lab/Result/Austin_Merchant_2020-09-05/HighvsLow.tsv)
+
+2) I also reploted the heatmap, now it looks perfect (attached)
+====================================================
+
+Best regards,
+
+Zhen
+
+

@@ -1,0 +1,115 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2e1d6860a775e (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: Dear Tiago, question about TCGAbiolinks package for survival
+ analysis
+Date: Thu, 6 Jan 2022 06:39:44 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Chedraoui Silva, Tiago <txs902@med.miami.edu>
+Sent: Thursday, September 24, 2020 9:39 AM
+To: Colaprico, Antonio <axc1833@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: RE: Dear Tiago, question about TCGAbiolinks package for survival analysis
+
+Hi Antonio,
+
+Please, also check this asap https://github.com/BioinformaticsFMRP/TCGAbiolinks/issues/425
+________________________________
+De: Colaprico, Antonio <axc1833@med.miami.edu>
+Enviado: quinta-feira, 24 de setembro de 2020 00:03
+Para: Gao, Zhen <zhen.gao@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>; Chedraoui Silva, Tiago <txs902@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Assunto: Re: Dear Tiago, question about TCGAbiolinks package for survival analysis
+
+Hi Zhen,
+
+thank you for writing us and for your interest in using our TCGAbiolinks.
+
+Thanks Tiago and Lily the table is a good starting point.
+
+I have planned to include a specific section in TCGAbiolinks related to survival analyses, as like you, I received multiple comments and requests.
+
+I suggest to look at the TCGAbiolinks vignette next month.
+
+This will include the 4 survival index OS, PFI, DFI, and DSS, and their visualization by means automation of K-M plot and Forest plot (coxph HR) etc.
+
+Best,
+Antonio.
+
+________________________________
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Wednesday, September 23, 2020 1:34 PM
+To: Wang, Lily <lily.wang@med.miami.edu>; Chedraoui Silva, Tiago <txs902@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Colaprico, Antonio <axc1833@med.miami.edu>
+Subject: Re: Dear Tiago, question about TCGAbiolinks package for survival analysis
+
+Thank you, Lily and Tiagao!
+Best,
+Zhen
+________________________________
+From: Wang, Lily <lily.wang@med.miami.edu>
+Sent: Wednesday, September 23, 2020 3:24 PM
+To: Chedraoui Silva, Tiago <txs902@med.miami.edu>; Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Colaprico, Antonio <axc1833@med.miami.edu>
+Subject: RE: Dear Tiago, question about TCGAbiolinks package for survival analysis
+
+Hi Zhen,
+
+Tiago just reminded me of this paper
+
+https://pubmed.ncbi.nlm.nih.gov/29625055/
+
+An Integrated TCGA Pan-Cancer Clinical Data Resource to Drive High-Quality Survival Outcome Analytics
+
+I actually used data from this paper a few days earlier but forgot ☹. It is attached here. You can  use PFI and PFI.time and OS and OS.time.
+
+I attached the supp table from the above paper. You’ll need to merge IDs from the supp info and your downloaded tcga dataset.
+
+Best,
+
+-Lily
+
+From: Chedraoui Silva, Tiago <txs902@med.miami.edu>
+Sent: Wednesday, September 23, 2020 3:17 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>; Wang, Lily <lily.wang@med.miami.edu>; Colaprico, Antonio <axc1833@med.miami.edu>
+Subject: RE: Dear Tiago, question about TCGAbiolinks package for survival analysis
+
+Hi Zhen,
+
+I think Antonio is a better person to answer the question. I worked only on a few projects with survival analysis.
+
+There was a TCGA project focus only the survival data:  https://linkinghub.elsevier.com/retrieve/pii/S0092-8674(18)30229-0
+
+Probably this is the best place to get the information you need.
+
+Best regards,
+
+Tiago
+
+________________________________
+
+De: Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>
+Enviado: quarta-feira, 23 de setembro de 2020 14:36
+Para: Chedraoui Silva, Tiago <txs902@med.miami.edu<mailto:txs902@med.miami.edu>>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Wang, Lily <lily.wang@med.miami.edu<mailto:lily.wang@med.miami.edu>>
+Assunto: Dear Tiago, question about TCGAbiolinks package for survival analysis
+
+Dear Tiago:
+
+I used your TCGAbiolinks package to download survival data. It's fantastic!
+
+Thank you very much.
+
+I used "GDCquery_clinic" function as following:
+
+clinical_patient_Cancer <- GDCquery_clinic("TCGA-PAAD","clinical")
+
+I need the information about censoring, survival years, and disease-free survival years.
+
+May you tell me what columns I should use?
+
+Best,
+
+Zhen

@@ -1,0 +1,159 @@
+# Source: biologygao@gmail.com, Gmail message id 17e2892688907643 (forward of a Univ. Miami thread); cleaned copy (links/footers removed)
+
+Subject: Fw: Do we have code for generating heatmap with bar plot in the side
+ for mutation data?
+Date: Wed, 5 Jan 2022 04:49:48 +0000
+From: "Gao, Zhen" <zhen.gao@med.miami.edu>
+
+________________________________
+From: Kwon, Deukwoo <dkwon@med.miami.edu>
+Sent: Thursday, September 16, 2021 6:05 PM
+To: Gao, Zhen <zhen.gao@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: RE: Do we have code for generating heatmap with bar plot in the side for mutation data?
+
+Thanks.
+
+It looks like what I am looking for.
+
+Deukwoo
+
+Deukwoo Kwon, Ph.D.
+
+Research Assistant Professor
+
+Division of Biostatistics, Department of Public Health Sciences
+
+Sylvester Biostatistics and Bioinformatics Shared Resource (BBSR)
+
+University of Miami Leonard M. Miller School of Medicine
+
+Don Soffer Clinical Research Building ,Room 1068 (DSCRBLocator Code R669)
+
+1120 NW 14th Street - Miami, FL 33136, USA
+
+Email: DKwon@med.miami.edu<mailto:DKwon@med.miami.edu>
+
+From: Gao, Zhen <zhen.gao@med.miami.edu>
+Sent: Thursday, September 16, 2021 6:04 PM
+To: Kwon, Deukwoo <dkwon@med.miami.edu>
+Cc: Ban, Yuguang <Yuguang.ban@med.miami.edu>
+Subject: Re: Do we have code for generating heatmap with bar plot in the side for mutation data?
+
+Dear Deukwoo:
+
+The
+
+maftools - Bioconductor
+
+package is perfect for such waterfall plots.
+
+You may just download it from
+
+https://bioconductor.org/packages/release/bioc/html/maftools.html
+
+and get some tutorials from
+
+http://bioconductor.org/packages/devel/bioc/vignettes/maftools/inst/doc/oncoplots.html
+
+In fact, the 1st example in the tutorial is the following plot you need.
+
+You may just follow that.
+
+Best regards,
+
+Zhen
+
+________________________________
+
+From: Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>
+Sent: Thursday, September 16, 2021 1:22 PM
+To: Kwon, Deukwoo <dkwon@med.miami.edu<mailto:dkwon@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>
+Cc: Sun, Xiaodian <Xiaodian.Sun@med.miami.edu<mailto:Xiaodian.Sun@med.miami.edu>>
+Subject: Re: Do we have code for generating heatmap with bar plot in the side for mutation data?
+
+Hi Deukwoo,
+
+This looks like a waterfall plot, I think Zhen has some experience with that.
+
+Zhen, could you communicate with Deukwoo and see what you would need to produce the plot?
+
+Thanks,
+
+James
+
+--
+
+Yuguang (James) Ban
+
+Research Assistant Professor
+
+Division of Biostatistics, Department of Public Health Sciences
+
+SCCC-Biostatistics and Bioinformatics Shared Resource
+
+University of Miami Leonard M. Miller School of Medicine
+
+From: Kwon, Deukwoo <dkwon@med.miami.edu<mailto:dkwon@med.miami.edu>>
+Date: Thursday, September 16, 2021 at 12:50 PM
+To: Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>, Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>, Sun, Xiaodian <Xiaodian.Sun@med.miami.edu<mailto:Xiaodian.Sun@med.miami.edu>>
+Subject: RE: Do we have code for generating heatmap with bar plot in the side for mutation data?
+
+Would you respond my email ASAP?
+
+If you don’t have just simply no.
+
+Thanks.
+
+Deukwoo
+
+Deukwoo Kwon, Ph.D.
+
+Research Assistant Professor
+
+Division of Biostatistics, Department of Public Health Sciences
+
+Sylvester Biostatistics and Bioinformatics Shared Resource (BBSR)
+
+University of Miami Leonard M. Miller School of Medicine
+
+Don Soffer Clinical Research Building ,Room 1068 (DSCRBLocator Code R669)
+
+1120 NW 14th Street - Miami, FL 33136, USA
+
+Email: DKwon@med.miami.edu<mailto:DKwon@med.miami.edu>
+
+From: Kwon, Deukwoo
+Sent: Thursday, September 16, 2021 10:55 AM
+To: Ban, Yuguang <Yuguang.ban@med.miami.edu<mailto:Yuguang.ban@med.miami.edu>>; Gao, Zhen <zhen.gao@med.miami.edu<mailto:zhen.gao@med.miami.edu>>; Sun, Xiaodian <Xiaodian.Sun@med.miami.edu<mailto:Xiaodian.Sun@med.miami.edu>>
+Subject: Do we have code for generating heatmap with bar plot in the side for mutation data?
+
+Hi,
+
+I have mutation data and PI wants to have a plot like this.
+
+At the top and right side bar plots should be shown for frequency.
+
+Do we have a code for this?
+
+Thanks.
+
+Deukwoo
+
+Deukwoo Kwon, Ph.D.
+
+Research Assistant Professor
+
+Division of Biostatistics, Department of Public Health Sciences
+
+Sylvester Biostatistics and Bioinformatics Shared Resource (BBSR)
+
+University of Miami Leonard M. Miller School of Medicine
+
+Don Soffer Clinical Research Building ,Room 1068 (DSCRBLocator Code R669)
+
+1120 NW 14th Street - Miami, FL 33136, USA
+
+Email: DKwon@med.miami.edu<mailto:DKwon@med.miami.edu>
+
+
