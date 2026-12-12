@@ -5,12 +5,31 @@
 
 ## 0. 结论
 
-- **能恢复的核心流程只有一条，但恢复得比较完整**：小分子剪接调节剂（HTT / SMN2）RNA-seq 的**脱靶剪接评估**。
+- **有两条主线**：① bulk RNA-seq 表达分析（§1A，2026-12-12 补，此前整理遗漏）；② 剪接分析（§1）。
+- **剪接主线恢复得比较完整**：小分子剪接调节剂（HTT / SMN2）RNA-seq 的**脱靶剪接评估**。
   链条是：DNAnexus 比对 → rMATS + LeafCutter + MAJIQ 三工具（HPC 批量提交）→ 合并成 master table → 每个对比按工具分别设阈值 → 收敛到基因层面（DSG）→ 化合物间重叠 / 与参照药比较 / 3 重复 vs 4 重复 → 与差异表达（DEG）联合解释 → sashimi 图 → 5′ 剪接位点 motif。
 - `original_recovered/` 放**原样拷贝**的 57 个文件，加 1 份幻灯片方法文字摘录（6 份 pptx、35 页，§1 第 8–15 步的依据）；`reconstructed/` 放**整理后可直接复用**的 18 个文件（`00_config/` 两个配置文件、`07_motif_homer_5ss/` 两个脚本、其余 14 个脚本），参数取自原脚本或幻灯片，路径、化合物编号、项目号已通用化。
 - **第二轮（2026-12-08 下午）补了 8 个下游脚本（08–15）**，对应 2023 年在主流程之后做的工作：on-target 外显子 dPSI 对 DSG 数、跨批次 DSG 一致性、下调 DEG 汇总表、5′ 剪接位点错配分析、MAJIQ LSV 类型解析、三工具 PSI 定义、剂量对 IC50 倍数、RASL-seq 候选排序。其中 08–10 有原始 R 代码可依；11–15 **没有代码留存，只能按幻灯片上的方法、公式和数字重写**，并用幻灯片上的数字做已知答案测试。
 - 重建的 R 脚本 02–05、08–10 已用合成数据实际跑通；11–15 用幻灯片数字复算全部吻合（见 §4）。01、06、07 依赖 rMATS/LeafCutter/MAJIQ/ggsashimi/HOMER，本机没有装，**只做了语法检查和 01 的模拟提交（dry-run）**。
-- **仍恢复不了的**：DNAnexus 上的比对与组内统一流程本身（只有调用脚本）、QuickOmics 展示、PacBio 长读长部分、`supported_by_10x` 列的生成代码（只有使用它的代码，见 09 的说明）。
+- **仍恢复不了的**：DNAnexus 上的比对应用本身（只有网页操作笔记）、PacBio 长读长部分、`supported_by_10x` 列的生成代码（只有使用它的代码，见 09 的说明）。
+
+## 1A. Bulk RNA-seq 表达分析（DNAnexus → RNASequest → QuickOmics）
+
+| 步 | 做什么 | 重建文件 | 依据 |
+| :--- | :---: | :---: | :---: |
+| 1 | FASTR/DNAnexus 上对整个 TST 项目跑比对与定量（GRCh38 v34 + ERCC，约 18 h），输出 RSEM count / TPM / effective length 和 RNA-SeQC 合并指标 | 无（网页操作） | `08_Docs_Notes/DNAnexus_procedures/` 笔记、运行日志里的文件路径 |
+| 2 | `EAinit`：从 DNAnexus 输出目录建 ExpressionAnalysis 项目和 `config.yml` | `reconstructed/16_rnasequest_bulk_rnaseq.sh init` | 运行日志 |
+| 3 | `EAqc`：PCA，检查协变量（Index_ID、RIN、板位等）与分组的关系，决定是否设 `covariates_adjust`（默认方法 limma） | `16_… qc` | 运行日志 |
+| 4 | 填 `compareInfo.csv`（DESeq2，Shrink_logFC=Yes，LFC_cutoff 0.2），`EArun` | `00_config/compareInfo.csv`、`16_… run` | 运行日志、`12145.R` 内的笔记 |
+| 5 | `EApub`：发布到 ShinyOne / QuickOmics 给项目组查看 | `16_… publish` | 运行日志 |
+| 6 | 从 QuickOmics 对象取 DE 长表：padj < 0.05 且 \|log2FC\| > 0.585 → 每对比上下调计数、基因×对比矩阵、UpSet、目标基因（HTT/SMN 等）表 | `reconstructed/17_deg_summary.R` | `06_Code/R/quickOmics.R`、`01_Projects/TST12145/code/12145.R` |
+| 7 | 下调 DEG 跨批次汇总；DEG × 剪接联合解释 | 脚本 10、05（§1） | — |
+
+- **规模（原脚本注释里的记录）**：TST12188 的 GM 细胞 92 个样本、42 个对比，SH-SY5Y 68 个样本；TST11955 运行日志里有 iPSC/NGN2 各 22 个、共 44 个对 DMSO 的对比。
+- **归属**：RNASequest 是 Biogen Research Data Sciences 组的流程（日志署名 Fergal Casey、Zhengyu Ouyang，公开仓库 `interactivereport/RNASequest`）。你做的是用它跑项目、定义对比和下游分析，**不要写成开发者**。
+- **原始记录**：`original_recovered/10_bulk_rnaseq_notes/rnasequest_run_log_excerpt.txt`（原文件的节选，行号见文件首行）。
+- **验证（2026-12-12）**：17 用合成数据跑通（2 个对比，上下调计数、阈值过滤、NA 处理与手算一致）；16 只做了 `bash -n`（本机没有 RNASequest），未实际运行。
+- **没有整理的**：原仓库 `02_Analyses/DEG/` 是结果表和图，不是脚本，未拷贝。
 
 ## 1. 工作流程总图
 
@@ -102,7 +121,7 @@ Rscript $R/15_rasl_candidate_ranking.R --summarytable dsg/summarytable_*.csv --r
 | `05_Figures/plots/ZG/master_all.txt`（7.6 MB） | 结果数据，不是脚本 |
 | `08_Docs_Notes/DNAnexus_procedures/download_method2/DNAnexus_export_urls-*.txt` | 下载链接清单（可能含临时签名），无流程价值 |
 | `06_Code/system_utilities/conda_env.txt` | 含一个 Jupyter 访问令牌（应已失效，但不复制） |
-| `06_Code/R/Suyun.R`、`random_txt_sh_and_R.r` | 杂项草稿，含 HPC 登录提示行 |
+| `06_Code/R/Suyun.R`、`random_txt_sh_and_R.r` 全文 | 杂项草稿，含 HPC 登录提示行；后者的 RNASequest 运行记录已节选收入（§1A） |
 | `NGSone_info_2023-06-26.txt`、`Pharmalex_*`、`drug_discovery_file_tree.txt`、`99_Archive/personal/` | 公司内部信息与个人文件，与流程无关 |
 | `ggsashimi.py` | 第三方开源工具，按 06 脚本的说明从官方仓库安装即可 |
 | PacBio 长读长、QuickOmics 展示平台 | 仓库里只有目录或结果，没有可复用的流程代码 |
