@@ -39,6 +39,12 @@ HIDDEN_WHITELIST=(
 # 后半段专治 AI agent 配置目录里的凭据文件（auth.json / credentials / *-credentials.json …）
 CRED_NAME_RE='(^|/)(\.env(\..*)?|.*\.env|.*\.pem|.*\.key|.*\.p12|.*\.pfx|.*\.jks|.*\.keystore|id_rsa.*|id_dsa.*|id_ecdsa.*|id_ed25519.*|\.netrc|\.pgpass|\.htpasswd|auth\.json|\.?credentials|\.?credentials\.(json|toml|ya?ml)|.*[-_.]credentials\.(json|toml|ya?ml)|google_accounts\.json|\.claude\.json)$'
 
+# 配置类 *.env（只含路径/参数，无密钥）—— 按文件名整体放行 CRED_NAME_RE（user directive 2026-12-11：文件名含 pipeline 的 .env 一律放行，极其重要不可丢）。
+# 仅豁免"文件名"这一关；内容密钥扫描照常对它生效。新增名字在这里加，别改 CRED_NAME_RE。
+CONFIG_ENV_ALLOW_RE='(^|/)([^/]*[Pp]ipeline[^/]*/(.*/)?)?[^/]*\.env(\.[^/]*)?$'
+# 上面只看"文件名或任一级目录含 pipeline"；再排除名字本身像密码的（credential/secret/token/passw）——当前密码不得入库。
+CONFIG_ENV_DENY_NAME_RE='([Cc]redential|[Ss]ecret|[Tt]oken|[Pp]ass(wo)?rd)'
+
 LIMIT=$(( LIMIT_MB * 1024 * 1024 ))
 ROOT=$(git rev-parse --show-toplevel) || exit 1
 cd "$ROOT" || exit 1
@@ -90,7 +96,8 @@ classify() {                                  # $1=file  $2=A|M
     if [ -z "$why" ] && has_hidden_segment "$f" && ! is_whitelisted_hidden "$f"; then
         why="隐藏文件/目录"
     fi
-    if [ -z "$why" ] && [[ "$f" =~ $CRED_NAME_RE ]]; then why="凭据类文件名"; fi
+    if [ -z "$why" ] && [[ "$f" =~ $CRED_NAME_RE ]] && ! { [[ "$f" =~ [Pp]ipeline ]] \
+        && [[ "$f" =~ $CONFIG_ENV_ALLOW_RE ]] && ! [[ "${f##*/}" =~ $CONFIG_ENV_DENY_NAME_RE ]]; }; then why="凭据类文件名"; fi
     [ -z "$why" ] && return
     if [ "$kind" = "A" ] || [ "$STRICT_ON_MODIFIED" -eq 0 ]; then
         auto+=("$f"); auto_why+=("$why")
