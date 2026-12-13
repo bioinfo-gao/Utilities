@@ -1,0 +1,23 @@
+Job Description:
+Our biotech client is seeking a hands-on Translational Bioinformatics & Data Sciences Consultant to analyze, integrate, and interpret complex translational datasets from ongoing Phase 1 clinical studies. The consultant will work closely with scientific leadership to generate meaningful biological insights and support publications and future BLA deliverables.
+
+Responsibilities:
+Lead translational data analysis, particularly GeoMx whole-transcriptome spatial transcriptomics datasets. 
+Utilize R, Python, and Spotfire for statistical analysis, data modeling, and visualization. 
+Develop and optimize analytical workflows, ensuring reproducibility and data integrity. 
+Interpret biological findings and generate figures, reports, and scientific narratives. 
+Provide technical and scientific guidance to cross-functional teams. 
+
+Requirements:
+Strong background in bioinformatics, computational biology, and translational research. 
+Hands-on experience with spatial transcriptomics and complex biological datasets. 
+Strong statistical analysis, data modeling, and visualization skills. 
+Proficiency in R and/or Python and experience with Spotfire. 
+Ability to interpret data within its biological and scientific context. 
+
+Preferred Experience:
+NanoString GeoMx DSP and whole-transcriptome analysis. 
+RNA-seq and TCGA datasets. 
+Scientific publications and manuscript development. 
+Biotech or pharmaceutical clinical development. 
+AI/ML applications in biological data analysis.
