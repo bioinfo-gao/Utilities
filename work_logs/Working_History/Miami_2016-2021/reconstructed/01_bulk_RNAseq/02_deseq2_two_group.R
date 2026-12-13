@@ -4,6 +4,8 @@
 # VST, PCA, DESeq_2group_wAnno (optional 2nd covariate TYPE2 -> ~ condition + type2), top-DE heatmap.
 # Added from e-mail Methods: volcano plot, GSEA pre-ranked list using the DESeq2 Wald statistic.
 # Usage: Rscript 02_deseq2_two_group.R <count_dir> <sample_info.csv> <out_dir> <annotation.csv|NA> <trt:ctrl> [<trt:ctrl> ...]
+#   count_dir      : featureCounts directory, or one gene x sample count table (.tsv; first column gene id,
+#                    e.g. RSEM genes.expected_count.tsv as used at Biogen in 2022; non-integers are rounded)
 #   sample_info.csv: ID (= count file name), TYPE (group)  [, TYPE1, TYPE2 for a covariate design]
 #   annotation.csv : first column gene_id (+ gene symbol etc.)
 suppressPackageStartupMessages({library(DESeq2); library(edgeR); library(ggplot2); library(pheatmap); library(ggrepel)})
@@ -16,9 +18,14 @@ merge_featureCount <- function(dir, pattern = "STAR_", drop = ".summary") {     
   m <- Reduce(function(x, y) merge(x, y, by = "Geneid", sort = FALSE), tabs)
   rownames(m) <- m$Geneid; as.matrix(m[, -1, drop = FALSE])
 }
-raw <- merge_featureCount(count_dir)
+read_matrix <- function(f) {                               # text columns (transcript lists etc.) are ignored
+  t <- read.delim(f, check.names = FALSE); num <- vapply(t[-1], is.numeric, TRUE)
+  m <- round(as.matrix(t[-1][num])); rownames(m) <- t[[1]]; storage.mode(m) <- "integer"; m
+}
+raw <- if (dir.exists(count_dir)) merge_featureCount(count_dir) else read_matrix(count_dir)
 info <- read.csv(info_f, stringsAsFactors = FALSE)
-info <- info[match(colnames(raw), info$ID), ]; stopifnot(!anyNA(info$ID))   # sample-label alignment check
+if (!dir.exists(count_dir)) raw <- raw[, colnames(raw) %in% info$ID, drop = FALSE]   # a matrix may hold other cell types
+info <- info[match(colnames(raw), info$ID), ]; stopifnot(!anyNA(info$ID), ncol(raw) > 1)   # sample-label alignment check
 anno <- if (!is.na(anno_f) && anno_f != "NA") read.csv(anno_f, stringsAsFactors = FALSE) else data.frame(gene_id = rownames(raw))
 
 keep <- rowSums(cpm(raw) > 0.5) > 2                       # expressed (>0.5 CPM) in more than two samples

@@ -1,0 +1,7 @@
+From: bioinfo gao <bioinfo.gao@gmail.com>
+Date: Wed, 22 Aug 2018 23:12:09 -0400
+Subject: library(BiocInstaller)
+Matched: biocLite
+
+library(BiocInstaller)
+biocLite("airway")

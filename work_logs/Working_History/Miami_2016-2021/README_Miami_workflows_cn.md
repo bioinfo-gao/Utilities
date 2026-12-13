@@ -75,6 +75,7 @@ $RS  $R/09_methylation_450K_TCGA/01_450k_probe_filter_and_linear_model.R beta.ts
 | 内容 | 作者 | 依据 |
 | :--- | :---: | :---: |
 | `Differential_RNAseq_ZG1.Rmd` | 你在 James Ban 模板上修改 | 文件头 "ZG modified from James" |
+| `Differential_RNASeq6-deleted-2-samples-3-with-color-cluster.rmd` | 你的 2020-03-14 版（Karoline Briegel 项目），是目前找到的最新 RNA-seq 模板；2021 年的版本没有找到（Miami 服务器与团队 Dropbox 已无法访问） | 文件头日期 "Mar 14, 2020"；取自 `Splicing_temp` 仓库 |
 | `analysis6.R`（Schatz）、`Austin-21-quantile-*.rmd`、`create_motifdb_Alejandro.R` | 你 | 邮件由你发出，代码注释带 ZG |
 | Leclerc 项目 ChIP-seq **上游**（cutadapt/bwa/MACS2/IDR） | **核心的 Daniel Karl**，不是你 | 报告 §4 标题 "Processing Pipeline by Daniel"；你 2021-07 给 PI 的邮件也说上游方法需由 Daniel 提供 |
 | Leclerc 项目**下游**（共同峰、DESeq2、PCA、goldmine、HOMER） | 你 | 报告 §5 "Analysis Method by Zhen Gao" |

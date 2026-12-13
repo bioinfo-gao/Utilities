@@ -1,0 +1,68 @@
+served_path	source_repo	source_path	commit	note
+01_RNAseq_DESeq2_template/Differential_RNAseq_ZG1.Rmd	github.com/bioinformatics-gao/RNA-seq-Manuel_Picon_Ruiz	Differential_RNAseq_ZG1.Rmd	842b190	verbatim; ZG modified from James Ban template (2017-11)
+02_Motif_MEME_FIMO/David_Ho/Note_for_procedure	github.com/bioinformatics-gao/MEME-Motif-Analysis	Note_for_procedure	e7752f9	verbatim
+02_Motif_MEME_FIMO/David_Ho/Note_for_procedure-David	github.com/bioinformatics-gao/MEME-Motif-Analysis	Note_for_procedure-David	e7752f9	verbatim
+02_Motif_MEME_FIMO/David_Ho/Motif_analysis_ZG1.Rmd	github.com/bioinformatics-gao/MEME-Motif-Analysis	Motif_analysis_ZG1.Rmd	e7752f9	verbatim
+02_Motif_MEME_FIMO/David_Ho/feature_id3.R	github.com/bioinformatics-gao/MEME-Motif-Analysis	feature_id3.R	e7752f9	verbatim
+02_Motif_MEME_FIMO/David_Ho/feature_id4-for-ex-level.R	github.com/bioinformatics-gao/MEME-Motif-Analysis	feature_id4-for-ex-level.R	e7752f9	verbatim
+02_Motif_MEME_FIMO/Miyoung_EZH2/feature_id3.R	github.com/bioinformatics-gao/Miyoung_Motif	feature_id3.R	eb46536	verbatim
+02_Motif_MEME_FIMO/Miyoung_EZH2/text2excel.R	github.com/bioinformatics-gao/Miyoung_Motif	text2excel.R	eb46536	verbatim
+03_DMR_combp_timing/ZG-note-to-run-com-p-time.txt	github.com/bioinfo-gao/DMR-comparison	code/ZG-note-to-run-com-p-time.txt	1ea3dbb	verbatim
+03_DMR_combp_timing/prepare_for_comb-P.R	github.com/bioinfo-gao/DMR-comparison	code/prepare_for_comb-P.R	1ea3dbb	verbatim
+03_DMR_combp_timing/run_comb-p_with_time_for_each_miu.sh	github.com/bioinfo-gao/DMR-comparison	code/run_comb-p_with_time_for_each_miu.sh	1ea3dbb	verbatim
+03_DMR_combp_timing/run_comb-p-with-time.sh	github.com/bioinfo-gao/DMR-comparison	code/run_comb-p-with-time.sh	1ea3dbb	verbatim
+03_DMR_combp_timing/ZG_combp_time.R	github.com/bioinfo-gao/DMR-comparison	code/ZG_combp_time.R	1ea3dbb	verbatim
+03_DMR_combp_timing/process_data_for_comb-p.R	github.com/bioinfo-gao/DMR-comparison	code/process_data_for_comb-p.R	1ea3dbb	verbatim
+03_DMR_combp_timing/3_runCombp_myLW2LW2.R	github.com/bioinfo-gao/DMR-comparison	code/3_runCombp_myLW2LW2.R	1ea3dbb	verbatim
+03_DMR_combp_timing/lily_combp_Result.R	github.com/bioinfo-gao/DMR-comparison	code/lily_combp_Result.R	1ea3dbb	verbatim
+03_DMR_combp_timing/getClusters_colleague_code/SauraveCode/clusterLinePlot.R	github.com/bioinfo-gao/getClusters	SauraveCode/clusterLinePlot.R	801813d	verbatim; code by Lily Wang / Saurav Mallik, ZG only reorganized
+03_DMR_combp_timing/getClusters_colleague_code/SauraveCode/combineDMRcpgs.R	github.com/bioinfo-gao/getClusters	SauraveCode/combineDMRcpgs.R	801813d	verbatim; code by Lily Wang / Saurav Mallik, ZG only reorganized
+03_DMR_combp_timing/getClusters_colleague_code/SauraveCode/corrHeatMap.R	github.com/bioinfo-gao/getClusters	SauraveCode/corrHeatMap.R	801813d	verbatim; code by Lily Wang / Saurav Mallik, ZG only reorganized
+03_DMR_combp_timing/getClusters_colleague_code/SauraveCode/pairwiseCorrPlot.R	github.com/bioinfo-gao/getClusters	SauraveCode/pairwiseCorrPlot.R	801813d	verbatim; code by Lily Wang / Saurav Mallik, ZG only reorganized
+03_DMR_combp_timing/getClusters_colleague_code/SauravData/comethylations.R	github.com/bioinfo-gao/getClusters	SauravData/comethylations.R	801813d	verbatim; code by Lily Wang / Saurav Mallik, ZG only reorganized
+03_DMR_combp_timing/getClusters_colleague_code/README.md	github.com/bioinfo-gao/getClusters	README.md	801813d	verbatim; code by Lily Wang / Saurav Mallik, ZG only reorganized
+99_reference_code_from_colleagues/Lily_Wang/RNASeq-visualization-PCA_script.R	github.com/bioinformatics-gao/Bioinfo-R-code	Code From Lily/RNASeq-visualization-PCA_script.R	88a8174	verbatim; reference code received from Lily Wang lab, not ZG-authored
+99_reference_code_from_colleagues/Lily_Wang/methylation_iSVA_4-8-2016.R	github.com/bioinformatics-gao/Bioinfo-R-code	Code From Lily/methylation_iSVA_4-8-2016.R	88a8174	verbatim; reference code received from Lily Wang lab, not ZG-authored
+99_reference_code_from_colleagues/Lily_Wang/Methylation-Comparison_Lily_3-18-2016.R	github.com/bioinformatics-gao/Bioinfo-R-code	Code From Lily/Methylation-Comparison_Lily_3-18-2016.R	88a8174	verbatim; reference code received from Lily Wang lab, not ZG-authored
+99_reference_code_from_colleagues/Lily_Wang/RNAseq-comparison.R	github.com/bioinformatics-gao/Bioinfo-R-code	Code From Lily/RNAseq-comparison.R	88a8174	verbatim; reference code received from Lily Wang lab, not ZG-authored
+04_ATACseq_inherited_AtacSeq_pkg/README.md	gitlab.com/Zhen-Gao/AtacSeq	README.md	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/DESCRIPTION	gitlab.com/Zhen-Gao/AtacSeq	DESCRIPTION	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/NAMESPACE	gitlab.com/Zhen-Gao/AtacSeq	NAMESPACE	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/Notes_for_using_CONDA	gitlab.com/Zhen-Gao/AtacSeq	Notes_for_using_CONDA	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/R/AtacSeq.R	gitlab.com/Zhen-Gao/AtacSeq	R/AtacSeq.R	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/R/install_packages.R	gitlab.com/Zhen-Gao/AtacSeq	R/install_packages.R	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/bin/bash/atac_shi_new2.sh	gitlab.com/Zhen-Gao/AtacSeq	inst/bin/bash/atac_shi_new2.sh	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/bin/bash/bfremin.sh	gitlab.com/Zhen-Gao/AtacSeq	inst/bin/bash/bfremin.sh	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/bin/bash/example.sh	gitlab.com/Zhen-Gao/AtacSeq	inst/bin/bash/example.sh	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/bin/bash/testAtacSeq.sh	gitlab.com/Zhen-Gao/AtacSeq	inst/bin/bash/testAtacSeq.sh	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/bin/bash/testAtacSeq1.sh	gitlab.com/Zhen-Gao/AtacSeq	inst/bin/bash/testAtacSeq1.sh	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/bin/bash/Use_conda.sh	gitlab.com/Zhen-Gao/AtacSeq	inst/bin/bash/Use_conda.sh	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+04_ATACseq_inherited_AtacSeq_pkg/inst/doc/todo.txt	gitlab.com/Zhen-Gao/AtacSeq	inst/doc/todo.txt	archive	verbatim; all 91 commits by Aimin Yan (2017-09..2018-04); ZG took over after 2018-04 without git
+05_WES_GATK4_Mutect2_ANNOVAR/Analysis_WES-matched-normal-2020-09-09.md	local:/home/gao/Utilities/Bioinfo/Cancer_wgs_wes/Miami/	Analysis_WES-matched-normal-2020-09-09.md	-	symlink to user-provided original (ZG, 2019-10-22 / 2020-09-09)
+10_email_forwards_2022-01/a_code_by_ZG/Schatz_DLBCL_survival_analysis6.R	gmail:biologygao (msg id)	17e2e3f487b1fdb6 / analysis6.R	-	verbatim (renamed); ZG 2018-12..2019; featureCounts cmd in comments, DESeq2 size factors, median split, Cox score test
+10_email_forwards_2022-01/a_code_by_ZG/Austin-21-quantile-2020-09-025-2.rmd	gmail:biologygao (msg id)	17e2e1c0a4ba2b41 / Austin-21-quantile-2020-09-025-2.rmd	-	verbatim; ZG 2020-09; xCell StromaScore quartiles 1 vs 4, TCGA-CDR OS/DSS/DFI/PFI
+10_email_forwards_2022-01/a_code_by_ZG/create_motifdb_Alejandro.R	gmail:biologygao (msg id)	17e28d61a7f06cb6 / create_motifdb_Alejandro.R	-	verbatim; ZG 2021; MotifDb Foxp3 -> universalmotif::write_homer
+10_email_forwards_2022-01/b_code_from_James_Ban/Contrastheat_GSEA_James11_2015.R	gmail:biologygao (msg id)	17e28df142d71eaf / Contrastheat_GSEA_James11_2015.R	-	verbatim; author James (Yuguang) Ban 2015; Illumina microarray lumi/limma -> .rnk
+10_email_forwards_2022-01/b_code_from_James_Ban/data_submission_tnbc_REDACTED.R	gmail:biologygao (msg id)	17e2df5f55ed72dc / data_submission_tnbc.R	-	REDACTED copy (aspera key path + NCBI upload folder replaced); author James Ban; SRA submission
+10_email_forwards_2022-01/b_code_from_James_Ban/Pipeline_rnaseq_III.html	gmail:biologygao (msg id)	17e2e30e47d192b7 / Pipeline_rnaseq_III.html	-	verbatim; James Ban 2016-11-25 core SOP part III (GSEA_batch.R, GSEA_summary.R, IPA, text2excel.R -- those R files themselves not attached)
+10_email_forwards_2022-01/b_code_from_James_Ban/alpha_div_barchart_stacked_composition_2020-01-24.R	gmail:biologygao (msg id)	17e2e36b83a61d62 / e-mail body	-	verbatim code from e-mail body; author James Ban
+10_email_forwards_2022-01/d_email_threads_with_method_details/*.txt (16 files)	gmail:biologygao (msg id)	id written in line 1 of each file	-	cleaned e-mail bodies (Outlook safelinks, image tags, phone lines, legal footer removed); text otherwise unchanged
+10_email_forwards_2022-01/c_methods_and_reports/Guy-ChipSeq-2021-12-28-1.docx	gmail:biologygao (msg id)	17e2875e271aa835	-	verbatim; ZG+Ban 2021-12-28 ChIP-seq report (Daniel's upstream cmd flags + ZG consensus-peak DESeq2/goldmine/HOMER)
+10_email_forwards_2022-01/c_methods_and_reports/02_Moro et al_EXPERIMENTAL PROCEDURES_v.06_10_22_2020.docx	gmail:biologygao (msg id)	17e2e143f4477751	-	verbatim; Moro/Malek manuscript methods draft 2020-10 (RNA-seq, IPA, ATAC 80% peak rule, integration cutoffs)
+10_email_forwards_2022-01/c_methods_and_reports/STAR METHODS_Moro et al_2020_ZG_LW.docx	gmail:biologygao (msg id)	17e2e043a2f87d66	-	verbatim; key resources table edited by ZG/LW
+10_email_forwards_2022-01/c_methods_and_reports/fsea-and-msigdbr.docx	gmail:biologygao (msg id)	17e2db099082e63b	-	verbatim; ZG fgsea+msigdbr method paragraph (C2:CGP, C3 TFT:GTRD, TFT_Legacy, C7)
+10_email_forwards_2022-01/c_methods_and_reports/IPA_description_2.docx	gmail:biologygao (msg id)	17e2dc0109426e6d	-	verbatim; IPA deliverable description, edited by James Ban 2019-01-08
+10_email_forwards_2022-01/c_methods_and_reports/Summary for Gastric Cancer dataset_5-31-2017.docx	gmail:biologygao (msg id)	17e2e6b5015ff977	-	verbatim; ZG/Wang/Chen 2017 TCGA-STAD 450K probe filtering + M~group+age+gender
+10_email_forwards_2022-01/c_methods_and_reports/Summary of analysis_mouse_samples_8-3-2018.docx	gmail:biologygao (msg id)	17e2e35e99345e55	-	verbatim; 2018-08 ATAC meeting notes (broadest-peak cluster rule, batch)
+10_email_forwards_2022-01/c_methods_and_reports/RNASeqReport_Austin_032020.docx	gmail:biologygao (msg id)	17e2dcaed3985689	-	verbatim; 2020-03 RNA-seq report template (STAR/DESeq2/GSEA FDR<0.25)
+10_email_forwards_2022-01/c_methods_and_reports/Dunfa-result-report-2021-04-16.docx	gmail:biologygao (msg id)	17e2db730e24fefb	-	verbatim; 2021 report: FastQC/Trimmomatic 0.32/STAR 2.5.0/featureCounts 1.5.0/DESeq2; IPA cutoffs
+10_email_forwards_2022-01/c_methods_and_reports/Juan-2021-08-24.docx	gmail:biologygao (msg id)	17e289f4b8a2f46a	-	verbatim; 2021 report: SRA GSE94919 public data, GSEA 4.1.0 preranked MSigDB 7.4, IPA |lfc|>0.585 q<0.1
+10_email_forwards_2022-01/c_methods_and_reports/survival analysis by group from heatmap.docx	gmail:biologygao (msg id)	17e2e155c60fcf59	-	verbatim; KM survival-rate tables at 6-month steps (clinical trial group 1 vs 2), author not stated
+10_email_forwards_2022-01/c_methods_and_reports/ATACseq1.docx	gmail:biologygao (msg id)	182e93f2a4b1f7bf	-	verbatim; sent to self 2022-08-29; Moro ATAC methods variant (goldmine promoter, chromatin states)
+10_email_forwards_2022-01/c_methods_and_reports/Oandy_result-and-method-2021-10-25.docx	gmail:biologygao (msg id)	182e93f2a4b1f7bf	-	verbatim; 2021-10 RNA-seq report (client counts -> DESeq2 -> IPA |log2FC|>0.585)
+10_email_forwards_2022-01/c_methods_and_reports/Banerjee-result-report-2021-01-29.docx	gmail:biologygao (msg id)	182e93f2a4b1f7bf	-	verbatim; 2021-01 RNA-seq report (STAR -> FPKM, IPA)
+10_email_forwards_2022-01/c_methods_and_reports/Pilar-result-report-2021-01-08.docx	gmail:biologygao (msg id)	182e93f2a4b1f7bf	-	verbatim; 2021-01 RNA-seq report
+10_email_forwards_2022-01/c_methods_and_reports/Juan-2021-08-23-2.docx	gmail:biologygao (msg id)	182e93f2a4b1f7bf	-	verbatim; earlier draft of Juan-2021-08-24.docx
+10_email_forwards_2022-01/c_methods_and_reports/Guy-ChipSeq-2021-12-28-2_James.docx	gmail:biologygao (msg id)	17eff4c8ae52276c	-	verbatim; James Ban's revision of the Leclerc report (2022-02-15)
+10_email_forwards_2022-01/c_methods_and_reports/JB04_results_2020_01_06-raw.pdf	gmail:biologygao (msg id)	17eff4c8ae52276c	-	verbatim; Daniel Karl's upstream ChIP-seq results deck (2020-01-06) = source of 01b flags
+10_email_forwards_2022-01/c_methods_and_reports/Figure legends and methods_ChIP_ seq_James_by_ZG.docx	gmail:biologygao (msg id)	18538a90ddbdbeb8	-	verbatim; 2022-12 p53 ChIP methods for Caspa Gokulan (MACS2 vs mock, DiffBind 1.20, ChIPQC 1.18.2, goldmine, GREAT on >=1.5-fold peaks)
