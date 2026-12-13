@@ -1,0 +1,46 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.png
+.pdf
+.jpeg
+.jpg
+*counts.txt
+*TPM.txt
+*FPKM.txt
+*FPKM_UQ.txt
+sheet.tsv
+
+# 忽略所有R语言数据文件
+*.rds
+
+# 忽略所有矩阵文件（如果它们是中间文件）
+*.mtx
+
+# 忽略某些特定路径下的数据文件（如果需要更精确的控制）
+output/pbmc_tutorial.rds
+
+# ------------------------------------
+# 操作系统/IDE 忽略项
+# ------------------------------------
+.DS_Store       # macOS 自动生成的文件夹设置文件
+Thumbs.db       # Windows 缩略图缓存
+desktop.ini     # Windows 桌面配置文件
+*.tmp           # 临时文件
+
+# ------------------------------------
+# R / RStudio 忽略项
+# ------------------------------------
+.Rhistory       # R 历史命令记录
+.RData          # R 环境数据（通常不提交）
+.rds          # R 环境数据（通常不提交）
+.Ruserdata
+.Rprofile
+*.Rproj         # RStudio 项目文件（通常在项目级 .gitignore 中忽略）
+
+# ------------------------------------
+# 文本编辑器备份文件
+# ------------------------------------
+*~              # Emacs/Vim 备份文件
+*.swp           # Vim 交换文件

@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.back/
+.backup/
+.FPKM*
+*Results.txt
+*time.txt
+*.txt
+*Supplement*
