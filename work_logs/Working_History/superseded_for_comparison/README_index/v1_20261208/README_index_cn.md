@@ -1,0 +1,12 @@
+# Working_History 总索引（2026-12-08）
+
+| 目录 | 时期 | 内容 | 说明文档 |
+| :--- | :---: | :---: | :---: |
+| BU_WashU_2011-2013 | 2010–2013 | WashU C 课作业、Perl 练习、BU 课程代码、Shell 教程 | `README_BU_WashU_cn.md` |
+| UMass_2015 | 2015 | PacBio 长读长 CRISPR/HDR indel 分析脚本、测序质量 QC | `README_UMass_2015_cn.md` |
+| CaseWestern_2015-2016 | 2015–2016 | 药名字符串匹配（Python）+ SVM 机器学习（Java Weka）预测血脑屏障 | `README_CaseWestern_2015-2016_cn.md` |
+| Miami_2016-2021 | 2016–2021 | 迈阿密大学期间的常用脚本与流程（已重构） | `README_Miami_workflows_cn.md`（见该目录） |
+| Biogen_2022-2023 | 2022–2023 | Biogen 期间的常用脚本与流程（已重构） | `README_Biogen_workflows_cn.md` |
+
+各目录约定：`original_recovered/` = 原件（只去重，不改内容）；`DUPLICATES_removed.tsv` = 被删的完全重复副本及其对应保留文件；`superseded_for_comparison/` = 被覆盖的旧版说明；`reconstructed/` = 清洗后可运行的版本（仅 Miami、Biogen 已有）。
+本目录**未纳入 git**（`Utilities` 为公开仓库，且含第三方资料与个人信息），提交前须排除。
