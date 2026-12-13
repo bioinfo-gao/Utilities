@@ -1,0 +1,6 @@
+# alt_prefix	ref_prefix	out_name
+# One row per treated-vs-reference comparison. BAMs are matched by glob: ${BAM_DIR}/${prefix}*.bam
+# Original practice (run.01.make_dir_bash_per_treament.bash): config/config.txt, two columns alt / ref, one output dir per treatment.
+CELL-CMPD_A-3x-	CELL-DMSO-	CELL_CMPD_A_3x_vs_CELL_DMSO
+CELL-CMPD_A-10x-	CELL-DMSO-	CELL_CMPD_A_10x_vs_CELL_DMSO
+CELL-CMPD_A-10x-	CELL-REF_CMPD-10x-	CELL_CMPD_A_10x_vs_CELL_REF_CMPD
