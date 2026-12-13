@@ -1,0 +1,83 @@
+body {font-family:Verdana, Arial, sans-serif;
+      background-color: #ffccff;
+}
+#wrapper { background-color: #9999CC; 
+           color: #000066;
+           width: 80%;
+		   margin: auto;
+           min-width:850px;
+} 
+#header { background-color: #ff9999;
+        color: #66ccff; 
+        font-size: 150%; 
+        padding: 10px 10px 10px 155px;
+		background-image: url(Hennery/ranch-small.jpg); 
+		background-repeat: no-repeat;
+}
+#nav {   
+       float: right;
+	   width: 155  px;
+	   letter-spacing:0.1em;
+	   font-weight: bold;
+} 
+#content { background-color: #ffffff;
+           color: #000000;
+		   padding: 10px 20px;
+	     overflow: auto; 
+} 
+#footer {background-color: #ff9999;
+        font-size:70%;
+         text-align: center;
+         padding: 10px;
+        
+}
+h2 { color: #663333; 
+     font-family: arial, sans-serif;
+}
+
+.figure {float: right;
+           width: 355px;
+		   margin: 20px;
+		   background-color:#FFF;
+		   text-align: center;
+		   font-size: .8em;
+		   padding: 5px;
+		   border: 1px solid #CCC;
+		   -webkit-transform: rotate(3deg);
+		   -moz-transform: rotate(3deg);
+		   -o-transform: rotate(3deg);
+		   -ms-transform: rotate(3deg);
+		   transform: rotate(3deg);
+		   -webkit-box-shadow: 5px 5px 5px #828282;
+           -moz-box-shadow: 5px 5px 5px #828282;
+            box-shadow: 5px 5px 5px #828282;
+}
+.figure:hover { background-color: #ccc; 
+               -webkit-transform: rotate(0deg);
+		        -moz-transform: rotate(0deg);
+		        -o-transform: rotate(0deg);
+			    transform: rotate(0deg); 
+                -webkit-transition: -webkit-transform .5s linear, background-color 1s ease-in;
+                -moz-transition: -moz-transform .5s linear, background-color 1s ease-in;
+                -o-transition: -o-transform .5s linear, background-color 1s ease-in;
+                transition: transform .5s linear, background-color 1s ease-in; }
+
+#nav {padding-left: 0; 
+      }
+	
+#nav ul { list-style-type: none; 
+            margin: 0;
+                padding: 0;
+}
+
+#nav a { text-decoration: none;  
+        display: block;
+	    padding: 20px;    
+        background-color: #cc9999;     
+	    border-bottom: 1px solid #ffffff;
+}
+#nav a:link { color: #ffffff; }
+#nav a:visited { color: #eaeaea; }
+#nav a:hover { background-color: #eaeaea;
+                      color: #869dc7;
+}

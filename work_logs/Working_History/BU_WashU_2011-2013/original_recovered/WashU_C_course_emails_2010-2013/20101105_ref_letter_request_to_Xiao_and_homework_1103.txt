@@ -1,0 +1,236 @@
+Subject: Fw: Dear Dr. xiao, may you do me a favor for reference letter
+Date: Wed, 9 Dec 2026 03:57:06 +0000 (UTC)
+From: Zhen_Gao_by_Yahoo <zhen.gao@yahoo.com>
+
+ 
+
+   ----- Forwarded Message ----- From: Steven Xiao <slxiao@math.wustl.edu>To: Zhen Gao <zhen.gao@yahoo.com>Sent: Friday, November 5, 2010 at 12:54:11 PM EDTSubject: Re: Dear Dr. xiao, may you do me a favor for reference letter
+ No Problem. When do you need it? Can we have a talk before that?
+
+  Steven Xiao
+
+On Fri, 5 Nov 2010, Zhen Gao wrote:
+
+> 
+> Dear Dr. Xiao:
+> 
+> You see, I am working on bioinformatics of mircoRNA in Washington
+> University, but I don't have strong background in information science. The
+> PI suggests me to dig more in that. 
+> Hence I plan to apply the online master program on computer information
+> system in Boston University (https://cisonline.bu.edu/), as its hard to
+> arrange a perfect schedule for a regular program for a postdoc. 
+> 
+> If possible, may you do me a favor to write a reference letter for me and
+> send it to both the Boston University staff: P.Giles2@cisonline.bu.edu and
+> me,  zhen.gao@yahoo.com ?
+> 
+> 
+> _______
+> 
+> The following are my goals and my strength for that program.
+> 
+> ______
+> 
+> (1) My goals for the program
+> 
+> Get in-depth knowledge in information science and data mining technology and
+> apply that to my work, bio-informatics of micro-RNA.
+> 
+> (2) What makes me qualified to enroll in this program?
+> 
+> 1)    I have knowledge of calculus, linear algebra, and basic statistics.
+>    
+> 
+> 2)    I have experience in programming in C and Fortran language
+> 
+> (3) My strength
+> 
+> The master program now focuses on database and dataming. They told me that
+> they also want extend their application to bioinformatics. As a biologist, I
+> can bring and explain the problems in biology and experimental medicine to
+> information scientists. Together with the people in this program, I want to
+> use tool from information technology to resolve biology problems that is
+> important in biology/experimental medicine.
+> 
+> (4)What indications are there that I will be successful?
+> 
+> 1)    I am well-prepared for this program,
+> 
+> 2)    Thanks to the flexibility of this online program, I can arrange good
+> and enough time for study.
+> 
+> 3)    My research demand knowledge in information science, and I have strong
+> ambition to master information science ASAP.
+> 
+>  
+> 
+> Thank you very much for your great help!
+> 
+> Best wishes to you,
+> 
+>  
+> 
+> Zhen   
+> 
+> 
+> 
+> --- On Wed, 11/3/10, Zhen Gao <zhen.gao@yahoo.com> wrote:
+>
+>      From: Zhen Gao <zhen.gao@yahoo.com>
+>      Subject: homework of 11/03
+>      To: "C xiao" <math123@math.wustl.edu>, "C xiao"
+>      <slxiao@math.wustl.edu>
+>      Date: Wednesday, November 3, 2010, 5:20 PM
+>
+>      1)___________
+>
+>      #define PI 3.14159
+>
+>      #include  <stdio.h>
+>
+>      float radius= 2.0, area;
+>
+>      int main (void)
+>
+>      {
+>
+>      area=PI*radius*radius;
+>
+>      printf (“The area is %f\n”, area);
+>
+>      return 0;
+>
+>      }
+>
+>       
+>
+>      2)___________
+>
+>      #define SQ(x) ((x)*(x))
+>
+>      #include  <stdio.h>
+>
+>      int main (void)
+>
+>      {
+>
+>      printf (“The square of 5 is %f\n”, SQ(5.0));
+>
+>      printf (“The square of 2.4 is %f\n”, SQ(2.4));
+>
+>      printf (“The square of 4+2 is %f\n”, SQ(4.0+2.0));
+>
+>      return 0;
+>
+>      } 
+>
+>      3)________________
+>
+>      #define MINIMUN2(a, b) (((a) < (b)) ? (a):(b))
+>
+>      #include  <stdio.h>
+>
+>      char line[255];
+>
+>      float a,b;
+>
+>      int main (void)
+>
+>      {
+>
+>      printf (“Enter the two numbers to be compare: ”);
+>
+>      fgets (line,sizeof(line),stdin);
+>
+>               sscanf(line,"%f %f", &a, &b);
+>
+>      printf (“The smallest of the two numbers is %f\n”, MINIMUN2(a,
+>      b));
+>
+>      return 0;
+>
+>      } 
+>
+>      4)______________________
+>
+>      #define MINIMUM2( X, Y ) ( ( X ) < ( Y ) ? ( X ) : ( Y ) )
+>
+>      #define MINIMUM3( U, V, W ) ( MINIMUM2( W, MINIMUM2( U, V ) ) )
+>
+>      #include  <stdio.h>
+>
+>      char line[255];
+>
+>      float a,b,c;
+>
+>      int main (void)
+>
+>      {
+>
+>      printf ("Enter the three numbers to be compare: ");
+>
+>      fgets (line,sizeof(line),stdin);
+>
+>               sscanf(line,"%f %f %f", &a, &b, &c);
+>
+>                printf ("The three numbers are %f %f %f \n", a, b,c);
+>
+>               printf ("The smallest of the three numbers is %f\n",
+>      MINIMUM3(a, b,c));
+>
+>      return 0;
+>
+>      }
+>
+>       
+>
+>      5)_____________
+>
+>      #include <stdio.h>
+>      #define PRINTARRAY( A, N )
+>      for ( int i = 0; i < ( N ); ++i ) \ cout << setw( 3 ) << A[ i ]
+>      #define SIZE 10
+>
+>      int main()
+>      {
+>      int b[ SIZE ] = { 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 };
+>      cout << "The array values are:\n";
+>      PRINTARRAY( b, SIZE );
+>      cout << endl;
+>      return 0;
+>      }
+>
+>      6)_________________
+>
+>      #define SUMMARRAY( A, S )  for ( int c = 0; c < S; ++c )   \
+>
+>                                    sum += A[ c ];
+>
+>      #define SIZE 10   // size of array
+>
+>       
+>
+>      int main()
+>
+>      {
+>
+>            int array[ SIZE ] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+>
+>         int sum = 0;    // sum of elements of array
+>
+>         SUMMARRAY( array, SIZE );
+>
+>         cout << "Sum is " << sum << endl;
+>
+>       
+>
+>         return 0;
+>
+>       
+>
+>      } // end main
+> 
+> 
+> 
+>  

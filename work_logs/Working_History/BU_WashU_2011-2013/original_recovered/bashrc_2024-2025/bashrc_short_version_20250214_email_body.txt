@@ -1,0 +1,55 @@
+Subject: .bashrc short version
+Date: Fri, 14 Feb 2025 23:01:35 -0500
+From: Zhen Gao <biology.gao@gmail.com>
+
+alias cp='cp -i'
+alias l='ls -l'
+alias ll='ls -l '
+alias lh='ls -lh '
+alias llh='ls -lh '
+alias llah='ls -lah '
+alias la='ls -a'
+alias ld='ls -d */'
+alias lD='ls -R '
+alias l.='ls -d .* --color=auto'
+alias ll.='ls -dl .* --color=auto'
+alias lla='ls -la'
+alias c='clear'
+alias h='history'
+alias rm='rm -i'
+#alias cp='cp -i'
+alias mv='mv -i'
+
+export CLICOLOR=1
+
+
+#Black  0;30
+#Red    0;31, 1,31m 0: deftault, 1 bold 2 week 3 italic 4 underscore
+GREEN='\e[1;32m'
+YELLOW='\e[33m'
+BLUE='\e[1;34m'
+PURPLE='\e[1;35m'
+CYAN='\e[1;36m'
+#white  0;37
+
+#
+https://unix.stackexchange.com/questions/124407/what-color-codes-can-i-use-in-my-bash-ps1-prompt
+#For a colored background, reset = 0, black = 40, red = 41, green = 42,
+yellow = 43, blue = 44, magenta = 45, cyan = 46, and white=47, are the
+commonly used color codes.
+# To print a colored background, enter the following command:
+# echo -e "\e[1;42m .
+PS1="\[\033[1;34m\][\t]
+\[\033[0m\]\[\033[0;35m\][\$PWD]:\033[0m\]\n\[\033[0;33m\]\u\[\033[0m\]\[\033[1;35m\]@\[\033[0m\]\033[0;32m\]\h\[\033[0m\]
+\[\033[1;31m\]$\[\033[0m\] "
+#good_old_PS1="\[\033[1;35m\]\w : \[\033[0m\] \n\[\033[1;34m\]\u@\[\033[0m\]
+\[\033[1;31m\]\h $\[\033[0m\]
+
+
+# if [ "$color_prompt" = yes ]; then
+#    PS1='${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$
+'
+# else
+#    PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w\$ '
+# fi
+unset color_prompt force_color_prompt

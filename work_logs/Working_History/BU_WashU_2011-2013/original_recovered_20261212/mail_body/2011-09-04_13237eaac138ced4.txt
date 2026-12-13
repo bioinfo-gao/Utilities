@@ -1,0 +1,751 @@
+From: Zhen Gao <biology.gao@gmail.com>
+Date: Sun, 4 Sep 2011 23:48:39 -0500
+Subject: toString method and inner class Re: CS 520 information structure   discussion and personal introduction
+Matched: source(\"http, System.out.println
+
+Class:
+
+I had a question about the toString() method, what it does, and why to use
+it?
+
+A toString method is similar to a label on canned goods in a supermarket
+(no, really!). It is a string representation of the object (e.g. for an
+instance of a can of baked beans, a label might read: "Heinz Baked Beans,
+13.1oz, ingredients: beans, sugar, etc....").
+
+It is an inherited method from the Java super class of Object. In fact, if
+you don't override it, you will get this back:
+
+getClass().getName() + '@' + Integer.toHexString(hashCode())
+
+Ordinarily, that's really not that useful or readable! You can test this by
+the way, by coding up any class, create an instance and call the toString()
+method, e.g.
+
+MyTestObject myTestObject = new MyTestObject();
+System.out.println(myTestObject.toString());
+
+fyi here: in the code above, I actually don't need to explicitly call
+".toString()" -Java assumes when you want to print out an object it will use
+the object's toString method, e.g.System.out.println(myTestObject); has the
+exact same result as System.out.println(myTestObject.toString());
+
+So, the really great thing is if you do override the toString method, *you*
+can choose what information you wish to return about a class. For example,
+in our baked beans example, useful information may be the ingredients, how
+many calories, the brand name (think of a can as a java class, it can have
+instance member variables of "calories", "contents", "brand name", "size"
+etc).
+
+So what's good about this? Well, let's say you're writing code and you get
+an object instance.... how do you know the object instance has values you
+expect? You could call various getter methods to get an answer -e.g.
+getName(), getBrandName(), getSize(), etc but as you can see, to really see
+what's in that instance will be tedious if you do this for all your getter
+methods.... A better way? Just override that toString() method, e.g.
+
+public String toString(){
+return "Name: " + name + ", size: " + size + ", calories: "+ calories;
+//could do more here, but for this example, we'll stick to name, size and
+calories
+}
+
+That way, you simply call the toString() method and you get a really useful
+representation of your object.
+
+When you code in Java, usually it's a very good idea to override your
+toString method as it provides a very convenient way to see your object
+instance's contents.
+
+Here are some good references (not endorsed by BU, but I think worth a read
+if you are interested further):
+
+http://download.oracle.com/javase/1.4.2/docs/api/java/lang/Object.html#toString()
+
+http://www.javapractices.com/topic/TopicAction.do?Id=55
+
+http://forums.techarena.in/software-development/1304002.htm
+
+If you have any questions about this, please feel free to post.
+
+Nigel
+
+*Subject:* Re:equals() vs == question*Topic:* Ask Your Facilitator - Group 4
+Facilitated by Nigel Pickard*Author:* Nigel Pickard*Date:* August 2, 2011
+9:23 PM
+Great question.
+
+Strings are funny objects in java; as you may have noticed, you can
+initialize a string like this:
+
+String string = new String("Hello");
+
+or
+
+String string = "Hello";
+
+The latter case assigning "Hello" directly to the string is called a string
+literal. One interesting thing about string literals (feel free to Google,
+one good link is
+http://java.sun.com/docs/books/jvms/second_edition/html/ConstantPool.doc.html)
+is that java, knowing a String object creation is expensive, actually will
+utilize a String literal pool.
+
+OK, what does this mean? It means when you first use a String literal, e.g.
+in your question:
+
+String str1 = "Hello";
+
+behind the scenes, Java keeps "Hello" in a pool of readily available
+objects.... So when you come along with the second line:
+
+String str2 = "Hello";
+
+In actual fact what happens is that str2 points to the same String literal
+in the pool. So, knowing that both str1 and str2 "point" to the same string,
+obviously
+
+str1 == str2;
+
+is true. Daniel, does this answer your question? It's one of the few times I
+consider Java to be inconsistent.
+
+Nigel
+
+*Subject:* Inner classes -when should I use them?*Topic:* Ask Your
+Facilitator - Group 4 Facilitated by Nigel Pickard*Author:* Nigel Pickard*
+Date:* July 27, 2011 8:15 PM
+Class (and with apologies for the length of this post) you may have realized
+that you can also create a class within in a class, called an inner class,
+e.g.:
+
+public class OuterClass {
+public class InnerClass {
+...
+}
+}
+
+In this case you will end up with a .java file called OuterClass.java that
+contains the OuterClass and InnerClass definitions.
+
+So you might be thinking, why not use inner classes all the time? Or when
+should I use inner classes? Generally speaking, if your inner class is
+likely to be used outside the outer class, then it should not be an inner
+class. Let's look at an example of what I'm talking about:
+
+e.g. we have class called Highway, that contains an inner class Car in an
+application that deals with traffic management. As you might guess, we are
+probably going to use Car in our application, and not just in the Highway
+class. So really, "Car" shouldn't be an inner class and should be in its own
+.java file, e.g. we should have Highway.java and Car.java. But why? What if
+we keep the Car in the Highway class as an inner class? It means less
+complexity as there is now only one .java file to define two classes, right?
+Surely that's an advantage?
+
+For a start, instantiating that inner class isn't as straightforward e.g.
+the syntax is:
+Highway.Car car = new Highway().new Car();
+
+OK, so you could argue like everything else you could get used to the syntax
+-but it certainly isn't elegant. But there's a more practical reason: in
+your code base (e.g. all the java files you have) it won't be immediately
+obvious there is a Car class available as there is no "Car.java" file.
+Further, if you want to share that Car class (remember, one thing we asked
+is will the inner class be likely used outside the outer class?), it will
+mean you will have to use the Highway.java file -and this outer class may
+well contain code that just isn't needed elsewhere (e.g. we are writing an
+application about selling cars, where we really don't have a need for
+highways!). One thing you don't want to do: distribute code that isn't
+required!
+
+So when should inner classes be used? Generally speaking inner classes are
+good for defining classes that are only used by their outer class, and
+nowhere else. They are good because they allow for creating classes (and
+hence object orientation) where if you did not use an inner class, you would
+not. A real life example? Imagine you have a class called CarShowRoom that
+has Car objects (e.g. you have CarShowRoom.java and it uses Car.java
+classes). One handy inner class in CarShowRoom may be a class called
+"CarSort" -a class that enables you to get cars from the car show room
+sorted by any order or feature. Outside the the CarShowRoom, it is unlikely
+we will need to sort cars.
+
+Lastly, for clarity, I haven't covered the difference between nested and
+inner classes, see this link, which also covers inner classes in better
+detail:
+
+http://download.oracle.com/javase/tutorial/java/javaOO/nested.html
+
+Additionally, further examples are looked at, which may provide better
+clarity for you. Feel free to comment on this post.
+
+On Sun, Sep 4, 2011 at 11:32 PM, Zhen Gao <biology.gao@gmail.com> wrote:
+
+>
+> 1)
+> jpages in Eclipse *Topic:* Using Eclipse*Author:* Benjamin Drasin *Date:* July
+> 9, 2011 4:13 PM
+> Hello all,
+>
+> Eclipse has a feature called jpages that I find useful for quick ad-hoc
+> testing of code; other people might be interested as well. To create a jpage
+> select:
+> File->New->Other->Java Run/Debug->Scrapbook page
+>
+> This will create a jpage where you can write some java code without having
+> to create a class with a main method. You can execute code in a jpage by
+> simply highlighting the code and right-mouse clicking and selecting Execute.
+>
+> I'm attaching a jpage I created which illustrates the floating point
+> precision issue on page 27 of the textbook.
+>
+> -Ben
+> 2)
+>  *Subject:* Re:Procedural vs Object --Srini *Topic:* Discussion 2 -
+> Objects vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 14, 2011 12:46 AM
+> Yes. Generally speaking, the procedural coding has better performance than
+> the OOP regarding the system resources.
+> 3)
+> *Subject:* Re:How we use object oriented and procedural Programming *
+> Topic:* Discussion 2 - Objects vs. Procedures - Group 4 Facilitated by
+> Nigel Pickard *Author:* Zhen Gao *Date:* July 14, 2011 12:32 AM
+> Thanks for sharing the condition in your company, Mike.
+>
+> Yes, for small tools/projects, the procedural coding will be fast as you
+> don't have to spend time to search, reuse, and modify the OO program.
+>
+> For bigger/frequently used projects, the OO program will be better as such
+> methods avoid the effects to invent wheel again
+> 4)
+> *Subject:* Re:Procedural vs. OOP *Topic:* Discussion 2 - Objects vs.
+> Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen Gao *
+> Date:* July 14, 2011 12:42 AM
+> I agree, Alan.
+> Separate the manipulation from definition of class instance will reduce the
+> chance of mis-operation, especially for important data in some case.
+> 5)
+>  *Subject:* Advantages and sample of OOP *Topic:* Discussion 2 - Objects
+> vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen Gao *
+> Date:* July 14, 2011 2:48 PM
+> I think some major differences between OOP and procedural coding is
+> “reuse”, “division of labor“, and “information encapsulation”. Surely, both
+> OOP and procedural have advantages and disadvantages.
+>
+> For OOP:
+> 1) In modern age, the programs tend to be more and more large and complex.
+> Division of labor is a necessary. In OOP, a large project can be divided to
+> smaller parts easily for different people/teams.
+> 2) There are numerous repeated jobs in the real world. It’s not necessary
+> to rewrite the code again and again. Inheritance and reuse will save much of
+> our energy. At the same, the relative strict and fix structure in OOP makes
+> it easier to understand and reuse.
+> 3) In complex projects, programmers don’t have to know the details of other
+> parts. For instance, most people drive a car without knowing the mechanical
+> details. In fact, encapsulation of such details makes driving easier as
+> operation of limited interfaces, such as driving wheel, the brake is needed.
+>
+> Based on the above rationale, OOP is very popular in large projects, for
+> instance, large games. As there are many repeated /similar items and the
+> programmers don’t have to know the details of other parts. They just need to
+> handle the interfaces.
+> 6)
+> *Subject:* Re:Advantages and sample of OOP *Topic:* Discussion 2 - Objects
+> vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen Gao *
+> Date:* July 18, 2011 1:38 PM
+> One other significant advantage of OOP is the simplicity in maintenance.
+>
+> As the programs become more and more complex, it's a heavy job to maintain
+> a program/system. OOP is much easier to be read, understood, fix, and
+> maintained by programmers comparing to PP.
+> 7)
+> *Subject:* Advantages/sample of procedural coding *Topic:* Discussion 2 -
+> Objects vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 14, 2011 2:55 PM
+> Advantages/sample of procedural coding:
+>
+> 1) Many real world problems are unique and have little chance to be reused.
+> In such condition, OOP is not a necessary. At the same time, the procedural
+> codes are shorter comparing OOP in general, hence save our efforts.
+> 2) The performance is generally better comparing OOP with certain system
+> resource.Therefore, procedural coding is a common choice when the
+> performance is concerned.
+>
+> As one example, the large and efficient operation system UNIX was coded in
+> the procedural language C, as performance is essential for operation system.
+> Meanwhile, it’s not necessary to change/modify codes of the basal operation
+> system frequently. Hence, UNIX was write in C although it is a very large
+> system.
+> 8)
+> *Subject:* Re:Advantages/sample of procedural coding *Topic:* Discussion 2
+> - Objects vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 14, 2011 10:45 PM
+> Gerry. Your explanation is great and makes me think more.
+> The database intensive application fits OOP very well because the data keep
+> changing but the structure is relative stable.
+> 9)
+> *Subject:* Re:Calculators vs a Video Game (Procedural vs OO) *Topic:* Discussion
+> 2 - Objects vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:
+> * Zhen Gao *Date:* July 16, 2011 12:58 AM
+> Hi, Daniel, your clarification of the difference of OOP and procedural
+> programming is excellent!
+>
+> In the video games, nearly every thing can be treated as object with
+> similar characters in certain class. For instance: all tanks are similar,
+> all planes are similar, and all fighter are similar. Why not take the
+> advantage of codes reusing. You are perfectly right in this scenario!
+>
+> 10)
+> *Subject:* Re:Procedural Compared To OOP *Topic:* Discussion 2 - Objects
+> vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen Gao *
+> Date:* July 16, 2011 12:40 AM
+> Hi, David, I cannot agree more on your description of the account
+> management from the perspective of a bank.
+>
+> OOP is superior in this field. You see, the routine operations on each
+> account are similar: withdraw, deposit, etc. OOP can reduce both workloads
+> and chance of mistakes in programming.
+> 11)
+> *Subject:* Re:Comparison of Procedural Programming and OOP *Topic:* Discussion
+> 2 - Objects vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:
+> * Zhen Gao *Date:* July 18, 2011 6:36 PM
+> Liby, your understanding of PP and OOP is quite good.
+> For simplicity, PP is more like art while OOP is more like industry.
+> *Subject:* Re:Comparison of Procedural Programming and OOP *Topic:* Discussion
+> 2 - Objects vs. Procedures - Group 4 Facilitated by Nigel Pickard *Author:
+> * Zhen Gao *Date:* July 19, 2011 1:07 AM
+> David, I mean OOP is more like the assembly line a modern factory.
+>
+> 12)
+> *Subject:* Re:Control Structures Repetition and Loops *Topic:* Discussion
+> 3 - Control Structures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 21, 2011 7:38 PM
+> Mike and Duy, you two are right.
+> I have some understanding of C and FORTRAN and limited knowledge in Java,
+> Perl and Python. All of them have control structures. I guess such things
+> are ubiquitous in most(maybe all) computer languages.
+> 13)
+> *Subject:* Re:Logic & Control Structures *Topic:* Discussion 3 - Control
+> Structures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen Gao *
+> Date:* July 23, 2011 10:35 PM
+> Hi, Srini. Your example about chair is very good.
+> Decision making and control structure is very important. But the
+> information recognition before response is even harder. One interesting
+> instance is face recognition.
+>
+> In most case, we can distinguish different people from their faces easily.
+> But for a machine, it's extremely complex and ambiguous. How to judge two
+> faces are same or different? From the eye size? head length? hair color ?
+> You see, such data in the same people may be different due to emotion,
+> figure/health changes, aging, or just measurement inaccuracy. But the
+> different people may have very similar data. To my knowledge, face
+> recognition remains one of the hot but hardest topics in AI.
+> 14)
+> *Subject:* Control structures are important for intelligence *Topic:* Discussion
+> 3 - Control Structures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 21, 2011 8:04 PM
+> The control structures exit in all the languages I have sense: C, Java,
+> FORTRA, Python and Perl. From my knowledge, such structures are most
+> possible to be universal to all high level languages. One of the most
+> important characters of intelligence/artificial intelligence is control
+> structure and selection. As a trained biologist, I would say that the human
+> being can survive because we can make (good) selections and control our
+> behavior. Why I say that? If human being cannot make correct selection and
+> control our behavior, we would had walk into see, river or the lion.
+> 15)
+> *Subject:* Re:Control structures are important for intelligence *Topic:* Discussion
+> 3 - Control Structures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 26, 2011 4:13 AM
+> Hi, Hugo, from my understanding, AI includes recognition, decision,
+> control, implementation, review, modification/ change.
+>
+> And one of the most important thing of AI is the application of knowledge
+> to new condition and discovery of new knowledge and/or develop new design.
+> In current, the machine learning, simulating human being, is very hot area
+> in AI. I guess the machine that have self- consciousness will quickly
+> evolved form the machine designed to self-protection with ability of
+> self-learning.
+> 16)
+> *Subject:* Re:Importance of Control Structure *Topic:* Discussion 3 -
+> Control Structures - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 25, 2011 1:39 AM
+> Yes, Liby, you and quite a few people mentioned the flexibility provided by
+> control structure. One other significant advantage of control structure is
+> the simplicity of coding for repeated job.
+>
+> It would be very tedious and sometimes impossible if we have to instruct
+> step by step. One such example is to test if a number is a primary number.
+> Without control structure, we might have to write code to test very odd
+> number below the root of the number and code for each tested number
+> separately, say the number of 99, 777, 776, 897,337,887, 766, 655, 278, 873.
+> Do you guys think it's practical to code for such a problem without loop
+> structure? But with control structure, we can write very concise and
+> graceful code: the computer can increase and test the dividend automatically
+> until an integer result or the root is arrived.
+>
+> Therefore, the control structure essentially saved our energy and life.
+> 17)
+> *Subject:* Re:Importance of Exception Handling *Topic:* Discussion 4 -
+> Exception Handling - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* August 1, 2011 8:52 PM
+> Hi, David, I am in a quite similar situation as you due to my limited
+> programming experience. Therefore, I avoid talking early and want to hear
+> opinions of programmers first in most cases.
+>
+> I have to say you are very brave because you are the first person who
+> posted a comprehensive and perfect post about this week's topic.
+>
+> Your introduction about JUnit testing and test driven development is very
+> eye-opening. I want to provide a little more about alternatives about
+> exception handling from my thinking: to allow Java handle itself or avoid it
+> in the first place.
+>
+> Two types of exceptions, RuntimeException (and its subclasses) and Error
+> (and its subclasses), are called unchecked exceptions and can be processed
+> by Java itself. The Java compiler doesn’t force the programmers to follow
+> the Catch or Declare Rule in the unchecked exceptions. Errors are usual
+> irrecoverable mistake encountered by JVM (eg. no enough memory) and would
+> result program (abnormal) exit. RuntimeException is generally serious errors
+> in regular operation (eg. division by zero or out of array boundary) and
+> would cause thread or program ceasing if not handle specially.
+>
+> It is usually much more expensive for exception handling than to account
+> avoid errors in the code, especially the RuntimeException. Most of
+> EuntimeException, such as division by zero, could be prevented by more
+> cautious coding and/or carefully checking. Hence one other alternative to
+> exception handling is to eliminate it from beginning, and I guess this could
+> be the best way. The reason is simple: exception handling are similar to
+> damage control and it's necessary; but it's even better if we can avoid the
+> accident.
+> 18)
+> *Subject:* Re:General or specific Exception *Topic:* Discussion 4 -
+> Exception Handling - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* July 31, 2011 1:48 AM
+> Hi, Mike and Duy,
+>
+> From my personal opinion, the specific exception would provide more
+> information in debugging or maintenance. There are quite a few pre-defined
+> and well-informed common exceptions could help the programmer to modify the
+> code. For instance:
+>
+> ArithmeticException: Division by zero
+> NullPointerException: The object points to no data or null
+> ArrayIndexOutOfBoundsException: Outside of an array defined
+> StringIndexOutOfBoundsException: Outside of a String defined
+> NumberFormatException: Inappropriate characters (i.e. '*' or 'H') in the
+> string to be converted to numerical data type
+> ClassNotFoundException:The class file cannot be found in the CLASSPATH
+> IOException: An I/O stream failed to open
+>
+> Such detailed information allows the programmer to quickly figure out the
+> source/reason of exception and makes debugging easier.
+> 19)
+> *Subject:* Re:Exception Handling Is Necessary And Useful *Topic:* Discussion
+> 4 - Exception Handling - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* August 1, 2011 11:13 PM
+> Hi, Liby, I am not an expert in this field. Please allow me to share some
+> of my ideas.
+>
+> Exception handling changes the flow of the program. However the resources
+> might not be released due to the exception in many cases. The "finally"
+> could be adopted to performed some necessary actions, such close of file,
+> disconnection of database. Therefore the occupied resource would be released
+> and the generally performance of application/system could be increased.
+>
+> My second idea is try not to used big try block. The try block will change
+> the flow to "catch" and/or "finally" when the first exception happened. If
+> the try block is very large, some exception could never to detected and
+> processed, but finally shown as a bug in the application. Hence smaller try
+> block could make the application robust and easier to debug.
+>
+> The third cent is try to record the exception details if it could interfere
+> the application. One of the hardest problem for a programmer might be repeat
+> of the exception/error in the application. If the details of the exception
+> was recorded in the exception handling, it helps a lot in tracing the
+> exception/error for debugging.
+> 20)
+> *Subject:* Re:Exception handling *Topic:* Discussion 4 - Exception
+> Handling - Group 4 Facilitated by Nigel Pickard *Author:* Zhen Gao *Date:* August
+> 1, 2011 12:16 AM
+> Hi, Moncef and all my group-mates,
+>
+> I read quite a few articles about exception handling, and find a very good
+> one as a general guideline in practical programming (by Peter Haggar in
+> Advice about Exception Handling). I want to share that with all of you.
+>
+> 1) Never eat an exception
+> 2) Do not handle exception handling at the end of the development cycle.
+> Design your error handling strategy from the beginning.
+> 3) Be specific and comprehensive with the throws clause
+> (dont be lazy and just include the super class in the throw clause, if
+> subclass execptions are being thrown)
+> 4) Use finally to avoid resource leaks
+> 5) Do not return from a try block (remember, the finally block is always
+> executed)
+> 6) Place try/catch blocks outside of loops (execption handling degrades
+> performance)
+> 7) Do not use exceptions for control flow or to report conditions that are
+> not errors
+> 8) Do not use exceptions for every error condition
+> Throw exceptions from constructors
+> 9) Return objects to a valid state before throwing an exception
+>
+>
+> http://www2.ece.ohio-state.edu/~khan/khan/Teaching/694T_SP00/PDF/ExceptionHandling.PDF
+> 21)
+> *Subject:* Re:Importance of Exception Handling *Topic:* Discussion 4 -
+> Exception Handling - Group 4 Facilitated by Nigel Pickard *Author:* Zhen
+> Gao *Date:* August 1, 2011 12:43 AM
+> Hi, Liby, I agree your opinion. And I have some of my personal ideas as
+> following:
+>
+> Exception handling could prevent application from squashing in the special
+> instances. In such a sense, exception handling is a case of damage control
+> because the crash of program could produce devastating results. Therefore
+> exception handling is a necessary in programming. We should also handle the
+> exception as early as possible to prevent damage from expanding.
+>
+> Exception handling makes the application ready to respond to the
+> un-expected situation, and then hints the user to change the way to use the
+> application, import correct data etc and/or helps the programmer to
+> design/debug/maintain the system. Therefore the customized exception
+> handling fit the application would provide more useful information to allow
+> the user/programmer to find the problem quicker and easier. However, general
+> exception handling may also be adopted if the situation is quite simple or
+> for the purpose of defending the application from hacker or virus as more
+> specific/customized handling might help the hacker or virus ironically.
+>
+> Performance should also be considered in programming. Exception handling
+> would use quite a few system resources and could be expensive. We shouldn't
+> use exception handling to control the flow or put it in the loop structure
+> if possible.
+> 22)
+> *Subject:* Re:Are Arrays the Best Choice in Java? *Topic:* Discussion 5 -
+> Data Structures - Group 4 Facilitated by Nigel Pickard*Author:* Zhen Gao *
+> Date:* August 8, 2011 12:56 AM
+> Caroline and Duy, I agree with you, this is a great post.
+> Good Job, David!
+>
+> Generally speaking, I also advocate that Java collections are better choice
+> over arrays. Surely arrays have higher performance in many applications. But
+> the collection provide flexibility in structure; therefore the program would
+> be easier to maintain/modify to fit the changed situation (add/delete/change
+> the data etc.). As we know, time of programmer is expensive in the current
+> world while price of machine performance is not that high in quite a few
+> regular business/civil applications.
+>
+> In addition, I have to say the performance of applications in certain
+> science/engineering/military fields remain critical. Array may still be a
+> better choice when high volume but fixed number of data is encountered in
+> such conditions.
+>
+> Thanks for sharing your great thinking.
+>
+> Zhen
+> 23)
+> *Subject:* Re:Using data structures *Topic:* Discussion 5 - Data
+> Structures - Group 4 Facilitated by Nigel Pickard*Author:* Zhen Gao *Date:
+> * August 8, 2011 12:25 AM
+> Hi, Hugo, your example deeply attracted me as it's from experimental
+> biology background.
+>
+> I have two questions (may be silly ones in IT field):
+>
+> 1) There are 5 numbers from one set of data, 3 primary ones and 2
+> independent ones (eg. red tube subtracted by the gray tube). Should we treat
+> all the 5 numbers in same grade or treat the 2 independent ones differently
+> from the other 3 in the HashMap structure?
+>
+> 2) How to decide the cut point for negative/positive? It looks to me the
+> point is critical as it would decide possibility of class 1 and class 2
+> errors in statistics. In addition, is the cut point same in the machines
+> from different companies or from manual operation? If it's different, it may
+> be hard to compare the efficiency /accuracy of machines of different
+> brands.
+>
+> Thank you very much for allowing my silly questions.
+>
+> Best,
+> Zhen
+> 24)
+> *Subject:* Example of Deque (Patient Treatment By A Country Doctor) *
+> Topic:* Discussion 5 - Data Structures - Group 4 Facilitated by Nigel
+> Pickard*Author:* Zhen Gao *Date:* August 7, 2011 2:20 PM
+> I guess the patient treatment sequence by a country doctor is a good
+> example of Deque.
+>
+> Suppose there is a country doctor serving in certain area and no other
+> doctor nearby is available. In most cases, the patients have to make an
+> appoint first, then the doctor would treat the patients one by one with the
+> first come (here is the first appointment) first treatment pattern (similar
+> to a queue model).
+>
+> However the situation is not always same and emergency may happen. For
+> example, a heart attack could happened to a senior gentleman. In such a
+> case, the doctor would have to treat the emergency first to save the life of
+> the gentleman although he came last. That is a "last come first treatment"
+> condition (similar to the stack in data structure).
+>
+> In summary, the patient treatment sequence by a country doctor fits a Deque
+> model, the first come first treatment and the last come first treatment
+> coexist. In the data structure language, the element may be removed from
+> either the head or the tail of the queue.
+> 25)
+> *Subject:* Re:Example of Deque (Patient Treatment By A Country Doctor) *
+> Topic:* Discussion 5 - Data Structures - Group 4 Facilitated by Nigel
+> Pickard*Author:* Zhen Gao *Date:* August 7, 2011 11:48 PM
+> Hi, Duy,
+>
+> Your question is really excellent!
+>
+> You know, we generally divide diseases into two classes, emergency and
+> non-emergency. Surely the reality is more complex and the description in my
+> example factually is a simplified model. But it fits most situations.
+>
+> Regards,
+>
+> Zhen
+> 26)
+> *Subject:* Re:Data Structures *Topic:* Discussion 5 - Data Structures -
+> Group 4 Facilitated by Nigel Pickard*Author:* Zhen Gao *Date:* August 8,
+> 2011 9:06 PM
+> Yes, I agree with you, Alan.
+>
+> Let me use matrix computation as an example. The element numbers have to be
+> determined before the computation. The array would be more efficient in such
+> cases. In the same time, the use of array could reduce the possibility of
+> mistakes because the element numbers have to be matched in such computation.
+> For example, only matrix A(m, n) and matrix B(n, p) (note: n = n) could be
+> multiplied.
+> 27)
+> *Subject:* Re:Data Structures *Topic:* Discussion 5 - Data Structures -
+> Group 4 Facilitated by Nigel Pickard*Author:* Zhen Gao *Date:* August 8,
+> 2011 8:52 PM
+> Yes, Caroline, Map is indeed very interesting. I have a little knowledge
+> about database and I guess the Map is close-related with the data structure
+> in a relational database.
+>
+> In the database, a unique key (or unique keys sometimes) can uniquely
+> identify and be identified in each row in a table and no same value is
+> allowed in the key(s).
+>
+> As a instance, the student ID may be used as a key and no student ID could
+> be same; while other attributes, such as age, first name, last name,
+> birthday etc, could be same in the student database in a school. Similarly,
+> an employee ID may be used as a key in the database of employee of certain
+> company.
+>
+> Other data have uniqueness could also worked as a key, such as social
+> security number. Hence more than one keys could exist in a database. In such
+> condition, one of them is usually chosen as a primary key.
+> 28)
+> *Subject:* Multiple Threading in Operation of Large Database *Topic:* Discussion
+> 6 - Multiple Threads - Group 4 Facilitated by Nigel Pickard*Author:* Zhen
+> Gao *Date:* August 13, 2011 12:55 AM
+> I think a good example about multiple threading is the operation of some
+> large database systems. Single threading is possible (at least in theory) in
+> some small databases. But multiple threading is a necessary in quite a few
+> big database systems. For instance the database of human genome.
+>
+> The scientists all over in the world have to access/read the database or
+> add/change annotation and add sequence polymorphism to the database, etc
+> (some kind of modification needs permission of different degree). It would
+> be a disaster if other scientists lost ability to access/read/modify the
+> database when one scientist is in operation.
+>
+> Synchronization is also important in such a case: conflicts could happen if
+> different scientists are able to annotate certain gene in the same time.
+> Hence, a scientist can only work on the version somebody has finished in a
+> usually condition. That means he has to wait and see others work done first
+> and the older version is generally kept to avoid loss of important
+> information.
+> 29)
+> *Subject:* Re:Equating computers with Internet Access with Multi Threading
+> *Topic:* Discussion 6 - Multiple Threads - Group 4 Facilitated by Nigel
+> Pickard*Author:* Zhen Gao *Date:* August 14, 2011 11:46 PM
+> Yes, I totally agree with you, Duy. Multiple tasks/ threads/user system
+> could have helped a lot in that condition.
+>
+> In fact I faced such difficulties when I was learning FORTRAN language more
+> than 10 years ago in China. Each student had only 2-4 hours to access
+> computers each week (and we had no IDE available at that time). We had to
+> arrange our plan very well.
+>
+> However after I got more knowledge, I found such adversity factually could
+> have been ameliorated significantly if the teachers/administrators had deep
+> understanding of the operation system. Unfortunately, they didn’t.
+>
+> As a fact, the multitasking, multi-user computer operating system, Unix had
+> been developed in 1969 and was available to academic society in then 1970s.
+> The open resource Unix-like linux system was also available from the 1990s.
+>
+> Hence our University could had just keep some main frames with many
+> terminals/monitors. You know, the monitors are relative cheap compare to the
+> main frames. The monitors could be even substituted by TV without
+> significant harm to our efforts (In 1980s the Americans also use TV as
+> substitutes of monitors of PC, interesting, ahh?).
+>
+> You see, most of our programs in the course were just printing of a record
+> of student or printing of a triangle etc. Such works don’t take much
+> computer resource at all. And one main frame of computer could support
+> multiple users within their capacities.
+>  *Subject:* Re:Equating computers with Internet Access with Multi
+> Threading *Topic:* Discussion 6 - Multiple Threads - Group 4 Facilitated
+> by Nigel Pickard*Author:* Zhen Gao *Date:* August 14, 2011 11:51 PM
+> More interesting, the Unix/Linux is a distributed system based on network.
+> Therefore, if some tasks are indeed out of the capacity of certain computer,
+> the computers in networked Unix/linux system could work as a group to solve
+> the problems. As a result, the Unix/linux could support quite a few users to
+> work concurrently without significant injury of stability and performance.
+>
+> 30)
+> *Subject:* Re:Multiple Threads for Financial Systems *Topic:* Discussion 6
+> - Multiple Threads - Group 4 Facilitated by Nigel Pickard*Author:* Zhen
+> Gao *Date:* August 15, 2011 1:42 AM
+> Hi, Alan, enlightened by your nice example, I have a similar instance of
+> multiple threads and synchronization: the air-ticket booking system.
+>
+> For the online booking system of certain airline, say, the Delta airline,
+> it's a necessary to handle the booking requests from multiple users all over
+> the country or all over the world at the same time. Concurrent multiple
+> threads would be nice as it's not good (even unacceptable) to let customs
+> all over the world to book ticket one after another.
+>
+> In the same time, synchronization is very important here because the system
+> cannot sell each ticket twice (the reality might be more complex).
+>
+> introduction of myself
+>
+> *Subject:* Greetings from St Louis *Topic:* Introduce Yourself - Group 4
+> Facilitated by Nigel Pickard*Author:* Zhen Gao *Date:* July 5, 2011 11:27
+> PM
+> Greetings, everyone!
+>
+> My name is Zhen Gao. I am a cancer biologist from Washington University in
+> St Louis (WUSTL). It’s my 2nd class in the MSCIS program and it’s my great
+> pleasure to introduce myself and meet all of you.
+>
+> I got my bachelor degree in biological pharmacy from Nanjing University
+> (Nanjing, China). Then I obtained Ph.D degree in cancer biology from the
+> University of Iowa (Iowa City, Iowa, USA). Now I am a post-doctoral research
+> fellow in the Dept. of Radiation Oncology in WUSTL. Bioinformatics are
+> heavily employed in my research field (microRNA), hence I decided to pursue
+> a master degree in information science to significantly enhance my
+> understanding and utilization of informatics tools.
+>
+> Programming and statistics is the quintessence of bioinformatics. I have
+> some programming knowledge in C and FORTRAN, but little in Java. Therefore I
+> will learn from all of you and will try my best to make a good use of this
+> course.
+>
+> In my spare time, I enjoy swimming, travel, and reading history books. I am
+> expecting an exciting journey with all of you in this class.
+>
+> Best regards,
+>
+> Zhen Gao
+>
+
+
+
+-- 
+Zhen Gao
