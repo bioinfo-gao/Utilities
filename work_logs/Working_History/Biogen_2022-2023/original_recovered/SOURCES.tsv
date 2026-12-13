@@ -58,3 +58,19 @@ Splicing_temp/08_Docs_Notes/Fergal_MntJulip_email.txt	github.com/bioinfo-gao/Spl
 Splicing_temp/08_Docs_Notes/motif_analysis_notes.txt	github.com/bioinfo-gao/Splicing_temp	08_Docs_Notes/motif_analysis_notes.txt	b389d13	verbatim
 09_slide_method_excerpts/slide_method_excerpts.txt	github.com/bioinfo-gao/Splicing_temp	01_Projects/TST11872/analysis/HTT_OT_20221122_ZG.pptx;04_Presentations/20230621_SMN2_analysis_plan.pptx;04_Presentations/ZG/For_Dann_personal_meet/HTT_20220713_ZG.pptx;04_Presentations/ZG/For_Dann_personal_meet/SMA/Bioinformatics_consideration-1005-2022.pptx;04_Presentations/ZG/For_Dann_personal_meet/updated_understanding_of_MAJIQ.pptx;04_Presentations/2023_April_HTT_SM_discussion_data_for_Dann.pptx	b389d13	text extracted from 6 pptx (35 slides, verbatim, URL lines removed); not the pptx itself
 10_bulk_rnaseq_notes/rnasequest_run_log_excerpt.txt	github.com/bioinfo-gao/Splicing_temp	06_Code/R/random_txt_sh_and_R.r	b389d13	excerpt lines 286-292,436-1045
+11_prequickomics_figures_2022/1949634.png	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/1949634.png	b389d13	verbatim
+11_prequickomics_figures_2022/CompoundsvsiPSC_DMSO.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/CompoundsvsiPSC_DMSO.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/CompoundsvsNGN2_DMSO.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/CompoundsvsNGN2_DMSO.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/file_show_3.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/file_show_3.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/file_show.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/file_show.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/PCA_2D_IPSC.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/PCA_2D_IPSC.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/PCA_2D_NGN2.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/PCA_2D_NGN2.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/PCA_2D.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/PCA_2D.pdf	b389d13	verbatim
+11_prequickomics_figures_2022/PCA_3D_detail.pdf	github.com/bioinfo-gao/Splicing_temp	05_Figures/goal_2022/PCA_3D_detail.pdf	b389d13	verbatim
+10_bulk_rnaseq_notes/random_txt_sh_and_R.r	github.com/bioinfo-gao/Splicing_temp	06_Code/R/random_txt_sh_and_R.r	b389d13	full file; DNAnexus signed-URL tokens redacted
+11_prequickomics_figures_2022/evidence_RStudio_tab_2022-05-30.png	github.com/bioinfo-gao/Splicing_temp	04_Presentations/ZG/From_Dann/Dann-discussion/leafcutter_and_MAJIQ/Screen_Shot_2022-05-30_at_01.16.55.png	b389d13	verbatim; evidence of the adapted DEG Rmd file name
+12_slide_figures_2022/20220304_batch1_PCA2D_all114.png	github.com/bioinfo-gao/Splicing_temp	04_Presentations/ZG/From_Dann/HTT_OT_20220308_ZG.pptx	b389d13	rendered from slide 3 image73.emf, not the original file
+12_slide_figures_2022/20220912_batch2_raw_PCA2D_NGN2.png	github.com/bioinfo-gao/Splicing_temp	04_Presentations/ZG/For_Dann_personal_meet/HTT_OT_20220912_ZG_marked.pptx	b389d13	rendered from slide 3 image74.emf, not the original file
+12_slide_figures_2022/20220912_batch2_raw_PCA2D_iPSC.png	github.com/bioinfo-gao/Splicing_temp	04_Presentations/ZG/For_Dann_personal_meet/HTT_OT_20220912_ZG_marked.pptx	b389d13	rendered from slide 3 image75.emf, not the original file
+12_slide_figures_2022/20220912_batch2_filtered_PCA2D_iPSC.png	github.com/bioinfo-gao/Splicing_temp	04_Presentations/ZG/For_Dann_personal_meet/HTT_OT_20220912_ZG_marked.pptx	b389d13	rendered from slide 4 image76.emf, not the original file
+12_slide_figures_2022/20220912_batch2_filtered_PCA2D_NGN2.png	github.com/bioinfo-gao/Splicing_temp	04_Presentations/ZG/For_Dann_personal_meet/HTT_OT_20220912_ZG_marked.pptx	b389d13	rendered from slide 4 image77.emf, not the original file

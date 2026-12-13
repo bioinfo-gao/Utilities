@@ -31,6 +31,48 @@
 - **验证（2026-12-12）**：17 用合成数据跑通（2 个对比，上下调计数、阈值过滤、NA 处理与手算一致）；16 只做了 `bash -n`（本机没有 RNASequest），未实际运行。
 - **没有整理的**：原仓库 `02_Analyses/DEG/` 是结果表和图，不是脚本，未拷贝。
 
+### 1A-0. QuickOmics 之前：用 Miami 模板自己做 DEG（2022-02 起）
+
+顺序：**先是自己的 R 脚本（本节），后改用组内 RNASequest（上表）**。
+
+| 项目 | 内容 |
+| :--- | :---: |
+| 脚本来源 | Miami 时期的 `Differential_RNAseq` 模板（DESeq2）。仓库里留下的 `06_Code/R/plotting/PCA-plot-repel/*.rmd` 是带 Miami 数据路径的模板版本，**改成 Biogen 数据的那份脚本没有找到**（仓库全部历史提交、本机、邮箱附件都没有） |
+| 改写版的文件名与位置 | `Differential_RNAseq_2022-04-13…`（Rmd，截图里页签把后半截断了），在 Biogen HPC `/camhpc/ngs/projects/TST11872/dnanexus/20220204181515_zhen.gao/code/`（目录按 RStudio 文件栏内容推断）。证据：`original_recovered/11_prequickomics_figures_2022/evidence_RStudio_tab_2022-05-30.png`。**只有文件名，没有内容**；2022-02/03 的图早于该日期，可能还有更早的版本 |
+| 重建脚本（2026-12-12） | `reconstructed/18_prequickomics_deg.R`：读 RSEM `genes.expected_count.tsv`，按样本名分组 → PCA 3D（两种细胞）、PCA 2D（每种细胞）、全部化合物 vs DMSO 的 DESeq2 与 top 100 热图。三个画图函数从模板原样抽取。**是重建，不是原脚本** |
+| 证据 | `original_recovered/11_prequickomics_figures_2022/`（9 个文件，2022-02-22 → 03-04，R 3.6.3 / 4.0.3）：iPSC、NGN2 的 PCA 2D/3D；`Top 100 most DE features (CompoundsvsiPSC_DMSO / CompoundsvsNGN2_DMSO)` 热图。标题与模板 `heatmap_2group` 一致 |
+| 对应项目 | 第 1 批：推断为 TST11872（图上是 9 个化合物 + DMSO；同样的图在 2022-03-04 幻灯片 `HTT_OT_20220308_ZG.pptx`，标题页写明 3 月 4 日、114 样本；图本身不带项目号） |
+| 单个化合物对 DMSO | 用 `../Miami_2016-2021/reconstructed/01_bulk_RNAseq/02_deseq2_two_group.R`（第 1 个参数给 RSEM 计数表） |
+| 验证（2026-12-12） | 脚本 18 用按同一命名规则造的合成数据跑通（114 样本、38 组），三类图与 2022 原图版式一致；**没有真实计数数据，数值无法与原图核对** |
+| 未确认 | 你记得做过"几个"项目；目前有文件证据的是两批（2022-03、2022-09），其余项目号待你补充 |
+
+#### DEG 脚本修改历史（2026-12-12 据图和幻灯片反推）
+
+| 时间 | 脚本 | 证据 |
+| :--- | :---: | :---: |
+| 2020-03 | Miami 模板 `Differential_RNASeq6-…-color-cluster.rmd` | 原件 |
+| 2022-02-22 → 03-04 | 第 1 批改写版（文件名未知） | 图（`11_…`）+ 2022-03-04 幻灯片 |
+| 2022-04-13 | **`Differential_RNAseq_2022-04-13…`**（改写后的文件名，后半截断） | RStudio 页签截图（2022-05-30） |
+| 2022-09-12 | 第 2 批仍在用自己的作图代码 | 幻灯片 `HTT_OT_20220912_ZG_marked.pptx` 第 2–4 页 |
+| 2023-03 | 幻灯片里出现 QuickOmics 界面（193 样本、三种细胞） | `HTT_OT_20230313_ZhenGao.pptx` 第 2 页 |
+
+相对模板的修改：
+
+| 修改 | 模板原样 | 改后（图上所见） |
+| :--- | :---: | :---: |
+| 分组 | 样本表的 `TYPE` | 细胞_化合物_高/低剂量（`_H`/`_L`）+ DMSO；第 2 批用 `3x`/`10x` |
+| PCA 3D 形状 | 调用时只给一组 | 按细胞类型分（iPSC / NGN2） |
+| PCA 3D 样本名 | 去掉了（`labels = integer()`） | 显示样本名 |
+| PCA 3D 图例 / 尺寸 | 右侧；7×7 in | 底部三列；20×20 in |
+| PCA 2D | 8×6 in | 每种细胞 12×8.5 in，点旁标 `化合物_重复_剂量`；另画一张两种细胞合并的 |
+| 热图尺寸 | 5×9 in | 12.5×23 in（两个方向都是 2.5 倍） |
+| 热图列标签 | 45° | 竖排 |
+| 热图行名 | 注释后的 gene symbol | 带版本号的 Ensembl ID（即没有做注释合并） |
+| 比较方式 | 实验组 vs 对照组 | 全部化合物合并 vs 该细胞的 DMSO |
+| 第 2 批 2D PCA | `coord_fixed()` | 两轴比例不相等（去掉了固定比例）；先画全量，再剔除低质量样本重画 |
+
+**图上看不出的**：低表达过滤阈值、DESeq2 公式、剔除了哪些低质量样本、第 2 批热图是否重做（2022-09-12 第 11 页沿用第 1 批的图）。以上修改已写进 `reconstructed/18_prequickomics_deg.R`（仍是重建版）。`11_…/PCA_2D.pdf` 在来源仓库里就是坏文件（内容全为 0），同一张图见 `12_slide_figures_2022/20220304_batch1_PCA2D_all114.png`。
+
 ## 1. 工作流程总图
 
 | 步 | 做什么 | 重建脚本 | 原件（`original_recovered/Splicing_temp/`） | 证据级别 |
@@ -121,7 +163,7 @@ Rscript $R/15_rasl_candidate_ranking.R --summarytable dsg/summarytable_*.csv --r
 | `05_Figures/plots/ZG/master_all.txt`（7.6 MB） | 结果数据，不是脚本 |
 | `08_Docs_Notes/DNAnexus_procedures/download_method2/DNAnexus_export_urls-*.txt` | 下载链接清单（可能含临时签名），无流程价值 |
 | `06_Code/system_utilities/conda_env.txt` | 含一个 Jupyter 访问令牌（应已失效，但不复制） |
-| `06_Code/R/Suyun.R`、`random_txt_sh_and_R.r` 全文 | 杂项草稿，含 HPC 登录提示行；后者的 RNASequest 运行记录已节选收入（§1A） |
+| `06_Code/R/Suyun.R` | 杂项草稿（剪接），含 HPC 登录提示行。`random_txt_sh_and_R.r` 已于 2026-12-12 全文收入 `original_recovered/10_bulk_rnaseq_notes/`（令牌打码） |
 | `NGSone_info_2023-06-26.txt`、`Pharmalex_*`、`drug_discovery_file_tree.txt`、`99_Archive/personal/` | 公司内部信息与个人文件，与流程无关 |
 | `ggsashimi.py` | 第三方开源工具，按 06 脚本的说明从官方仓库安装即可 |
 | PacBio 长读长、QuickOmics 展示平台 | 仓库里只有目录或结果，没有可复用的流程代码 |
