@@ -1,0 +1,14 @@
+# alt_prefix	ref_prefix	out_name
+# ----------------------------------------------------------------------------
+# Comparison list for 01_run_splicing_3tools.sh: one row = one "treatment vs control", tab-separated
+#   Column 1  BAM prefix of the treatment group
+#   Column 2  BAM prefix of the control group
+#   Column 3  output directory name
+# BAMs are matched by wildcard: ${BAM_DIR}/${prefix}*.bam
+# (Practice then: run.01.make_dir_bash_per_treament.bash read two columns alt/ref from config/config.txt, one directory per treatment)
+# ----------------------------------------------------------------------------
+# Examples 1, 2: two doses of a compound vs DMSO
+CELL-CMPD_A-3x-	CELL-DMSO-	CELL_CMPD_A_3x_vs_CELL_DMSO
+CELL-CMPD_A-10x-	CELL-DMSO-	CELL_CMPD_A_10x_vs_CELL_DMSO
+# Example 3: compound vs reference drug (same dose multiple)
+CELL-CMPD_A-10x-	CELL-REF_CMPD-10x-	CELL_CMPD_A_10x_vs_CELL_REF_CMPD
