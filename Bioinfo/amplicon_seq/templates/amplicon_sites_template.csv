@@ -1,0 +1,7 @@
+site_id,site_class,chrom,cut_pos_1based,strand,protospacer_20nt,pam,mismatches_vs_guide,guide_id,amplicon_chrom,amplicon_start,amplicon_end,amplicon_len_bp,fwd_primer_5to3,rev_primer_5to3,primer_specific_check,in_repeat_or_paralog,expected_edit,source_of_site,notes
+# 以 # 开头的行是说明，读入时请跳过。列含义见 amplicon_seq_prep_depth_cost_1215_cn.md §3.2
+# site_class 取值：ON_TARGET / OFF_TARGET_CANDIDATE / PAIRED_CUT_SITE / NEGATIVE_CONTROL_SITE
+# primer_specific_check：in-silico PCR 结果（唯一产物=PASS；多产物=FAIL；未做=NOT_DONE）
+# 下面是 1 行示例（EXAMPLE_ 前缀）：坐标取自 P46 报告 §7.1 的 ON_TARGET 两个切点；引物、protospacer 为空=尚未设计，不得凭空填写
+EXAMPLE_cut1,ON_TARGET,chr3,195542947,,,,0,,chr3,,,,,,NOT_DONE,no,"202 bp deletion if both cuts join; local indel if cut 1 alone",P46 report 1130 Sec 7.1,"WT 与缺失产物长度差大，PCR 偏向短产物，不可用于定量等位基因比例"
+EXAMPLE_cut2,ON_TARGET,chr3,195543150,,,,0,,chr3,,,,,,NOT_DONE,no,"202 bp deletion if both cuts join; local indel if cut 2 alone",P46 report 1130 Sec 7.1,

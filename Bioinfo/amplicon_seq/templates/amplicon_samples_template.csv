@@ -1,0 +1,9 @@
+sample_id,biological_group,biological_replicate,arm,light_exposure,guide_type,genomic_DNA_source,cell_number_at_harvest,gDNA_ng_per_PCR,n_pcr_replicates,Qubit_ng_per_uL,A260_280,A260_230,volume_uL,is_control,control_type,spike_in_fraction,notes
+# 以 # 开头的行是说明，读入时请跳过。列含义见 amplicon_seq_prep_depth_cost_1215_cn.md §2.3
+# arm 建议值：UNTREATED_PARENT / LIGHT_ONLY / CAGED_NO_LIGHT / CAGED_LIGHT / CONVENTIONAL_SGRNA
+# control_type：NTC（无模板）/ UNTREATED_BACKGROUND / SPIKE_IN_SERIES / NONE
+# spike_in_fraction：稀释系列用，如 0.01 / 0.001；非稀释样本留空
+# 下面 3 行是占位示例（EXAMPLE_ 前缀），数值留空=待客户提供
+EXAMPLE_S01,CAGED_LIGHT,1,CAGED_LIGHT,yes,caged_dual,bulk_population,,100,2,,,,,no,NONE,,
+EXAMPLE_C01,UNTREATED_PARENT,1,UNTREATED_PARENT,no,none,bulk_population,,100,2,,,,,yes,UNTREATED_BACKGROUND,,
+EXAMPLE_NTC,NTC,1,NONE,no,none,water,,0,2,,,,,yes,NTC,,
