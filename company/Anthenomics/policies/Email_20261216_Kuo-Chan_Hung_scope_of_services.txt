@@ -1,0 +1,35 @@
+Source: Gmail message id 1a27fd2236029595 (thread 1a27b6e8ccbe4841)
+From: Kuo-Chan Hung <kchung@athenomics.com>, Director of NGS Operations, Athenomics
+To: Zhen Gao; Cc/To: Jianjun Sun, Jing Shi
+Date: 2026-12-16 17:06 UTC
+Subject: Re: Request of quoting . Fwd: Re: Analysis of the 10 WGS samples is complete [EXTERNAL]
+Context: reply to Zhen's 2026-12-15 query about quoting bulk amplicon sequencing for client Yeji Park (P54). The quoted earlier message is omitted here; it is in Gmail.
+Archived verbatim below (body only, signature kept).
+
+------------------------------------------------------------
+
+Hi Zhen,
+
+Thank you for your input and thoughts. After reading the first few paragraphs, I realized that the discussion is heading in a direction that does not align with our scope of services. I want to clarify our position for both you and Yeji.
+
+First, Athenomics is a sequencing service provider and CRO. Our role is to process customer-submitted samples, generate sequencing data, and provide data-related information. We do not take responsibility for interpreting results in the context of a customer's research questions or determining their research direction. As a CRO, we can develop and execute customized assays, particularly for larger-scale projects involving hundreds or thousands of samples. Customers should determine their scientific objectives and select the assays they wish to pursue, while we can provide technical input on feasibility and execution.
+
+Second, I previously served as an Associate Director at nChroma and am very familiar with CRISPR technologies. My recommendation is that we should not become involved in optimizing an individual customer's CRISPR editing system. That is a different scope of work. For her objective of assessing genome-wide off-target effects, WGS is the approach I would recommend. I have experience with other relevant assays, but I do not believe pursuing those specialized approaches is appropriate for a small startup like ours at this stage.
+
+Third, I want to offer some advice regarding our role. We provide sequencing data and information derived from those data, but solving a customer's scientific questions remains the customer's responsibility. I believe you have become too deeply involved in developing a sequencing strategy for this individual project. I would prefer that we maintain clearer boundaries and focus our support on services we can reliably deliver. Please consider the appropriate level of involvement when advising customers.
+
+To summarize: WGS is the service we can offer Yeji for her genome-wide off-target assessment. We should keep our recommendation focused on that scope.
+
+Thank you,
+Kuo-Chan
+
+--
+
+Kuo-Chan Hung
+Director of NGS Operations
+Athenomics
+
+kchung@athenomics.com | 978-238-8095
+https://athenomics.com
+
+Comprehensive Multiomics Services

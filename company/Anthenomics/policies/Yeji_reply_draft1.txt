@@ -1,0 +1,37 @@
+Hi Yeji,
+
+Thank you for the update, and for thinking through the design of the next round before it goes to sequencing. Short answers first:
+
+1. Is it worth sequencing the light-exposure condition and the conventional sgRNAs? Yes. The comparison is most informative if each arm differs from the others by one factor only (arms listed below).
+
+2. Bulk or single-cell? Neither is the best main readout for genome-wide changes. Sequence single-cell-derived clones, as in this round (that is single-cell sequencing at full depth, without amplification artifacts). Use bulk sequencing only for specific, known sites, as targeted amplicon sequencing rather than whole-genome sequencing (WGS).
+
+One question will shape our recommendation: which of the following matters more to you?
+(A) whether the light exposure itself causes new changes anywhere in the genome, or
+(B) differences in low-frequency cutting at known sites between the caged and the conventional sgRNAs.
+(A) is answered by whole-genome sequencing of clones; (B) is answered by targeted amplicon sequencing of bulk cells. The two readouts measure different things and neither replaces the other. If both matter, we would use both. Your answer decides which one we put first in the proposal.
+
+On the 8 bp deletion: it is the one in Sample_5, reported in Section 7.1 of the 1130 report (chr3:195,542,947-195,542,954, 12 reads). One allele carries the 202 bp deletion; the other carries the 8 bp deletion at cut 1 while cut 2 is intact (13 intact reads). In that allele only one of the two guides produced a cut that was repaired locally, so the clone gives a direct read-out of how well both guides are activated in the same cell. If it would help your optimization, we can tabulate the single-cut outcomes at cut 1 and cut 2 across all seven edited clones, to see whether one guide is consistently less active.
+
+Why bulk WGS is not the right tool for light exposure or off-target profiling:
+- Any change elsewhere in the genome, whether caused by Cas9 or by the light itself, is private to the cell that carries it. In a bulk population such a variant is present in a tiny fraction of alleles. At the usable depth of this round (21-33x per clone), a variant has to be present in roughly 10% of alleles or more to stand out from background noise (this is an estimate, not a measured threshold). A clean bulk result would therefore not show that there is no effect; it would only show that no event is common.
+- In a clone, every event sits in 50% or 100% of the reads, which is why this round could count and compare variants clone by clone. For the same reason, sequencing the clones deeper would add little.
+- Bulk is the right choice for known sites. For a specific question such as "is site X cut at low frequency with light versus with a conventional sgRNA", targeted amplicon sequencing of the candidate sites reaches frequencies of about 0.1% to 1%, which WGS cannot, and costs less. The panel would be small, roughly 15 to 20 sites: the two cut sites, the five sites where both guides can act as a pair, the sites flagged in Section 7.2, and a few negative-control sites.
+- Single-cell WGS requires whole-genome amplification, which introduces artifacts at the same level as the events one is looking for, and gives low depth per cell. I would use it only if cell-to-cell heterogeneity is itself the question.
+
+A design point from this round: the edited and control clones differed in chr12p copy number (four copies versus two; Section 7.5), which most likely reflects different subpopulations of the parental culture. For the next round I suggest deriving every arm from one parental clone, split at the same time, and including a truly untreated parent (the controls this round had also been CRISPR-treated). The arms would be:
+ a. untreated parent (no light, no gRNA)
+ b. light only (no gRNA)
+ c. caged dual gRNA without light (tests whether the caged guides leak)
+ d. caged dual gRNA with light
+ e. conventional sgRNA pair, same target and same delivery
+
+Arms a, b and d answer the light question; arms a, d and e answer caged versus conventional; the five-arm set serves both. I would aim for at least three clones per arm at the same depth as this round (the 45x order gave 21-33x usable depth), so that results stay comparable with this round. What improves sensitivity for clones is the number of clones, not the depth: if a site is cut in 10% of cells, three clones would show it about one time in four, and twelve clones about seven times in ten. Once you tell us what size of difference matters to you, we can estimate how many clones are needed.
+
+When you are ready to submit, please send the gRNA sequences and target coordinates for any new targets together with the registration form, so we can build the candidate-site list in advance. Please also let me know roughly when to expect the samples.
+
+Best regards,
+
+Zhen Gao, PhD
+Principal Bioinformatics Scientist
+Athenomics
