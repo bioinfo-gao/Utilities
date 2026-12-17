@@ -1,0 +1,28 @@
+Experimental design questions (addendum to the Sample Registration Form)
+Draft 2026-12-17. Not yet added to any .xlsx form; not yet approved for use.
+
+------------------------------------------------------------
+
+Text for the client (English):
+
+To make sure the sequencing and analysis we deliver can answer your question, please tell us a little about the design of your experiment when you submit samples. A few lines for each item is enough. If something is not decided yet, write "not decided"; that is a useful answer and we will not hold up your order.
+
+1. Objective. What do you want to find out? Please state the comparison you want to make (for example, "treated vs. untreated", or "guide A vs. guide B").
+
+2. Groups and replicates. List each group and the number of independent samples in it (independent clones, independent cultures or animals; not repeat measurements of one sample).
+
+3. Common origin and timing. Were all groups started from the same parental culture or batch, at the same time? If not, please say how they differ (for example, different passage, different day, different operator).
+
+4. Controls. What is your baseline control? Has it gone through the same handling as the treated samples, apart from the treatment itself?
+
+5. Size of effect. What is the smallest difference, or the lowest frequency of an event, that you would still consider important to detect?
+
+Why we ask: whether a dataset can answer a question depends on how the samples were set up, and this cannot be corrected after sequencing. For example, if treatment and batch are completely mixed, the two cannot be separated afterwards; and if the number of samples or the depth is too small for the size of effect you care about, a negative result cannot be interpreted. Your answers let us tell you, before you pay for sequencing, what the planned data can and cannot answer.
+
+------------------------------------------------------------
+
+Notes for internal use (not for the client):
+
+- These questions ask about the client's own design, which the client decides; they do not ask the client to change anything. Sequencing parameters (depth, read length, platform) remain our decision.
+- Reason for putting them on the submission form: Athenomics' practice is not to contact the client about analysis before the data are available, but the form is filled in at ordering, so no separate contact by the analyst is needed.
+- Item 5 feeds directly into the sample-number and depth estimate: for clones, the number of clones per group matters more than depth; for bulk samples, depth sets the lowest detectable allele fraction.

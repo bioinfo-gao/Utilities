@@ -1,3 +1,6 @@
+[Note] Unsent Gmail draft (id r1584381020361780983) created 2026-12-15 20:40 UTC, BEFORE Kuo-Chan Hung's 2026-12-16 17:06 UTC reply restricting Athenomics to WGS; it recommends targeted amplicon sequencing, which is no longer offered. Archived only, not the current plan. See Email_20261216_Kuo-Chan_Hung_scope_of_services.txt.
+------------------------------------------------------------
+
 Hi Yeji,
 
 Thank you for the update, and for thinking through the design of the next round before it goes to sequencing. Short answers first:
@@ -29,6 +32,34 @@ A design point from this round: the edited and control clones differed in chr12p
 Arms a, b and d answer the light question; arms a, d and e answer caged versus conventional; the five-arm set serves both. I would aim for at least three clones per arm at the same depth as this round (the 45x order gave 21-33x usable depth), so that results stay comparable with this round. What improves sensitivity for clones is the number of clones, not the depth: if a site is cut in 10% of cells, three clones would show it about one time in four, and twelve clones about seven times in ten. Once you tell us what size of difference matters to you, we can estimate how many clones are needed.
 
 When you are ready to submit, please send the gRNA sequences and target coordinates for any new targets together with the registration form, so we can build the candidate-site list in advance. Please also let me know roughly when to expect the samples.
+
+Best regards,
+
+Zhen Gao, PhD
+Principal Bioinformatics Scientist
+Athenomics
+
+===
+Hi Yeji,
+
+Thank you for the update. In short: for your question, what the light and the guides do across the genome, I recommend whole-genome sequencing of single-cell-derived clones, and holding the bulk cells for now unless they answer a specific question you have.
+
+One question first, so that my advice fits what you are planning: By 'single cell', do you mean single-cell-derived clones that you expand for whole-genome sequencing, or single-cell sequencing of individual cells? I have assumed the first, because you wrote that it will take a month. If you mean the second, please tell me, since the recommendation would change.
+
+Why I would not use bulk cells for this question:
+
+- A new variant caused by the light or by a guide arises in an individual cell, so in bulk DNA it is present in only a small fraction of cells. At the 45x depth we used for the clones, bulk whole-genome sequencing can only see changes carried by roughly 10% of cells or more (our estimate). Reaching 1% would need about 1,800x per sample, which is not practical. A bulk result with no changes would therefore not show that there were none.
+- Bulk sequencing can still show large copy-number changes or loss or gain of a whole chromosome, if they are present in roughly 10% of cells or more.
+
+Why clones work: a clone grown from one cell carries that cell's changes in every cell, so the same depth reads them clearly. The limit is that it only shows changes in cells that survived and grew into a clone. Single-cell sequencing of individual cells is not needed for this question, because it requires amplifying the DNA of each cell, which adds errors of the same size as the events you are looking for.
+
+For the clone round, the design matters more than the depth. I would keep the same depth as this round:
+
+1. Start all groups from the same parental culture at the same time, and include an untreated parent. In the last round the edited and control clones differed in chr12p copy number, so we could not separate the effect of editing from the starting culture.
+2. Use more clones per group rather than more depth. With 3 clones per group, a site that is cut in 10% of cells is seen at least once only about 27% of the time.
+3. For the light question you need a group with light but no guide RNA, and for the guide comparison the conventional guide pair next to the caged pair.
+
+So that I can tell you exactly what the data will and will not answer, it would help to know: (1) which comparisons matter most to you, (2) how many clones per group you expect, (3) whether all groups come from one parental culture, and (4) the smallest difference you would care about. Rough answers are fine, and there is no rush since the clones need a month.
 
 Best regards,
 
