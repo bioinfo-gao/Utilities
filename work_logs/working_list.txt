@@ -496,3 +496,23 @@ Total Billable Hours: 19 Hours
 
 Total Billable Hours: 19 Hours
 Date of Submission: Dec 03, 2026
+
+==============
+
+====================================================
+Weekly Work Report
+Period: Dec 10, 2026 – Dec 17, 2026
+Prepared by: Gao Zhen
+Total Billable Hours: 7 Hours
+
+1. Client Consultation on Next-Round Sequencing Design — Yeji Park, P54 (3 Hours)
+   Assessed the client's request on whether light exposure and conventional sgRNAs are worth sequencing, and whether bulk or single-cell material is needed. Worked out what bulk whole-genome sequencing at 45x can and cannot detect, compared it with single-cell-derived clones, and defined a five-arm design with clone numbers per arm. Prepared and revised several versions of the replies, with the limits of the planned experiment stated plainly.
+
+2. Discussion with KC Hung on Scope of Services and Client Communication (2 Hours)
+   Exchanged several rounds with KC Hung on the scope of the services Athenomics offers for this client, the technical input appropriate to design and feasibility, and the wording of the advice to the client before samples are submitted.
+
+3. Preliminary Technical Assessment of Targeted Sequencing Options, P54 (2 Hours)
+   Estimated the panel size, read requirement and sample input for a targeted option, and prepared a cost and depth calculator and a research plan. Not pursued further after the scope of services was clarified.
+
+Total Billable Hours: 7 Hours
+Date of Submission: Dec 17, 2026
