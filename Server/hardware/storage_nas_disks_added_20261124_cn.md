@@ -51,7 +51,7 @@
 - `sdd`：`usb10/10-2/10-2.1/10-2.1.2`；`sde`：`10-2/10-2.4/10-2.4.1`；`sdq`：`10-4/10-4.4/10-4.4.4`。
 - 另有 `sda`（SanDisk Desk SSD）在 Bus 04（10000M）；系统盘为 NVMe。
 - 影响：同一 hub 链路上的盘**共享 5 Gbps**，多盘并发读写互相拖慢；盒子断电/松动盘会消失。
-- 盘型号：sdb/sdc 为 ST10000VN0008（机械，ROTA=1）；sdd/sde/sdq 为 ST10000VN0004（机械，USB）。
+- 盘型号：全部 16 块 10 TB 机械盘的型号见 §6.1。
 
 ## 5. 查看命令
 
@@ -64,3 +64,50 @@ sudo zgrep -h sudo /var/log/auth.log*     # 谁做了什么（需读 adm 组日�
 ```
 
 关于 `df -h`：nas 盘**可以**用 `df -h` 看到，会和系统盘、`/Work_bio` 混在一长串里，故需加 `grep`。一开始我在 `findmnt -no SOURCE,FSTYPE` 上没得到输出，是参数用法问题，不是看不到挂载。
+
+## 6. 盘的物理性质、品牌与转速（2026-12-19 补充）
+
+> 型号来自 `lsblk -d -o NAME,SIZE,ROTA,TRAN,MODEL,VENDOR,SERIAL`（实测）。**转速除 `sdh` 外均为厂商标称值**：本机无 `smartctl`，`hdparm -I` 需 root，Claude 的会话无 sudo 密码；`sdh` 由用户手动 sudo 实测。
+
+### 6.1 型号、品牌、标称转速
+
+| 型号 | 品牌/系列 | 块数 | 设备 | 标称转速 | 转速把握 |
+| :--- | :---: | :---: | :--- | :---: | :---: |
+| ST10000VN0004-1ZD101 | Seagate IronWolf | 6 | sdd sde sdf sdm sdp sdq（`sde` 是 backup_nas） | 7200 RPM | 高 |
+| ST10000VN0008-2JJ101 | Seagate IronWolf | 7 | sdb（/Work_bio）sdc（/srv/external_data）sdi sdj sdk sdl sdo | 7200 RPM | 高 |
+| ST10000VN0008-2PJ103 | Seagate IronWolf | 2 | sdg sdn | 7200 RPM | 高 |
+| WDC WD101EFBX-68B0AN0 | WD Red Plus | 1 | sdh（nas04） | 7200 RPM（**已实测**：2026-12-19 用户 `sudo hdparm -I /dev/sdh` 得 `Nominal Media Rotation Rate: 7200`） | 实测 |
+
+- 共 16 块 10 TB 机械盘（ROTA=1，TRAN=usb），格式化后显示 9.1T。其中 nas01–13 为 13 块，另 `/mnt/backup_nas`、`/Work_bio`、`/srv/external_data` 各 1 块。
+- nas01–13 的型号构成：VN0004 5 块（sdd sdf sdm sdp sdq）、VN0008 7 块（sdg sdi sdj sdk sdl sdn sdo）、WD 1 块（sdh）。
+- IronWolf 与 WD Red Plus 均为 NAS 级盘，面向 7×24 运转。nas 盘大多同型号，同批次盘可能在相近时间出故障（**推断**，未核对生产批次）。
+- `/mnt/ex_8T_SSD`（sda）是 SanDisk Desk SSD（USB），无转速；系统盘为 Samsung 970 EVO 1TB（NVMe）。
+- 想实测转速：`sudo hdparm -I /dev/sdh | grep -i rotation`，或装 `smartmontools` 后 `sudo smartctl -i -d sat /dev/sdh | grep -i rotation`；全部盘可把 `sdh` 换成 `sd[b-q]`。
+
+### 6.2 为什么叫 nas、而不是普通盘
+
+- 这里的 nas 指"冷数据/归档"用途，**不是网络存储**：不走 NFS/SMB，是 USB 直连的本地盘（见 §1、§4）。
+- 加盘者（账号 `saveguest`，README 署名 Juan）为何取此名，日志与 README 均无记录。**推断**：用 NAS 级机械盘换每 TB 最低成本的大容量，并用 `nas` 与 `/Work_bio`、`/srv/external_data` 区分，提示"慢、便宜、不保证备份"。
+
+### 6.3 优劣
+
+| 方面 | 优点 | 缺点 |
+| :--- | :---: | :---: |
+| 容量与成本 | 每 TB 最便宜；nas01–13 共约 118 TB（13 × 9.1T），远大于 `/Work_bio` 和 `/srv/external_data` | 机械盘随机读写慢 |
+| 带宽 | 单盘顺序读写够归档用（约 200 MB/s，**典型值，未实测**） | 两条 USB hub 链各共享 5 Gbps，多盘并发互相拖慢；机械盘并发读是负优化 |
+| 可靠性 | 盘本身是 NAS 级 | 单份存储，无 RAID、无备份；USB 盒断电或松动盘会掉线；一块坏了，其上数据即丢 |
+| 管理 | 每块独立，坏一块不影响其他块；`nofail` 使缺盘不阻塞开机 | 手动分到 13 个目录，无统一命名空间；盘掉线要先查盒子电源 |
+| 适用场景 | 冷数据、原始 FASTQ 归档、`.sra`、旧 BAM | 不适合 Nextflow `work/`，不适合多任务并发的活跃分析 |
+
+### 6.4 使用建议
+
+- 重要数据存两份，且分在**不同**的 nas 盘上。
+- 分析前先把数据复制到 `/Work_bio` 或 `/mnt/ex_8T_SSD` 再计算，不要在 nas 盘上直接跑。
+- `/mnt/backup_nas/home-lhn-archive-20261125` 是账号 lhn 的备份，先问 Juan 再动。
+- 在 `/mnt/nas/nasNN/gao/` 下建自己的目录，不动别人的。
+
+### 6.5 未核实项
+
+- 未跑 SMART：盘龄、通电时长、健康状态未知；是新盘还是旧盘未知。
+- 各盘实际吞吐量未实测。转速：`sdh`（WD）已由 `hdparm -I` 实测为 7200；其余 15 块为厂商标称值，未逐块读取（用户要求标称即可）。
+- `smartctl` 未安装（`sudo smartctl` 报 command not found），SMART 健康状态仍未读。
