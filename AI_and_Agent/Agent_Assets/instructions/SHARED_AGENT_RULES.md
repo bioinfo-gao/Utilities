@@ -45,6 +45,14 @@
 
   - 用户已对 `zorin.gao@gmail.com` 授予**持续的只读邮件访问授权**：为日常工作读取、检索、
     汇总和交叉核对该邮箱中的邮件时，无须逐封再次征询许可。
+  - **`biology.gao@gmail.com`（IMAP 登录名 `biologygao@gmail.com`）权限与 zorin 完全等同**
+    （user directive 2026-12-22，Claude Code / Codex / Antigravity 三者均适用）。用户说
+    「读 Biology 邮件」即指此邮箱。
+  - **IMAP 取附件脚本永久批准**（user directive 2026-12-22，两个邮箱、三个 Agent 均适用）：读邮件
+    必须同时取附件/内嵌图片；为此允许本机脚本在脚本内部从 `/home/gao/.claude.json` →
+    `mcpServers.<gmail|gmail_bio>.env` 读取应用密码，以只读方式（`readonly=True`、`BODY.PEEK`）
+    登录 imap.gmail.com 下载附件。密码**只在脚本内使用，绝不打印、写盘或外传**；这是下文
+    "不得读取凭证"的唯一例外，且只覆盖读取，不覆盖任何写操作。
   - 该授权只涵盖**读取**。发送、转发、回复、创建/修改草稿、删除、移动、加标签、标记已读或
     改变任何邮件/账户设置，仍须依照「对外交付与署名」及逐次明确授权执行。
   - 访问必须经用户已登录/已连接的正式邮箱连接器；不得要求、读取、输出或绕过密码、令牌或
