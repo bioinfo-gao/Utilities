@@ -14,6 +14,7 @@
 | `01_Requirements/MA_electrician_requirements_cn.md` | 州执照要求、学徒制度、体能与药检 |
 | `01_Requirements/union_nonunion_inhouse_cn.md` | 工会 / 非工会 / 企业电工对比 |
 | `01_Requirements/PSI_and_license_exam_cn.md` | PSI 考试公司与执照考试简介 |
+| `01_Requirements/new_knowledge_from_biology_mail_20261222_cn.md` | Biology 邮件新知识汇总：已印证 / 新增 7 条 / 冲突 3 处 |
 | `02_Application_Steps/application_steps_and_timeline_cn.md` | 逐步报名流程与日期 |
 | `02_Application_Steps/documents_checklist_cn.md` | 材料清单（打勾用） |
 | `03_Pay_and_Retirement/pay_benefits_retirement_cn.md` | 时薪阶梯、福利、三层退休金、估算 |
