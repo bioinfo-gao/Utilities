@@ -23,7 +23,7 @@
 | `06_Aptitude_Test/aptitude_test_prep_cn.md` | 能力测试备考 + 2 份官方样题 |
 | `07_Email_Intake/biology_mail_20261223_chat_summary_cn.md` | Biology 邮件（小T 与 ZG 聊天记录）整理 + 与官方资料核对 |
 | `07_Email_Intake/action_items_from_mail_cn.md` | 该邮件得出的待办（OSHA-10、店长推荐信等） |
-| `07_Email_Intake/raw/` | 邮件逐字原文 |
+| `07_Email_Intake/raw/` | 邮件逐字原文 + 26 张图片（`images/`）+ 逐张转录（`images_transcript_cn.md`） |
 | `90_Official_Sources/SOURCES_cn.md` | 官方原件与出处 |
 
 ## 决定前要想清楚的
