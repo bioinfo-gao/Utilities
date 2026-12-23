@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script type="text/javascript">
+function myFunction()
+{
+var spancount = document.getElementsByTagName("span").length;
+alert("The total span elemtnt number is :" + spancount);
+}
+</script>
+</head>
+<body>
+<input type="button" onclick="myFunction()" value="Show alert box" />
+ <h1><a id="item5">Item #5</a></h1> 
+  <p>For any span on your page that is within a list item, set its background color to #333333 and the color of the font to white</p>
+  <ol>
+  <li>List Item #1</li>
+  <li>List Item #2 <span>"with this text inside the span"</span></li>
+  <li>List Item #2</li>
+  </ol>
+ <cite>Ask not what your <span>country</span> can do for you, but what you can do for your <span>country.</span></cite>
+</body>
+</html>

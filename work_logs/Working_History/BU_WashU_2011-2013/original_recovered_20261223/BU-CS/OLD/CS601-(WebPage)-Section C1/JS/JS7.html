@@ -1,0 +1,30 @@
+<html>
+<head>
+	<title>password  check</title>
+   <script  language=javascript type="text/javascript">
+			function  passwordValidate(passwordForm) {
+			   if  (passwordForm.passwordOne.value == "") {
+				   alert("you  must enter a password")
+				   passwordForm.passwordOne.focus()
+				   return  false
+   		   }
+			   if  (passwordForm.passwordOne.value != passwordForm.passwordTwo.value) {
+ 				   alert("entered  passwords did not match")
+				   passwordForm.passwordOne.focus()
+				   passwordForm.passwordOne.select()
+  				   return  false
+   		   }
+   		   if  (passwordForm.passwordOne.value.length < 6) {
+  			   alert("Please  enter at least six character password.");
+  			   return  false;
+ 			   }
+   		   return  true 
+			   }
+   </script>
+</head>
+<body bgcolor=white>
+<form action="serverscript.php"  name="passwordForm" id="passwordForm" onSubmit="return  passwordValidate(this)">
+   <p>password: <input type=password  name="passwordOne" id="passwordOne">
+   <p>verify  password: <input type=password name="passwordTwo" id="passwordTwo">
+   <p><input  type=submit value="submit">
+</html>

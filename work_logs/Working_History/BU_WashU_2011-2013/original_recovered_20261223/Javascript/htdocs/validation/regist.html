@@ -1,0 +1,124 @@
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<title>registation form</title>
+</head>
+<body>
+    <div align="center">
+    <table width="700" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+    <td height="90" bgcolor="#99CCFF"><img src="images/bu_home_top.jpg" width="747" height="109" /></td>
+    </tr>
+    <tr>
+    <td height="24" align="center" bgcolor="#99CCFF"><img src="images/bu_home_mid3.jpg" width="372" height="88" /></td>
+    </tr>
+    </table>
+    <table width="700" border="0" cellspacing="0" cellpadding="0">
+    <tr>
+    <td width="140" height="609" valign="top" bgcolor="#33FFCC"><p>&nbsp;</p>
+    <p><a href="index.html" class="navigation">Home</a> </p>
+    <p><a href="location.html" class="navigation">Location</a> </p>
+    <p><a href="contact.html" class="navigation">Contact Us</a> </p>
+    <p><img src="images/bu_home_bot_1.jpg" width="238" height="135" /></p>
+    </td>
+    <td align="center" valign="top" bgcolor="#F7EEDF">
+
+    <h1 align="center">Registration Form </h1>
+    <h3 style="margin-bottom: 0;">Conference Registraton Cost: $200 includes meals.</h3>
+    <h3 style="margin-top: 0;">For Boston University students or alumni there is a discounted rate. Please email to request details. </h3>
+    <h3> Please Enter Your Registration Data</h3>
+    <form action="/insert.php" method="post" name="form1">
+    <table width="614" align="left" >
+    <tr valign="baseline">
+    <td align="right" nowrap><span class="style3">First Name:</span></td>
+    <td width="303" align="left"><div ><input name="First_Name" type="text" value="" size="50" maxlength="50" >
+    </div></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><span class="style3">Last Name:</span></td>
+    <td align="left"><input name="Last_Name" type="text" value="" size="50" maxlength="50" ></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>Business (if applicable)</strong>:</td>
+    <td align="left"><input name="Business" type="text" value="" size="50" maxlength="50"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>Address Line1:</strong></td>
+    <td align="left"><input name="Address_Line1" type="text" value="" size="50" maxlength="50"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>Address Line2:</strong></td>
+    <td align="left"><input name="Address_Line2" type="text" value="" size="50" maxlength="50"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>City:</strong></td>
+    <td align="left"><input name="City" type="text" value="" size="32" maxlength="30"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>State:</strong></td>
+    <td align="left"><input name="State" type="text" value="MA" size="5" maxlength="2"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>Zip:</strong></td>
+    <td align="left"><input name="Zip" type="text" value="" size="10" maxlength="10"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong> Country:</strong></td>
+    <td align="left"><input name="Country" type="text" value="USA" size="32" maxlength="30"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><span class="style3">Email:</span></td>
+    <td align="left"><input name="Email" type="text" value="" size="50" maxlength="50"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><p align="right"><strong>BU School or College Affiliation:</strong></p></td>
+    <td align="left">
+    <strong>
+    <select name="BU_School" id=name="BU_School">
+    <option value="School/College not selected"> </option>
+    <option value="BU Global)">BU Global </option>
+    <option value="Metropolitan College (MET)">Metropolitan College </option>
+    <option value="Corporate Outreach">MET Corporate Outreach </option>
+    <option value="MET Online">MET Online Student </option>
+    <option value="Graduate School of Management (GSM)">Graduate School of Management </option>
+    <option value="School of Management (SMG)">School of Management </option>
+    <option value="College of Arts &amp; Sciences (CAS)">College of Arts &amp; Sciences </option>
+    <option value="BU Engg.">BU Engineering.</option>
+    <option value="BU Staff/Admin/Faculty">BU Staff/Admin/Faculty </option>
+    <option value="Other" selected="selected">Other</option>
+    </select>
+    </strong></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>BUID:</strong></td>
+    <td align="left"><input name="BUID" type="text" value="" size="32" maxlength="15" align="left"></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>Event_Registration:</strong></td>
+    <td align="left"><select name="Event_Registration" id="Event_Registration">
+    <option value="Dec 13-15 2007: PMP Prep Cours">Dec 13-15 2007: PMP Prep Cours</option>
+    <option value="May 11-12 2008 PMP Prep Course">May 11-12 2008 PMP Prep Course</option>
+    </select></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>How did you hear about us?</strong></td>
+    <td align="left"><textarea name="Hear" cols="40" rows="3"></textarea></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right"><strong>Comments/Questions:</strong></td>
+    <td align="left"><textarea name="Comments" cols="40" rows="3"></textarea></td>
+    </tr>
+    <tr valign="baseline">
+    <td nowrap align="right">&nbsp;</td>
+    <td align="left" ><input type="submit" value="Submit" align="left"></td>
+    </tr>
+    <tr valign="baseline">
+    <td colspan="2" align="center" nowrap><span class="style3">*Items in Red are Required </span></td>
+    </tr>
+    </table>
+    <p>&nbsp;Â  </p>
+    <p style="margin-bottom: 0;">
+    <input type="hidden" name="MM_insert" value="form1">
+    </p>
+    </form>
+</html>
