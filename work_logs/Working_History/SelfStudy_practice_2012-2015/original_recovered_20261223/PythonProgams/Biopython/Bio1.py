@@ -1,0 +1,15 @@
+from Bio.Alphabet import IUPAC
+from Bio.Seq import Seq
+first_seq=Seq("GCTATCCATT", IUPAC.unambiguous_dna)
+print(first_seq)
+print(len(first_seq))
+print(first_seq[-2])
+second=Seq("ATACTATTTTTTTTGCTATCCATT", IUPAC.unambiguous_dna)
+second_seq=second.tomutable()
+print(second_seq)
+second_seq.extend("GGGGGGGGG")
+print(second_seq)
+print(second_seq.pop())
+second_seq.pop()
+print(second_seq.pop())
+print(second_seq)

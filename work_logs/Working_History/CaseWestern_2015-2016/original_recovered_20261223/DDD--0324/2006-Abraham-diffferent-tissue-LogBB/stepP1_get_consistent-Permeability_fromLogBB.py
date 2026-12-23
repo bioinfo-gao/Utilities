@@ -1,0 +1,34 @@
+#!/bin/python
+import re,csv
+
+def main(): 
+    
+    Hao_2015_file = open('2006-Abraham_drug_CID.tsv', ) # source file
+    lines2 = Hao_2015_file.readlines() 
+    rows2 = len(lines2)
+    Hao_2015_map_file = open('2006-Abraham_logBB-drug_CID.tsv','w')
+
+    #matched_times = 0
+    for j in range(1, rows2):
+        info = lines2[j].strip()
+        items1  = info.split('\t')
+        Name=items1[1].strip()
+        logBB_1=float(items1[2].strip())
+        CID=items1[0].strip()
+
+        #founded = False
+        if logBB_1 > -1 : 
+            Permeability = 'Y'
+        elif logBB_1 < -1  : 
+            Permeability = 'N'
+        else : 
+            Permeability= None
+        if Permeability != None:
+            Hao_2015_map_file.write(CID+ '\t'+ Name +'\t' + Permeability +'\n')
+                
+        #print(matched_times)
+         
+    Hao_2015_file.close()
+    Hao_2015_map_file.close()
+if __name__ == "__main__": main()
+
