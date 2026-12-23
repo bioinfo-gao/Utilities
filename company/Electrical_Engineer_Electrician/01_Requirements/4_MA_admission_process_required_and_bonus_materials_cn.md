@@ -110,7 +110,49 @@ Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanic
 | 军队服役（DD 214 = Certificate of Release or Discharge from Active Duty，美军退役证明） | "Military: DD 214" | 有栏目；是否额外优先【未公布】 |
 | GAN 测试高分 | [IA："a higher test score will reflect favorably"](https://bostonjatc.com/interested-in-applying/#:~:text=a%20higher%20test%20score%20will%20reflect%20favorably) | 确定有利，是唯一可短期大幅提升的一项 |
 
-**官方没有提到、不要当成加分项写的东西**： - 代数成绩：Boston 的条件里没有。 - OSHA-10 / OSHA-30（OSHA = Occupational Safety and Health Administration，美国职业安全与健康管理局；数字为课时）：官网都没有列。可以填进 PEF 的职业培训栏，但加不加分【未公布】。 - **可以直接考 OSHA-30**：它包含 OSHA-10 全部内容，两者不必都考；10 小时卡不能补课升级成 30 小时卡。 - 限制是时间不是难度：OSHA 规定每天最多计 7.5 小时（在线也一样），OSHA-30 至少 4 天（有机构说 5 天），OSHA-10 至少 2 天；期末考 70% 及格。 - OSHA 把 30 小时课定位为"more appropriate for supervisors or workers with some safety responsibility"，学徒属一线工人，10 已够用；30 在 PEF 里可能显得投入更多【推断】。 - 价格（第三方机构报价，各家不同）：约 \$59（10 小时）/ \$159（30 小时）。 - 建议【推断】：1 月能留出 4–5 天就直接考 30；时间紧就考 10。两者都不要挤占 GAN 备考时间。 - 退伍军人额外加分：官网没写。
+**官方没有提到、不要当成加分项写的东西**：
+
+- 代数成绩：Boston 的条件里没有。
+- OSHA-10 / OSHA-30：官网没有列，加不加分【未公布】。详见下一节。
+- 退伍军人额外加分：官网没写。
+
+### OSHA-10 学什么、对申请帮助多大、为什么不直接学 OSHA-30
+
+OSHA = Occupational Safety and Health Administration（美国职业安全与健康管理局）；10 / 30 是课时数。
+
+**结论：考 OSHA-10 就够，不必直接上 OSHA-30。它对录取的帮助不大【推断】，真正的用处是入行后上工地：麻省法律要求公共工程工地上的雇员开工时已完成至少 10 小时的 OSHA 认可安全课，没有证明的会被立即请离工地。** 这条法律只要求 10 小时，不要求 30。
+
+**学什么**（OSHA 2024 版官方大纲）：
+
+| 部分 | OSHA-10 | OSHA-30 |
+| :--- | :---: | :---: |
+| OSHA 简介：工人权利、雇主责任、如何投诉 | 1 h | 1 h |
+| Focus Four（四大致命危险）：坠落、触电、被物体击中、被夹或被困 | 4 h | 6 h |
+| 个人防护装备 | 0.5 h | 2 h |
+| 健康危害：噪声、化学品、硅尘等 | 0.5 h | 2 h |
+| 安全管理：工地检查、事故调查、开安全会 | — | 2 h |
+| 楼梯与梯子 | 可选修 | 1 h |
+| 选修：脚手架、手动与电动工具、挖掘、起重机等 | 2 h（至少 2 项） | 12 h（至少 6 项） |
+| 机动 | 2 h | 4 h |
+| 官方定位 | 建筑工人 | 负有一定安全责任的工人 |
+| 最少天数（每天最多计 7.5 h） | 2 天 | 4 天 |
+| 价格（第三方报价，各家不同） | 约 \$59–90 | 约 \$159 |
+
+**对申请的帮助**：官网报名条件和 PEF 准备指南都没提 OSHA。写进 PEF 能表明你了解工地、认真准备，但不能替代推荐信、工作经历和 GAN 分数。
+
+**为什么不直接学 OSHA-30**：
+
+1. 多出的 20 小时主要是安全管理和更多选修，面向带班的人，学徒用不上。
+2. 法律只要求 10 小时；PEF 里 30 是否比 10 更有利【未公布】。
+3. 这 20 小时用来练 GAN、找电工承包商写推荐信，对录取更有用【推断】。
+
+时间充裕、想显得投入更多，直接考 30 也可以：它覆盖 10 的必修内容，不必两个都考。
+
+**更正（2026-12-23）**：本文之前写"10 小时卡不能补课升级成 30 小时卡"，**是错的**。官方规定可以升级，条件是：同一位授权讲师教完另外 20 小时，从 10 小时课开课算起 180 天内完成，并交回 10 小时卡。网课能否满足"同一位讲师"，须先问课程机构。
+
+**待确认**：JATC 录取后是否自己安排 OSHA-10，官网未找到说明；它的预学徒项目 [CEPAP](https://bostonjatc.com/cepap/)（Clean Energy Pre-apprenticeship Program，清洁能源预学徒项目）课程里有 OSHA 10。可以打电话问 JATC。
+
+依据：麻省普通法 [c.30 §39S](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30/Section39S)（适用于估价超过 \$10,000 的公共工程）；[OSHA 建筑业课程大纲 2024](https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf)（存档 `90_Official_Sources/18_OSHA_outreach_construction_procedures_2024.pdf`）；[OSHA 培训项目规定 2024](https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf)（存档 `90_Official_Sources/19_OSHA_outreach_program_requirements_2024.pdf`）。
 
 ## 四、要打电话问 JATC 的问题（(617) 436-0980）
 
@@ -121,6 +163,7 @@ Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanic
 3.  大学成绩单必须由学校直接寄送吗？还是可以上传 PDF？
 4.  测试分和 PEF 在总排名里各占多少？（官方可能不答）
 5.  报名有没有数学课程要求（如一年代数）？BU 成绩单需不需要显示特定课程？（预期答案：没有；官网条件未列）
+6.  录取后 JATC 会不会安排 OSHA-10？需要自己提前考吗？
 
 ## 五、学徒期间多久上一次课：每周一天还是每两周一天？
 

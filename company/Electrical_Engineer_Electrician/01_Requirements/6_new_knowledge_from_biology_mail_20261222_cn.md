@@ -13,7 +13,7 @@
 
 | 要求 | 本目录原有记载 | 邮件中的说法 |
 | :--- | :---: | :---: |
-| 学历 | 副学士及以上，硕士满足（`1_MA_electrician_requirements_cn.md` 第 28 行） | BU MS 可代替高中文凭（图 09） |
+| 学历 | 副学士及以上，硕士满足（`1_MA_electrician_requirements_cn.md`「报名 JATC 的条件」） | BU MS 可代替高中文凭（图 09） |
 | 年龄 | ≥18，无上限 | 50 岁可报，无上限（图 08） |
 | 申请费 | $50，不退 | $50/人（图 07、26） |
 | 录取方式 | 测试分 + PEF 排名，没有面试（`02_Application_Steps`） | 取消面对面面试，由 GAN Human Resources 打分（图 22） |
@@ -38,7 +38,7 @@
 | 项目 | AI 说法 | 本目录资料 | 依据 |
 | :--- | :---: | :---: | :---: |
 | 上课频率 | 每两周 1 整天，每年 22–23 天（图 11、13） | 每周 1 天 | 官网原文 "One day per week"（`90_Official_Sources/3_JATC_interested_in_applying.html`）。**2026-12-22 已查实际课表解决**：规则是每周一天，但常跳周，每年约 22 天——"每年 22–23 天"对，"每两周"不对。详见 `4_MA_admission_process_required_and_bonus_materials_cn.md` 第五节 |
-| 课堂总学时 | 5 年共 900 h（图 11） | 1,000 h（本目录第 21 行） | **2026-12-22 已查实：1,000 h 是官网原文**——"1,000 hours of intensive classroom instruction"（[官网原句](https://bostonjatc.com/interested-in-applying/#:~:text=1%2C000%20hours%20of%20intensive%20classroom%20instruction)，存档 `90_Official_Sources/3_JATC_interested_in_applying.html`）；2018 指南写 1050 h；900 h 是 2018 指南里 Local 96/7/99 的数字，不是 Boston |
+| 课堂总学时 | 5 年共 900 h（图 11） | 1,000 h（`1_MA_electrician_requirements_cn.md`「JATC 学徒项目」一节） | **2026-12-22 已查实：1,000 h 是官网原文**——"1,000 hours of intensive classroom instruction"（[官网原句](https://bostonjatc.com/interested-in-applying/#:~:text=1%2C000%20hours%20of%20intensive%20classroom%20instruction)，存档 `90_Official_Sources/3_JATC_interested_in_applying.html`）；2018 指南写 1050 h；900 h 是 2018 指南里 Local 96/7/99 的数字，不是 Boston |
 | 学历附加条件 | 另需"一年高中代数 C 以上"（图 08、09） | 无此要求 | 官网学历条款只列文凭类型，未提代数课（[官网报名条件](https://bostonjatc.com/interested-in-applying/#:~:text=In%20order%20to%20apply%2C%20you%20must%20meet%20the%20following%20requirements)，全页无 algebra）；详见 `4_MA_admission_process_required_and_bonus_materials_cn.md` |
 
 ## 四、附带结论（非要求类）

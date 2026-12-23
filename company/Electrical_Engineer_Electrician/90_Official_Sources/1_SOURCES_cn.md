@@ -17,6 +17,9 @@
 | 14_JATC_class_schedule_EL4_full_2026-27.pdf | https://bostonjatc.com/wp-content/uploads/EL-4-Full-Schedule.pdf | 官方，2026-12-22 下载；四年级全年各组上课日 |
 | 15_PSI_MA_electrician_exam_bulletin_effective_20260930.pdf | https://test-takers.psiexams.com/api/content/bulletin/493 | 官方考试须知 |
 | 16_NEBF_SPD_202501.pdf | https://www.nebf.com/assets/1/7/NEBF_NEIB_SPD_Summary_Plan_Description_January2025.pdf | 全国养老基金官方 |
+| 17_JATC_license_application_info.html | https://bostonjatc.com/apprentice-information/license-application-info/ | 官方，2026-12-23 下载；学徒何时、如何申请执照，考照与升级工资的关系 |
+| 18_OSHA_outreach_construction_procedures_2024.pdf | https://www.osha.gov/sites/default/files/OTP_Construction_Procedures_2024.pdf | 官方，2026-12-23 下载；OSHA（Occupational Safety and Health Administration，美国职业安全与健康管理局）10/30 小时建筑课大纲 |
+| 19_OSHA_outreach_program_requirements_2024.pdf | https://www.osha.gov/sites/default/files/OTP_Requirements_2024.pdf | 官方，2026-12-23 下载；每日课时上限、10 升 30 的条件 |
 
 法规网页（未另存）：
 - M.G.L.（Massachusetts General Laws，麻省普通法） c.141 §1A（学徒豁免执照）https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter141/Section1A
