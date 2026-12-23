@@ -7,10 +7,10 @@
 
 ## 结论
 
-1. **26 张图全是小T 与 Google AI 的对话截图，没有官方原件。** 下表凡标"官方确认"的条目，都是我拿 `90_Official_Sources/` 里的 JATC 官网存档逐条核对过的；其余只是 AI 说法。
-2. **学历这一项不用再担心**：JATC 官网的学历要求写的是"High School Diploma / GED or HiSet / **Two-year Associates Degree or Higher**"，BU 硕士直接满足。官网**没写**"一年高中代数 C 以上"，这是 AI 加的条件。
+1. **26 张图全是小T 与 Google AI 的对话截图，没有官方原件。** 下表凡标"官方确认"的条目，都是我拿 `90_Official_Sources/` 里的 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）官网存档逐条核对过的；其余只是 AI 说法。
+2. **学历这一项不用再担心**：JATC 官网的学历要求写的是"High School Diploma / GED or HiSet / **Two-year Associates Degree or Higher**"（GED = General Educational Development，高中同等学历考试；HiSET = High School Equivalency Test，另一种高中同等学历考试），BU（Boston University，波士顿大学）硕士直接满足。官网**没写**"一年高中代数 C 以上"，这是 AI 加的条件。
 3. **有两处 AI 说法与官方不符**：上课频率（官方是**每周 1 天**，AI 说每两周 1 天），以及录取名额（AI 给了两个不同的数）。
-4. **新增可执行事项**：OSHA-10（约 $60–90，10 小时在线）；BU 官方成绩单须由 BU 直接发给 JATC；店长推荐信；小T 本人也打算同时申请（图 26 "夫妻俩同时递交"）。
+4. **新增可执行事项**：OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局）（约 $60–90，10 小时在线）；BU 官方成绩单须由 BU 直接发给 JATC；店长推荐信；小T 本人也打算同时申请（图 26 "夫妻俩同时递交"）。
 
 ## 一、核对表
 
@@ -21,7 +21,7 @@
 | BU 硕士可代替高中文凭 | 图 09 | 官网："Two-year Associates Degree or Higher" 即可 | **官方确认** |
 | 另需"一年高中代数 C 以上" | 图 08、09 | 官网学历条款中无此要求 | 官网未见，不必据此补材料 |
 | 年龄无上限、只需满 18 岁 | 图 08 | 官网："Must turn 18 by August 31, 2027" | 一致 |
-| 不设面对面面试，改为 PEF 由 GAN 打分 | 图 22 | 官网："In lieu of in-person interviews, applicants will be required to complete a PEF … evaluated by GAN Human Resources" | **官方确认**；图 06、10、12 说的"面试问答"因此不适用，可改作 PEF 写作素材 |
+| 不设面对面面试，改为 PEF（Personal Experience Form，个人经历表）由 GAN 打分 | 图 22 | 官网："In lieu of in-person interviews, applicants will be required to complete a PEF … evaluated by GAN Human Resources" | **官方确认**；图 06、10、12 说的"面试问答"因此不适用，可改作 PEF 写作素材 |
 | GAN 能力测试 3 小时，在 194 Freeport St 线下考，3–4 月 | 图 22 | 官网："The 3-hour test will be conducted in-person at the JATC, 194 Freeport Street" | **官方确认** |
 | 5 个模块，禁用计算器 | 图 22、聊天 14:23 | 官网："assess basic math, reading, and spatial skills"；模块名见 `06_Aptitude_Test` 样题 | 方向一致；"无及格线"未核实 |
 | 上课频率：每两周 1 整天，每年 22–23 天 | 图 11、13 | 官网："**One day per week**, you attend classes … at the Greater Boston JATC Training Center" | **不一致，以官方"每周 1 天"为准** |
@@ -41,7 +41,7 @@
 3. **推荐信**：小T 让店长写；AI 建议 1–2 封前雇主推荐信。与 `09_tmp/` 的前经理推荐信合起来正好两封。
 4. **PEF 素材**：图 10 的"为什么转行"答法（解决物理世界问题、debugging 与 troubleshooting 相通）、图 25 的"成熟完整职业履历"，可写进 PEF 的经历描述。
 5. **小T 也申请**：图 26 建议夫妻两人都报（$50/人）。小T 本人在聊天里说"你报名我就不用学了"，**她报不报需你们商量**。
-6. **备选路线**：IEC New England、CITC（非工会学徒）；或去 103 签约承包商做 Material Handler / Warehouse / Driver 拿内部推荐，明年再申。与 `04_Other_Routes/1_backup_routes_cn.md` 可合并。
+6. **备选路线**：IEC（Independent Electrical Contractors，独立电气承包商协会） New England、CITC（Construction Industry Training Council，建筑业培训机构）（非工会学徒）；或去 103 签约承包商做 Material Handler / Warehouse / Driver 拿内部推荐，明年再申。与 `04_Other_Routes/1_backup_routes_cn.md` 可合并。
 7. **入行准备**：手工具约 $200–400 自备；工地 6:00–7:00 开工，需自己解决通勤；工装靴、护膝。
 
 ## 三、只是 AI 或小T 的判断（不是事实）

@@ -21,9 +21,9 @@
 | 经理 | 姓名、当时职称、共事起止年月、现联系方式 |
 
 ## 填写位置与口径
-- PEF "Other work experience"：写在 Athenomics 那一行下，3–4 条；**不填进 Electrical or construction work，不附 Form 272**。
+- PEF（Personal Experience Form，个人经历表） "Other work experience"：写在 Athenomics 那一行下，3–4 条；**不填进 Electrical or construction work，不附 Form 272**。
 - PEF "What I bring"：替换原括号 `[Laboratory bench work…]` / `[Home wiring…]`。
-- 定性：IT 与低压设备安装、故障排查，**不是**受州执照管辖的建筑布线。
+- 定性：IT（Information Technology，信息技术）与低压设备安装、故障排查，**不是**受州执照管辖的建筑布线。
 
 ## PEF 条目草稿（只用已确认事实，细节待补）
 - Installed and configured a dual-uplink internet connection at the office router [year; failover/load-balancing].

@@ -3,7 +3,7 @@
 ## 必备
 - [ ] 住址在 Local 103 管辖城镇（建议备驾照或账单作证明；官网未要求上传）
 - [ ] 合法工作证件（美国护照 / 绿卡 / EAD（Employment Authorization Document，工作许可卡））
-- [ ] 学历成绩单：Boston University (MS 2013)、University of Iowa (PhD 2007)
+- [ ] 学历成绩单：Boston University （MS = Master of Science，理学硕士，2013）、University of Iowa (PhD 2007)
 - [ ] 支付卡（$50）
 - [ ] 常用邮箱
 - [ ] PEF（Personal Experience Form，个人经历表），网上填写

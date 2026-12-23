@@ -5,18 +5,18 @@
 
 ## 结论
 
-1. **资格要求没有任何变化。** 学历（副学士及以上，BU 硕士满足）、年龄、$50 申请费、能力测试无最低分，本目录 `1_MA_electrician_requirements_cn.md` 早已按官方写明。邮件只是从侧面印证。
-2. **真正新增的是 7 条操作性知识**（见第二节），主要是：成绩单要由学校直接发给 JATC、OSHA-10、入行后的派工方式和自备工具。这 7 条**均为 AI 说法，未经官方核实**。
+1. **资格要求没有任何变化。** 学历（副学士及以上，BU（Boston University，波士顿大学）硕士满足）、年龄、$50 申请费、能力测试无最低分，本目录 `1_MA_electrician_requirements_cn.md` 早已按官方写明。邮件只是从侧面印证。
+2. **真正新增的是 7 条操作性知识**（见第二节），主要是：成绩单要由学校直接发给 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）、OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局）、入行后的派工方式和自备工具。这 7 条**均为 AI 说法，未经官方核实**。
 3. **有 3 处 AI 说法与本目录资料冲突**，均以本目录原有资料为准（见第三节）。
 
 ## 一、邮件印证了的已有要求（无需改动）
 
 | 要求 | 本目录原有记载 | 邮件中的说法 |
 | :--- | :---: | :---: |
-| 学历 | 副学士及以上，硕士满足（`1_MA_electrician_requirements_cn.md`「报名 JATC 的条件」） | BU MS 可代替高中文凭（图 09） |
+| 学历 | 副学士及以上，硕士满足（`1_MA_electrician_requirements_cn.md`「报名 JATC 的条件」） | BU MS（Master of Science，理学硕士）可代替高中文凭（图 09） |
 | 年龄 | ≥18，无上限 | 50 岁可报，无上限（图 08） |
 | 申请费 | $50，不退 | $50/人（图 07、26） |
-| 录取方式 | 测试分 + PEF 排名，没有面试（`02_Application_Steps`） | 取消面对面面试，由 GAN Human Resources 打分（图 22） |
+| 录取方式 | 测试分 + PEF（Personal Experience Form，个人经历表）排名，没有面试（`02_Application_Steps`） | 取消面对面面试，由 GAN Human Resources 打分（图 22） |
 | 能力测试 | 无最低分，计入排名 | 5 个模块，全程禁用计算器，无及格线（图 22） |
 | 驾照 | JATC 要求页没列，Local 103 官网列了 | 列为基本条件（图 08） |
 | 学徒时薪 | 第 1 阶段 $27.51 … Journeyman $68.78（`03_Pay_and_Retirement`） | 同一张 10 阶段表（图 01–03） |
@@ -44,4 +44,4 @@
 ## 四、附带结论（非要求类）
 
 - 小T 在 AI 对话里提到"夫妻俩同时递交"（图 26），她本人是否申请需商量。
-- 若首年未录取的备选：IEC New England、CITC（非工会学徒），或去 103 签约承包商做 Material Handler / Warehouse / Driver（图 26）。对应 `04_Other_Routes/1_backup_routes_cn.md`。
+- 若首年未录取的备选：IEC（Independent Electrical Contractors，独立电气承包商协会） New England、CITC（Construction Industry Training Council，建筑业培训机构）（非工会学徒），或去 103 签约承包商做 Material Handler / Warehouse / Driver（图 26）。对应 `04_Other_Routes/1_backup_routes_cn.md`。

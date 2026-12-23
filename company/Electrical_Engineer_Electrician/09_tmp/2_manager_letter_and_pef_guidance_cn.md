@@ -1,4 +1,4 @@
-# 前经理推荐信与 PEF 写法：三处调整 + 待补事实（2026-12-21）
+# 前经理推荐信与 PEF（Personal Experience Form，个人经历表）写法：三处调整 + 待补事实（2026-12-21）
 
 > 来源：对话中的建议原文，逐字存档。前提：用户是 Athenomics 兼职合同工，原经理已离职。
 > 对应材料：`1_hardware_experience_notes_cn.md`（硬件事实）、`3_recommendation_request_to_former_manager_en.md`（邮件草稿）。
