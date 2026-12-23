@@ -6,7 +6,7 @@
 
 | 部分 | 含义 | 查证 |
 |:--------------------|:------------------------:|:------------------------:|
-| **IBEW** | International Brotherhood of Electrical Workers，北美（美国 + 加拿大）电工工会的总会，1891 年成立 | 2027 报名海报上的 IBEW 徽章印有 "ORGANIZED NOV. 28, 1891"：[海报](https://bostonjatc.com/wp-content/uploads/JATC-2027-APPLICATIONS-FOR-APPRENTICESHIP.png)（存档 `90_Official_Sources/JATC_2027_application_flyer.png`） |
+| **IBEW** | International Brotherhood of Electrical Workers，北美（美国 + 加拿大）电工工会的总会，1891 年成立 | 2027 报名海报上的 IBEW 徽章印有 "ORGANIZED NOV. 28, 1891"：[海报](https://bostonjatc.com/wp-content/uploads/JATC-2027-APPLICATIONS-FOR-APPRENTICESHIP.png)（存档 `90_Official_Sources/2_JATC_2027_application_flyer.png`） |
 | **合起来** | 大波士顿地区的电工工会分会；官网写 "Powering Boston Since 1900"，总部 256 Freeport St, Dorchester | [ibew103.com](https://ibew103.com/)（页眉与页脚） |
 | **管辖范围** | 只收住在其辖区城镇内的申请人（报名条件第 7 条） | [官网原句："live within the area covered by Local 103"](https://bostonjatc.com/interested-in-applying/#:~:text=live%20within%20the%20area%20covered%20by%20Local%20103)；[城镇表 PDF](https://bostonjatc.com/wp-content/uploads/2014/09/Area-Covered-By-Local-103.pdf) |
 
@@ -24,7 +24,7 @@
 
 **对你的含义**：报名、PEF（Personal Experience Form）、考试、上课的问题都找 JATC；录取以后，入会和会费的事找 Local 103。
 
-**与报名的关系**：学徒项目由 Local 103 与 NECA 波士顿分会(bostonneca.org)**共同**办，由二者合设的 JATC 负责招生和上课；录取后受雇于 Local 103 的签约承包商，同时入会、交会费。三个网站各管哪段见 `01_Requirements/three_official_websites_explained_cn.md`。麻州其他地区是别的分会（如 Worcester 是 Local 96、Springfield 是 Local 7），各自招生、规则不同。
+**与报名的关系**：学徒项目由 Local 103 与 NECA 波士顿分会(bostonneca.org)**共同**办，由二者合设的 JATC 负责招生和上课；录取后受雇于 Local 103 的签约承包商，同时入会、交会费。三个网站各管哪段见 `01_Requirements/3_three_official_websites_explained_cn.md`。麻州其他地区是别的分会（如 Worcester 是 Local 96、Springfield 是 Local 7），各自招生、规则不同。
 
 > 核对日期：2026-12-22。依据：bostonjatc.com 官网当日在线页面（与 2026-12-20 存档 `90_Official_Sources/` 一致）、官方 PEF（Personal Experience Form，个人经历表）准备指南、electrical training ALLIANCE（全国电气培训联盟，简称 ETA）官网。文中 7 个官方链接于 2026-12-22 实测均可打开（HTTP（HyperText Transfer Protocol）状态码 200）。 标注：**【官方】** = 官方原文可查（附链接 + 英文原句）；**【推断】** = 我的判断；**【未公布】** = 官方没写，需打电话问。 **查证方法**：网页链接带 `#:~:text=`，在 Chrome / Edge 中点开会直接跳到并高亮原句；PDF（Portable Document Format）链接注明页码，打开后 Ctrl+F 搜英文原句即可。
 
@@ -68,7 +68,7 @@
 
 ### GAN 能力测试的五个模块（【官方】）
 
-Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanical Reasoning（[IA："The test consists of five areas"](https://bostonjatc.com/interested-in-applying/#:~:text=The%20test%20consists%20of%20five%20areas)）。 官网说它测"basic math, reading, and spatial skills"。官方样题与备考计划见 `06_Aptitude_Test/aptitude_test_prep_cn.md`。
+Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanical Reasoning（[IA："The test consists of five areas"](https://bostonjatc.com/interested-in-applying/#:~:text=The%20test%20consists%20of%20five%20areas)）。 官网说它测"basic math, reading, and spatial skills"。官方样题与备考计划见 `06_Aptitude_Test/1_aptitude_test_prep_cn.md`。
 
 ### 对照：ETA（原 NJATC）全国模板（不适用于 Boston，仅供识别）
 
@@ -87,7 +87,7 @@ Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanic
 | 居住地 | 住在 Local 103 管辖城镇内 | 见【城镇】（2014 年版） | [IA："live within the area covered by Local 103"](https://bostonjatc.com/interested-in-applying/#:~:text=live%20within%20the%20area%20covered%20by%20Local%20103)；[城镇表 PDF](https://bostonjatc.com/wp-content/uploads/2014/09/Area-Covered-By-Local-103.pdf) |
 | 工作资格 | 在美国合法工作 | 待你确认证件 | [IA："legally eligible to work in the United States"](https://bostonjatc.com/interested-in-applying/#:~:text=legally%20eligible%20to%20work%20in%20the%20United%20States) |
 | 邮箱 + 电脑上网 | 有效邮箱；录取后需能上网用电脑 | — | [IA："must have a valid email address"](https://bostonjatc.com/interested-in-applying/#:~:text=Applicants%20must%20have%20a%20valid%20email%20address) |
-| PEF | 必交，网上填写并上传附件 | 草稿见 `05_Application_Materials/PEF_draft_en.md` | [IA："It is a mandatory part of the application process"](https://bostonjatc.com/interested-in-applying/#:~:text=It%20is%20a%20mandatory%20part%20of%20the%20application%20process) |
+| PEF | 必交，网上填写并上传附件 | 草稿见 `05_Application_Materials/1_PEF_draft_en.md` | [IA："It is a mandatory part of the application process"](https://bostonjatc.com/interested-in-applying/#:~:text=It%20is%20a%20mandatory%20part%20of%20the%20application%20process) |
 | 参加 GAN 测试 | 按邮件分配的时间到场 | — | [IA："must attend their scheduled test"](https://bostonjatc.com/interested-in-applying/#:~:text=Applicants%20must%20attend%20their%20scheduled%20test) |
 | 药检 | 上岗前通过，学徒期间随机抽检 | — | [IA："Must be able to pass a drug test"](https://bostonjatc.com/interested-in-applying/#:~:text=Must%20be%20able%20to%20pass%20a%20drug%20test) |
 
@@ -148,12 +148,12 @@ Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanic
 
 ## 本地存档（官网改版或下线时用）
 
-- 【IA】→ `90_Official_Sources/JATC_interested_in_applying.html`（2026-12-20 下载）
-- 【CA】→ `90_Official_Sources/JATC_current_applicants.html`
-- 【PEF】→ `90_Official_Sources/JATC_PEF_preparation.pdf`
-- 【海报】→ `90_Official_Sources/JATC_2027_application_flyer.png`
-- 【城镇】→ `90_Official_Sources/JATC_area_covered_towns.pdf`
-- 【2018指南】→ `90_Official_Sources/MA_union_trade_apprentice_guide.pdf`
+- 【IA】→ `90_Official_Sources/3_JATC_interested_in_applying.html`（2026-12-20 下载）
+- 【CA】→ `90_Official_Sources/4_JATC_current_applicants.html`
+- 【PEF】→ `90_Official_Sources/6_JATC_PEF_preparation.pdf`
+- 【海报】→ `90_Official_Sources/2_JATC_2027_application_flyer.png`
+- 【城镇】→ `90_Official_Sources/5_JATC_area_covered_towns.pdf`
+- 【2018指南】→ `90_Official_Sources/9_MA_union_trade_apprentice_guide.pdf`
 - 【ETA】未存档（2026-12-22 在线读取）
-- EL 1 第一学期课表 → `90_Official_Sources/JATC_class_schedule_EL1_semester1_2026-27.pdf`（2026-12-22 下载，PDF 内建日期 2026-08-19）
-- EL 4 全年课表 → `90_Official_Sources/JATC_class_schedule_EL4_full_2026-27.pdf`（2026-12-22 下载，PDF 内建日期 2026-08-18）
+- EL 1 第一学期课表 → `90_Official_Sources/13_JATC_class_schedule_EL1_semester1_2026-27.pdf`（2026-12-22 下载，PDF 内建日期 2026-08-19）
+- EL 4 全年课表 → `90_Official_Sources/14_JATC_class_schedule_EL4_full_2026-27.pdf`（2026-12-22 下载，PDF 内建日期 2026-08-18）

@@ -1,7 +1,7 @@
 # Biology 邮件整理：「小T」与「ZG」2026-12-20 聊天记录（整理日 2026-12-22，含 26 张图片）
 
 > 来源：biology.gao@gmail.com 最新一封（UID `1a29fc4fae2373b0`，QQ 聊天记录导出，邮件日期 2026-12-23 06:00 +0800）。
-> 文字原文：`raw/chat_XiaoT_ZG_20261220_raw_cn.md`；26 张图片：`raw/images/`；逐张转录：`raw/images_transcript_cn.md`。
+> 文字原文：`raw/1_chat_XiaoT_ZG_20261220_raw_cn.md`；26 张图片：`raw/images/`；逐张转录：`raw/2_images_transcript_cn.md`。
 > 对话人：ZG = 用户；小T = 用户的妻子（图 08、23 中她向 AI 提问"我老公50岁了"）。
 > 本文旧版（只读了文字、误称"截图空白"）见 git 提交 `4297ca2`。
 
@@ -41,7 +41,7 @@
 3. **推荐信**：小T 让店长写；AI 建议 1–2 封前雇主推荐信。与 `09_tmp/` 的前经理推荐信合起来正好两封。
 4. **PEF 素材**：图 10 的"为什么转行"答法（解决物理世界问题、debugging 与 troubleshooting 相通）、图 25 的"成熟完整职业履历"，可写进 PEF 的经历描述。
 5. **小T 也申请**：图 26 建议夫妻两人都报（$50/人）。小T 本人在聊天里说"你报名我就不用学了"，**她报不报需你们商量**。
-6. **备选路线**：IEC New England、CITC（非工会学徒）；或去 103 签约承包商做 Material Handler / Warehouse / Driver 拿内部推荐，明年再申。与 `04_Other_Routes/backup_routes_cn.md` 可合并。
+6. **备选路线**：IEC New England、CITC（非工会学徒）；或去 103 签约承包商做 Material Handler / Warehouse / Driver 拿内部推荐，明年再申。与 `04_Other_Routes/1_backup_routes_cn.md` 可合并。
 7. **入行准备**：手工具约 $200–400 自备；工地 6:00–7:00 开工，需自己解决通勤；工装靴、护膝。
 
 ## 三、只是 AI 或小T 的判断（不是事实）
@@ -52,4 +52,4 @@
 
 ## 四、待办
 
-见 `action_items_from_mail_cn.md`。
+见 `2_action_items_from_mail_cn.md`。

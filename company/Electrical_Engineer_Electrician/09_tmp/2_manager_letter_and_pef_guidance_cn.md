@@ -1,14 +1,14 @@
 # 前经理推荐信与 PEF 写法：三处调整 + 待补事实（2026-12-21）
 
 > 来源：对话中的建议原文，逐字存档。前提：用户是 Athenomics 兼职合同工，原经理已离职。
-> 对应材料：`hardware_experience_notes_cn.md`（硬件事实）、`recommendation_request_to_former_manager_en.md`（邮件草稿）。
+> 对应材料：`1_hardware_experience_notes_cn.md`（硬件事实）、`3_recommendation_request_to_former_manager_en.md`（邮件草稿）。
 
 明白，那我上次的第 4 点不成立，可以去掉。你是兼职合同工，不存在"与现职冲突"的问题。经理已离职也不影响写信，推荐信本来就是个人出具的。
 
 按这个情况，有三处要调整：
 
 1. **署名和身份。** 信里要写明他当时的职务、和你共事的起止时间，以及他现在的联系方式（私人邮箱或电话）。离职后评审若要核实，得能找到他。
-2. **PEF 里别写"独立合同工"之外的暗示。** `PEF_draft_en.md` 现在写的是"Manager, Principal Scientist AI & Omics, Athenomics, LLC (independent contractor)"，这是对的。硬件工作就作为这个职位下的职责来写，不要另立一份"硬件工程师"工作。
+2. **PEF 里别写"独立合同工"之外的暗示。** `1_PEF_draft_en.md` 现在写的是"Manager, Principal Scientist AI & Omics, Athenomics, LLC (independent contractor)"，这是对的。硬件工作就作为这个职位下的职责来写，不要另立一份"硬件工程师"工作。
 3. **经理的信是备份，不是主力。** 如果还认识电气或建筑承包商、社区动手志愿团体的人，那样的信排序更高。你有这封做保底，其余的是加分。
 
 下一步需要你给我几条具体事实，我才能写进 PEF 和邮件草稿。每条一两句话就够，不用成文：

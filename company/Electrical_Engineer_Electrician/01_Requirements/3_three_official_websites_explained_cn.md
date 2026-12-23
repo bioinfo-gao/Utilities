@@ -14,13 +14,13 @@
 
 ## 为什么是三个主体
 
-1. **学徒培训由"联合委员会"办，不由工会单独办。** 2027 报名海报上三个徽标并排：IBEW Local 103、Greater Boston JATC、NECA Boston Chapter（National Electrical Contractors Association，全国电气承包商协会）。JATC 是工会与承包商协会共同出资、共同管理的培训机构，所以有自己的网站、地址和电话。【官方：海报 `90_Official_Sources/JATC_2027_application_flyer.png`】
+1. **学徒培训由"联合委员会"办，不由工会单独办。** 2027 报名海报上三个徽标并排：IBEW Local 103、Greater Boston JATC、NECA Boston Chapter（National Electrical Contractors Association，全国电气承包商协会）。JATC 是工会与承包商协会共同出资、共同管理的培训机构，所以有自己的网站、地址和电话。【官方：海报 `90_Official_Sources/2_JATC_2027_application_flyer.png`】
 2. **工会管的是"成为会员之后"的事。** ibew103.com 的栏目是会费、book 登记、Health & Welfare、承包商名录；它在 About 下链接到 bostonjatc.com，FAQ（Frequently Asked Questions，常见问题）只写"Apprenticeship applications are taken once a year in January"，**不讲怎么报名**。【官方：ibew103.com】
 3. **JATC 不自己写报名系统，而是租用 TradeSchool Inc. 的平台。** 证据：
    - bostonjatc.com "Current Applicants" 页上 "Click Here to log in to your account" 的链接**正是**这个 tradeschoolinc 地址。【官方，存档 HTML（HyperText Markup Language，网页文件）可查】
    - 官网要求申请人把 **Messaging@secure.tradeschoolinc.com** 加入白名单，邮件副本在 "MY ACCOUNT → MESSAGES"。【官方】
    - 登录页页脚 "Copyright © 2026, TradeSchool Inc."，页头写 JATC of Greater Boston, 194 Freeport Street。【官方】
-   - 网址里的 `ibeweducation-com` 是 JATC 的**旧域名** ibeweducation.com（2018 年麻州指南里 JATC 培训主任的邮箱就是 @ibeweducation.com）。【官方：`MA_union_trade_apprentice_guide.pdf` 第 13 页】
+   - 网址里的 `ibeweducation-com` 是 JATC 的**旧域名** ibeweducation.com（2018 年麻州指南里 JATC 培训主任的邮箱就是 @ibeweducation.com）。【官方：`9_MA_union_trade_apprentice_guide.pdf` 第 13 页】
 
 ## 两套地址和电话，别打错
 
@@ -50,7 +50,7 @@
 - 登录页写的是 "Local 103 Member Login"，申请人与在读学徒是否用同一个入口：**未核实**；官网 Current Applicants 页确实把申请人指向这里。
 
 ## 来源
-- https://bostonjatc.com/apply-for-apprenticeship/ 、https://bostonjatc.com/current-applicants/ （2026-12-22 在线读取；存档 `90_Official_Sources/JATC_current_applicants.html`）
+- https://bostonjatc.com/apply-for-apprenticeship/ 、https://bostonjatc.com/current-applicants/ （2026-12-22 在线读取；存档 `90_Official_Sources/4_JATC_current_applicants.html`）
 - https://ibew103.com/ （2026-12-22 在线读取，未存档）
 - https://secure.tradeschoolinc.com/v5/ibeweducation-com/login/index.php （2026-12-22 在线读取，未存档）
-- `90_Official_Sources/JATC_2027_application_flyer.png`、`90_Official_Sources/MA_union_trade_apprentice_guide.pdf`
+- `90_Official_Sources/2_JATC_2027_application_flyer.png`、`90_Official_Sources/9_MA_union_trade_apprentice_guide.pdf`

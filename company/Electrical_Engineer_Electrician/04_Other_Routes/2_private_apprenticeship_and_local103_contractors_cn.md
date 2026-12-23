@@ -8,7 +8,7 @@
 1. **"CITC"在新英格兰不存在。** 叫 CITC（Construction Industry Training Council）的是**华盛顿州**和**科罗拉多州**的机构，与麻州无关。波士顿一带的非工会电工学徒只有两条：**ABC Massachusetts（ABC = Associated Builders and Contractors，非工会承包商协会；课由 Gould Construction Institute 上）** 和 **IEC New England（IEC = Independent Electrical Contractors，独立电气承包商协会）**。你听到的"CITC"很可能指的是 ABC 这一路【推断】。
 2. **IEC New England 对你不现实：课只在康州 Rocky Hill 上**（离波士顿约 2 小时车程）。
 3. **ABC / Gould 是波士顿一带唯一可行的非工会学徒课**：晚上上课，每周 2 晚，Billerica / Canton / Medford 等地或在线；官方课程页每级学费 $3,110；**但必须先有一家雇主当担保人**，学校不派工作。
-4. **Local 103 签约承包商：工会官网名录共 211 家，其中电气类 191 家**，我已整理成表 `local103_contractor_directory_20261222.csv`（同目录）。
+4. **Local 103 签约承包商：工会官网名录共 211 家，其中电气类 191 家**，我已整理成表 `3_local103_contractor_directory_20261222.csv`（同目录）。
 5. **仓库/司机岗位**：查到一份签约承包商（Gaston Electrical）的司机招聘原文——要求 1–3 年仓库送货经验、能考 DOT（Department of Transportation，美国交通部）驾照、高中学历、能搬 50 磅，早 5 点上班。**这类岗位是否属于 Local 103 工会、能否直接转成学徒：没有官方说法【未核实】。**它对申请的真正价值是：在电气承包商那里工作，能拿到 PEF（Personal Experience Form，个人经历表）里**优先级最高的"电气承包商推荐信"**。
 
 ## 一、非工会学徒
@@ -41,7 +41,7 @@
 | 审批 | 页面只提到康州学徒机构批准；**是否计入麻州执照课时：未写** | 【官方】Overview【未写】 |
 | 联系 | 860-563-4953 | 【官方】 |
 
-**判断【推断】**：通勤到康州每周上课、且麻州课时认可没写明，对住波士顿的你不划算，排在 ABC 和 Wentworth 夜校（见 `backup_routes_cn.md`）之后。
+**判断【推断】**：通勤到康州每周上课、且麻州课时认可没写明，对住波士顿的你不划算，排在 ABC 和 Wentworth 夜校（见 `1_backup_routes_cn.md`）之后。
 
 ### 3. CITC（不适用）
 - [CITC of Washington](https://www.citcwa.org/)（华盛顿州 Bellevue）、[CITC Denver](https://citcincclasses.org/)（科罗拉多）。都不在新英格兰，也不计麻州执照。
@@ -50,7 +50,7 @@
 
 **官方名录**：[ibew103.com/directory](https://ibew103.com/directory/)（工会官网，可按 Electrical / Telecommunications 和首字母筛选）。
 - 2026-12-22 抓取：共 **211** 家；标为电气的 **191** 家（其中 139 家电气 + 通信都做），只做通信 18 家，未标 2 家。
-- 完整表：`04_Other_Routes/local103_contractor_directory_20261222.csv`（公司名、类别、地址、电话、负责人）。
+- 完整表：`04_Other_Routes/3_local103_contractor_directory_20261222.csv`（公司名、类别、地址、电话、负责人）。
 - 数据注意：`1 Test Corp.` 地址与 Dagle Electrical 相同，像网站测试条目；`McDonald Electrical Corporation` 出现两次。已在 CSV（Comma-Separated Values，逗号分隔表格）的 note 列标出前者。
 - 另一个名录：NECA（National Electrical Contractors Association，全国电气承包商协会）波士顿分会 [Find a Contractor](https://www.bostonneca.org/find-a-contractor/)（承包商协会，成员与签约名单高度重合但不一定相同【推断】）。
 
@@ -71,7 +71,7 @@
 **波士顿一带其他同类岗位的一般要求【第三方】**（[Indeed 搜索页](https://www.indeed.com/q-electrical-warehouse-l-boston,-ma-jobs.html)）：多数厢式货车岗位不要 CDL（Commercial Driver's License，商用驾照），只要普通 D 类驾照；少数要 B 类 CDL；常要求叉车。电料批发商（不是承包商）的仓库岗时薪见过 $19 一例。
 
 **对你的意义和局限【推断】**：
-- **好处**：在电气承包商工作，可请主管写 PEF 中优先级最高的推荐信（官方 PEF 指南："Electrical contractor (highest preference)"，见 `01_Requirements/MA_admission_process_required_and_bonus_materials_cn.md`）；也能写进 PEF 的 Other Work Experience。
+- **好处**：在电气承包商工作，可请主管写 PEF 中优先级最高的推荐信（官方 PEF 指南："Electrical contractor (highest preference)"，见 `01_Requirements/4_MA_admission_process_required_and_bonus_materials_cn.md`）；也能写进 PEF 的 Other Work Experience。
 - **时间**：PEF 大约在 2027 年 1–2 月提交，现在才入职，主管只认识你几周，推荐信分量有限；对 **2028 年再申请**更有用。
 - **门槛**：Gaston 要 1–3 年送货经验，你没有；要能长期搬 50 磅、早 5 点上班。
 - **工会身份**：这类仓库/司机岗是否在 Local 103 合同覆盖范围内、是否有内部优先转学徒的通道——**官方没写，未核实**。Local 103 的合同原文在 mass.gov 上，但该网站拒绝自动下载，我没能读到。打 Local 103 电话 617-436-3710 可问。

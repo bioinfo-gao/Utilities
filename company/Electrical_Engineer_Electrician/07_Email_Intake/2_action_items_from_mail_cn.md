@@ -1,6 +1,6 @@
 # 从 2026-12-20 聊天记录（含 26 张图）得出的待办（整理日 2026-12-22）
 
-> 对应：`biology_mail_20261223_chat_summary_cn.md`。勾选后请直接在本文件改。
+> 对应：`1_biology_mail_20261223_chat_summary_cn.md`。勾选后请直接在本文件改。
 
 | 编号 | 事项 | 截止 | 状态 |
 | :--- | :--- | :---: | :---: |
@@ -8,7 +8,7 @@
 | A2 | 在 BU Student Link 或 National Student Clearinghouse 预先查好官方电子成绩单的下单流程和费用 | 1/4 前 | [ ] |
 | A3 | 报名并考取 OSHA-10 Construction（OSHA 授权机构，约 $60–90，10 小时在线），赶在填 PEF 前拿到证书 | 1/29 前 | [ ] |
 | A4 | 请店长写推荐信：先问能否写，内容侧重可靠、守时、出勤、体力，附 `09_tmp/` 同类草稿作参考 | 1/20 前 | [ ] |
-| A5 | 前经理推荐信并行推进（`09_tmp/recommendation_request_to_former_manager_en.md`） | 1/20 前 | [ ] |
+| A5 | 前经理推荐信并行推进（`09_tmp/3_recommendation_request_to_former_manager_en.md`） | 1/20 前 | [ ] |
 | A6 | 确认住址在 Local 103 管辖城镇内（`README_cn.md` 第 2 条） | 1/4 前 | [ ] |
 | A7 | 与小T 商量：她本人是否也报名（$50/人）；超市工作能否保留（官方是工地全职 + 每周 1 天上课，工作日全占） | 1/4 前 | [ ] |
 | A8 | 1/4 开放后第一周内网申，交 $50 | 1/4–1/9 | [ ] |

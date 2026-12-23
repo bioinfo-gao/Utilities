@@ -1,7 +1,7 @@
 # PSI 公司与麻省电工执照考试简介
 
 ## 结论
-**PSI（PSI Services LLC，LLC = Limited Liability Company，有限责任公司）是一家考试公司**，受麻省 Board of State Examiners of Electricians（州电工考试委员会）委托组织电工执照考试。**能不能考由州委员会批准，PSI 只负责约考和监考。** 这场考试在你学徒约 4 年之后才用得上，与 2027 年 1 月的报名无关（报名后的能力测试是另一回事，见 `06_Aptitude_Test/aptitude_test_prep_cn.md`）。
+**PSI（PSI Services LLC，LLC = Limited Liability Company，有限责任公司）是一家考试公司**，受麻省 Board of State Examiners of Electricians（州电工考试委员会）委托组织电工执照考试。**能不能考由州委员会批准，PSI 只负责约考和监考。** 这场考试在你学徒约 4 年之后才用得上，与 2027 年 1 月的报名无关（报名后的能力测试是另一回事，见 `06_Aptitude_Test/1_aptitude_test_prep_cn.md`）。
 
 ## PSI 是谁
 
@@ -56,5 +56,5 @@ Auburn、Boston（56 Roland St., Charlestown）、Fall River、Lawrence、West S
 - 批准后 12 个月内两部分没都过，须重新申请并全部重考。
 
 ## 原件
-`90_Official_Sources/PSI_MA_electrician_exam_bulletin_effective_20260930.pdf`
+`90_Official_Sources/15_PSI_MA_electrician_exam_bulletin_effective_20260930.pdf`
 下载地址：https://test-takers.psiexams.com/api/content/bulletin/493

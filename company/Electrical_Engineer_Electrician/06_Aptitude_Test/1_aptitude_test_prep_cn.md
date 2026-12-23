@@ -13,7 +13,7 @@ GAN 指出题公司 GAN Human Resources（公司名，官网未给出缩写全�
 | Mechanical Reasoning | 杠杆、滑轮、齿轮、运动 | **需要练**，复习初高中力学直觉 |
 
 ## 材料
-- `GAN_sample_questions.pdf`、`GAN_sample_questions_with_answers.pdf`（官方样题，本目录）
+- `2_GAN_sample_questions.pdf`、`3_GAN_sample_questions_with_answers.pdf`（官方样题，本目录）
 - 报名后邮件里的免费学习指南和现场备考课
 - 注意：官网旧 FAQ（Frequently Asked Questions，常见问题）页仍写 "There is no algebra on the test" 等旧规则，以 2027 邮件通知为准。
 
