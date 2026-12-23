@@ -1,0 +1,47 @@
+import re
+def main():
+    
+    sourcefile = open('Sg2_single_hit.fasta') # source file 
+    data=sourcefile.read()
+    sourcefile.close()
+    data_blocks=data.split('>')
+    
+    region_containing_file=open('Sg2_region_containing_file.fasta','w') 
+    block_name=['']*len(data_blocks)    
+    
+    sequence_file = open('wt_ref_corrected_by_reads.fa') # reference sequence file 
+    content=sequence_file.read()
+    DNA=content.split()[1]
+    sequence_file.close()
+    forward_seq=DNA[195:]
+    backward_seq=DNA[:194]
+    print(forward_seq)
+    print(backward_seq)
+
+    for i in range(1,len(data_blocks)):
+        paragraph=data_blocks[i]
+        lines=paragraph.split('\n')
+        block_name[i]=lines[0]
+        print('>'+ block_name[i]+'\n')
+	
+        for j in range(0,len(forward_seq)-12):
+            forward_window=forward_seq[j:j+12]
+            if  re.search(forward_window, lines[2]):
+                forward_window_position=re.search(forward_window, lines[2]).start()
+                
+                for k in range(len(backward_seq),11,-1):
+                    backward_window=backward_seq[k-12:k]
+                    if  re.search(backward_window, lines[2]):
+                        backward_window_position=re.search(backward_window, lines[2]).start()
+                        if backward_window_position > forward_window_position:
+			    break
+                        region_containing_file.write('>'+ block_name[i]+'\n')
+                	region_containing_file.write('The total length is :' + str(len(lines[2])) +'\n')
+                	region_containing_file.write(lines[2]+'\n\n')
+                        break
+                  
+                break
+ 
+    region_containing_file.close()
+            
+if __name__ == "__main__": main()

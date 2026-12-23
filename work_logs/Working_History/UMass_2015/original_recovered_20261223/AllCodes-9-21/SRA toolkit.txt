@@ -1,0 +1,13 @@
+SRA toolkit:
+http://www.ncbi.nlm.nih.gov/books/NBK63512/
+http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc&f=std
+http://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=toolkit_doc
+
+Code to get .bam files from .sra files:
+
+cd /home/REDACTED/ngs/Yuchao/wgs/sra
+while read line
+do
+echo "cd /home/REDACTED/ngs/Yuchao/wgs/sra; /home/REDACTED/program/sratoolkit.2.3.2-5-centos_linux64/bin/sam-dump -r --aligned-region chr22 $line | /home/REDACTED/bin/samtools view -Sb -o $line.chr22.bam -; /home/REDACTED/bin/samtools sort $line.chr22.bam $line.chr22.sorted; /home/REDACTED/bin/samtools index $line.chr22.sorted.bam" | qsub -l mem_free=16G,h_vmem=16G
+done < wgs_directory
+

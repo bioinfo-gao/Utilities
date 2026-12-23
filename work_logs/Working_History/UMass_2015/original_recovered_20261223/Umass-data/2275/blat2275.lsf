@@ -1,0 +1,18 @@
+#!/bin/bash
+#BSUB -J blat_of_pacbio2275 #jobname
+#BSUB -n 1 #to request a number of cores; defaults to 8
+#BSUB -R rusage[mem=1024] # to specify the amount of memory required per slot
+#BSUB -W 60 # how much Wall Clock (time) this job needs in Min, 60 is default
+#BSUB -q short # Which queue to run in, default is shared
+# the system output and error message output, %J will show as your jobID
+#BSUB -o blat_of_pacbio2275.%J.out
+#BSUB -e blat_of_pacbio2275.%J.err
+#BSUB -u zhen.gao@yahoo.com #when job finish that you will get email notification
+
+#enter your working directory, change to your own dir
+cd /home/zg50w/all_NGS_data_and_command/2275
+#Finally, Start the blat, this is to search against plasmid
+blat 2275.fa filtered_subreads.fasta -out=pslx 2275_2nd_with_bsub.pslx
+
+#Submit your blast job.
+#bsub < blat2275.lsf
