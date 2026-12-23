@@ -15,6 +15,10 @@
 | `01_Requirements/union_nonunion_inhouse_cn.md` | 工会 / 非工会 / 企业电工对比 |
 | `01_Requirements/PSI_and_license_exam_cn.md` | PSI 考试公司与执照考试简介 |
 | `01_Requirements/new_knowledge_from_biology_mail_20261222_cn.md` | Biology 邮件新知识汇总：已印证 / 新增 7 条 / 冲突 3 处 |
+| `01_Requirements/MA_admission_process_required_and_bonus_materials_cn.md` | 录取过程（GAN+PEF vs NJATC 两种说法的辨析）、必备材料、加分材料 |
+| `04_Other_Routes/private_apprenticeship_and_local103_contractors_cn.md` | 非工会学徒（ABC/Gould、IEC NE；CITC 不在新英格兰）、Local 103 签约承包商、仓库/司机岗位要求 |
+| `04_Other_Routes/local103_contractor_directory_20261222.csv` | Local 103 官网名录 211 家承包商（191 家电气） |
+| `01_Requirements/three_official_websites_explained_cn.md` | 三个"官网"各是谁的：JATC 学校 / Local 103 工会 / TradeSchool 报名软件 |
 | `02_Application_Steps/application_steps_and_timeline_cn.md` | 逐步报名流程与日期 |
 | `02_Application_Steps/documents_checklist_cn.md` | 材料清单（打勾用） |
 | `03_Pay_and_Retirement/pay_benefits_retirement_cn.md` | 时薪阶梯、福利、三层退休金、估算 |

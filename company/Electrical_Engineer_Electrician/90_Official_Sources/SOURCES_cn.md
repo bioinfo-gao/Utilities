@@ -13,6 +13,8 @@
 | MA_DLS_prevailing_wage_Andover_issued_20251022.pdf | https://andoverma.gov/DocumentCenter/View/18075/42201426-Prevailing-Wage | 州劳工标准局工资表（发给 Andover 镇工程的那份） |
 | Local103_pension_plan_slides_2017.pdf | https://www.trustfunds103.com/wp-content/uploads/2017/04/pension_plan.pdf | **2017 年版**，数字可能已变 |
 | ECI_annuity_SPD_2026.pdf | https://eciplans.com/wp-content/uploads/2026/03/ECI-Annuity-SPD-2026-1.pdf | 文件名中 ECI = Electrical Construction Industry；**尚未核实它是否适用于 Local 103**，勿据此下结论 |
+| JATC_class_schedule_EL1_semester1_2026-27.pdf | https://bostonjatc.com/wp-content/uploads/EL-1-Semester-1-1.pdf | 官方，2026-12-22 下载；一年级第一学期各组上课日 |
+| JATC_class_schedule_EL4_full_2026-27.pdf | https://bostonjatc.com/wp-content/uploads/EL-4-Full-Schedule.pdf | 官方，2026-12-22 下载；四年级全年各组上课日 |
 | PSI_MA_electrician_exam_bulletin_effective_20260930.pdf | https://test-takers.psiexams.com/api/content/bulletin/493 | 官方考试须知 |
 | NEBF_SPD_202501.pdf | https://www.nebf.com/assets/1/7/NEBF_NEIB_SPD_Summary_Plan_Description_January2025.pdf | 全国养老基金官方 |
 
