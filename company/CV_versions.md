@@ -12,7 +12,7 @@
 | 2026-11-17 | `BMS/CV_Zhen_Gao_BMS_R1608433_20261117_v2.{docx,pdf}` | 同上 | v1 | Summary 从一大段改成 4 条要点 |
 | 2026-11-17 | v3：`BMS/CV_Zhen_Gao_BMS_R1608433_20261117_v3.docx` + **`CV/CV_Zhen_Gao_BMS_R1608433_20261117.pdf`** | 同上 | v2 | 审稿期刊改成两栏。**当前有效版**。⚠ 用户 2026-11-17 把 v3 的 PDF 移到 `CV/` 并去掉了 `_v3` 后缀，所以它和 `BMS/` 里的 v1 PDF 同名但内容不同：**以 `CV/` 里的为准** |
 
-**v3 已可从母版重新生成**：`company/BMS/cv_version_BMS_R1608433.json` + `CV_master.json` 经 `cv_tools/build_cv.js` 生成的 PDF，
+**v3 已可从母版重新生成**：`company/Application/BMS/cv_version_BMS_R1608433.json` + `CV_master.json` 经 `cv_tools/build_cv.js` 生成的 PDF，
 与 `CV/` 里的 v3 PDF 用 `pdftotext -layout` 比对**逐字相同**（2026-11-17 实测）。旧的 `BMS/cv_build_scripts/` 是 v1–v3 当初的生成脚本，作为历史保留。
 
 ## 新做一版的步骤

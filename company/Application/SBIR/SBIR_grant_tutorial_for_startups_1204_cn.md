@@ -383,7 +383,3 @@ NIH 指定的 6 个部分：
 | SF424 (R&R) Application Guide | grants.nih.gov | 申请表逐项说明 |
 | SAM.gov | sam.gov | 实体注册 |
 | NSF SBIR（America's Seed Fund） | seedfund.nsf.gov | NSF Project Pitch |
-</content>
-</invoke>
-<invoke name="Bash">
-<parameter name="command">wc -c /home/gao/Utilities/company/SBIR/*.md; tail -c 300 /home/gao/Utilities/Bioinfo/protein_structure/Protein_structure_informatics_tutorial_1204_cn.md
