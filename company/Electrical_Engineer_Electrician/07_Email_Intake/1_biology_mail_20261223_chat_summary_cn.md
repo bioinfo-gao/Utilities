@@ -10,7 +10,7 @@
 1. **26 张图全是小T 与 Google AI 的对话截图，没有官方原件。** 下表凡标"官方确认"的条目，都是我拿 `90_Official_Sources/` 里的 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）官网存档逐条核对过的；其余只是 AI 说法。
 2. **学历这一项不用再担心**：JATC 官网的学历要求写的是"High School Diploma / GED or HiSet / **Two-year Associates Degree or Higher**"（GED = General Educational Development，高中同等学历考试；HiSET = High School Equivalency Test，另一种高中同等学历考试），BU（Boston University，波士顿大学）硕士直接满足。官网**没写**"一年高中代数 C 以上"，这是 AI 加的条件。
 3. **有两处 AI 说法与官方不符**：上课频率（官方是**每周 1 天**，AI 说每两周 1 天），以及录取名额（AI 给了两个不同的数）。
-4. **新增可执行事项**：OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局）（约 $60–90，10 小时在线）；BU 官方成绩单须由 BU 直接发给 JATC；店长推荐信；小T 本人也打算同时申请（图 26 "夫妻俩同时递交"）。
+4. **新增可执行事项**：OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局）（约 $60–90，10 小时在线）；BU 成绩单（AI 说须由学校直接发给 JATC，**官网写的是申请人自己上传**，见第 2 条）；店长推荐信；小T 本人也打算同时申请（图 26 "夫妻俩同时递交"）。
 
 ## 一、核对表
 
@@ -37,7 +37,7 @@
 ## 二、可执行的新信息
 
 1. **OSHA-10 Construction**：经 OSHA 授权机构（AI 举例 360training、ClickSafety），约 $60–90、10 小时在线。官网未要求；AI 说可写进 PEF 证书栏。
-2. **BU 官方成绩单**：由 BU Student Link 或 National Student Clearinghouse **直接发给 JATC**，或密封纸质件寄 194 Freeport Street, Dorchester, MA 02122；自己下载的 PDF 一般不收（AI 说法）。官网 PEF 页面只写"Transcripts or equivalent"，**发送方式需问 JATC**（617-436-0980，官网电话，已核对）。
+2. **BU 官方成绩单**：由 BU Student Link 或 National Student Clearinghouse **直接发给 JATC**，或密封纸质件寄 194 Freeport Street, Dorchester, MA 02122；自己下载的 PDF 一般不收（AI 说法）。**2026-12-23 更正：官网写的是申请人在 PEF 里自己上传**（"along with uploading recommendation letters and transcripts"），没有要求学校直发；是否必须为官方版需问 JATC（617-436-0980，官网电话，已核对）。
 3. **推荐信**：小T 让店长写；AI 建议 1–2 封前雇主推荐信。与 `09_tmp/` 的前经理推荐信合起来正好两封。
 4. **PEF 素材**：图 10 的"为什么转行"答法（解决物理世界问题、debugging 与 troubleshooting 相通）、图 25 的"成熟完整职业履历"，可写进 PEF 的经历描述。
 5. **小T 也申请**：图 26 建议夫妻两人都报（$50/人）。小T 本人在聊天里说"你报名我就不用学了"，**她报不报需你们商量**。

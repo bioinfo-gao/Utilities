@@ -4,7 +4,7 @@
 
 | 编号 | 事项 | 截止 | 状态 |
 | :--- | :--- | :---: | :---: |
-| A1 | 打 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）（617-436-0980）问 **BU（Boston University，波士顿大学）官方成绩单怎么交**：BU 直发邮箱、上传还是寄纸质件。学历资格本身已由官网确认（Associate 或以上即可），不用再问 | 1/4 后第一周 | [ ] |
+| A1 | 打 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）（617-436-0980）问 **BU（Boston University，波士顿大学）成绩单上传有没有版本要求**：官网写明由申请人在线上传，只需确认是否必须为官方版。学历资格本身已由官网确认（Associate 或以上即可），不用再问 | 1/4 后第一周 | [ ] |
 | A2 | 在 BU Student Link 或 National Student Clearinghouse 预先查好官方电子成绩单的下单流程和费用 | 1/4 前 | [ ] |
 | A3 | 报名并考取 OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局） Construction（OSHA 授权机构，约 $60–90，10 小时在线），赶在填 PEF（Personal Experience Form，个人经历表）前拿到证书 | 1/29 前 | [ ] |
 | A4 | 请店长写推荐信：先问能否写，内容侧重可靠、守时、出勤、体力，附 `09_tmp/` 同类草稿作参考 | 1/20 前 | [ ] |

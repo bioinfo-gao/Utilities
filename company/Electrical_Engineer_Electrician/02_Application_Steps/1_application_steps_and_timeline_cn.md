@@ -5,7 +5,7 @@ JATC = Joint Apprenticeship and Training Committee（劳资联合学徒培训委
 | 时间 | 做什么 |
 | :--- | :---: |
 | **现在 – 01-03** | ① 查自己的城镇是否在管辖清单内 ② 确认工作许可证件、驾照 ③ 向 University of Iowa、Boston University 订成绩单 ④ 联系推荐人 ⑤ 按 `05_Application_Materials/1_PEF_draft_en.md` 补齐个人经历 ⑥ 把 Messaging@secure.tradeschoolinc.com 加白名单 |
-| **01-04 – 01-10** | ① bostonjatc.com → Apply for Apprenticeship，建账户 ② 选 **Electrical**（Telecomm 是另一项目，另收 $50） ③ 付 $50 ④ 按邮件指引提交 **PEF**（Personal Experience Form，个人经历表）（不交 PEF 视为不参加评选） |
+| **01-04 – 01-10** | ① bostonjatc.com → Apply for Apprenticeship，建账户 ② 选 **Electrical**（Telecomm 是另一项目，另收 $50） ③ 付 $50 ④ 按邮件指引提交 **PEF**（Personal Experience Form，个人经历表）（不交 PEF 视为不参加评选），**推荐信、成绩单、工作证明都在这一步由你本人上传**，不单独寄 |
 | **01-29** | 网申截止。PEF 的截止日期官网未公布，以邮件为准 |
 | 2–3 月 | 学免费学习指南，参加 JATC 现场免费备考课（Dorchester） |
 | 3–4 月 | 能力测试，约 3 小时，现场：194 Freeport Street, Dorchester, MA（Massachusetts，麻省）02122 |
