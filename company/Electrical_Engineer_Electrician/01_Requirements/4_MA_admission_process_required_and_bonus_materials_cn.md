@@ -91,7 +91,7 @@ Reading、Numerical Computation、Numerical Reasoning、Paper Folding、Mechanic
 | 参加 GAN 测试 | 按邮件分配的时间到场 | — | [报名条件页："must attend their scheduled test"](https://bostonjatc.com/interested-in-applying/#:~:text=Applicants%20must%20attend%20their%20scheduled%20test) |
 | 药检 | 上岗前通过，学徒期间随机抽检 | — | [报名条件页："Must be able to pass a drug test"](https://bostonjatc.com/interested-in-applying/#:~:text=Must%20be%20able%20to%20pass%20a%20drug%20test) |
 
-**PEF 要附的证明文件**（来源：[PEF 准备指南 PDF](https://bostonjatc.com/wp-content/uploads/PEF-Prep.pdf)，只有 1 页；"没有相关经历就跳到下一栏"）： - 教育：高中/GED 成绩单或同等文件；大学成绩单或同等文件（原文 "College: Transcripts or equivalent."）；职业高中（麻州附 Form 222）；高中后职业培训（麻州附 Form 223 或 224）。 - 工作：每段经历附**工资单（显示工时）或雇主信（写明工时和工作内容）**；电工经历在麻州用 **Employment Certification Form 272**。 - 成绩单要不要官方直寄、要不要高中成绩单：**【未公布】**，打 (617) 436-0980 问。
+**PEF 要附的证明文件**（来源：[PEF 准备指南 PDF](https://bostonjatc.com/wp-content/uploads/PEF-Prep.pdf)，只有 1 页；"没有相关经历就跳到下一栏"）： - 教育：高中/GED 成绩单或同等文件；大学成绩单或同等文件（原文 "College: Transcripts or equivalent."）；职业高中（麻州附 Form 222）；高中后职业培训（麻州附 Form 223 或 224）。 - 工作：每段经历附**工资单（显示工时）或雇主信（写明工时和工作内容）**；电工经历在麻州用 **Employment Certification Form 272**。 - 成绩单由申请人自己上传（官网原文 "uploading recommendation letters and transcripts"）；是否必须为官方版、要不要高中成绩单：**【未公布】**，打 (617) 436-0980 问。
 
 ## 三、加分材料
 
@@ -160,7 +160,7 @@ OSHA = Occupational Safety and Health Administration（美国职业安全与健�
 
 1.  PEF 截止日期是哪天？推荐信能不能在截止后补交？
 2.  只凭研究生学历申请，还要不要提交高中成绩单？
-3.  大学成绩单必须由学校直接寄送吗？还是可以上传 PDF？
+3.  官网写成绩单由申请人上传：上传的必须是官方版吗？自己从学校网站下载的 PDF 行不行？
 4.  测试分和 PEF 在总排名里各占多少？（官方可能不答）
 5.  报名有没有数学课程要求（如一年代数）？BU 成绩单需不需要显示特定课程？（预期答案：没有；官网条件未列）
 6.  录取后 JATC 会不会安排 OSHA-10？需要自己提前考吗？

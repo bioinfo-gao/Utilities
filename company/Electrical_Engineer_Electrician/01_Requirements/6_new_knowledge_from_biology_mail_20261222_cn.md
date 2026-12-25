@@ -6,7 +6,7 @@
 ## 结论
 
 1. **资格要求没有任何变化。** 学历（副学士及以上，BU（Boston University，波士顿大学）硕士满足）、年龄、$50 申请费、能力测试无最低分，本目录 `1_MA_electrician_requirements_cn.md` 早已按官方写明。邮件只是从侧面印证。
-2. **真正新增的是 7 条操作性知识**（见第二节），主要是：成绩单要由学校直接发给 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）、OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局）、入行后的派工方式和自备工具。这 7 条**均为 AI 说法，未经官方核实**。
+2. **真正新增的是 7 条操作性知识**（见第二节），主要是：成绩单要由学校直接发送（**已被官网推翻：由申请人自己上传**）给 JATC（Joint Apprenticeship and Training Committee，劳资联合学徒培训委员会）、OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局）、入行后的派工方式和自备工具。这 7 条**均为 AI 说法，未经官方核实**。
 3. **有 3 处 AI 说法与本目录资料冲突**，均以本目录原有资料为准（见第三节）。
 
 ## 一、邮件印证了的已有要求（无需改动）
@@ -25,7 +25,7 @@
 
 | 编号 | 内容 | 出处 | 对申请的意义 |
 | :--- | :--- | :---: | :--- |
-| N1 | 成绩单须为**官方版**，由 BU（Student Link 或 National Student Clearinghouse）直接发给 JATC，或把密封纸质件寄到 194 Freeport Street, Dorchester, MA 02122；自己下载的 PDF 一般不收 | 图 06、09 | 官网 PEF 页只写 "Transcripts or equivalent"，**提交方式需打 617-436-0980 问**（电话已与官网核对） |
+| N1 | 成绩单须为**官方版**，由 BU（Student Link 或 National Student Clearinghouse）直接发给 JATC，或把密封纸质件寄到 194 Freeport Street, Dorchester, MA 02122；自己下载的 PDF 一般不收 | 图 06、09 | **与官网不符**：官网写由申请人在 PEF 里上传（"along with uploading recommendation letters and transcripts"）；是否必须为官方版未写明，可打 617-436-0980 问 |
 | N2 | OSHA-10 Construction：OSHA 授权机构在线课，约 $60–90，10 小时；可写进 PEF 证书栏 | 图 07、21、24 | 官网未要求；属加分项 |
 | N3 | 2027-03-01 起第 1 阶段时薪涨到 $27.70 | 图 05 | 待核实；按 journeyman $69.97 × 40% 应约 $27.99，与 $27.70 对不上 |
 | N4 | 含福利的总时薪：第 1 阶段 $50.48，Journeyman $114.61 | 图 02–03 | 可与 `03_Pay_and_Retirement` 的福利分项对照 |

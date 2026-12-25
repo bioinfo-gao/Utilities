@@ -69,7 +69,9 @@
 ## JATC 学徒项目比州最低要求高
 **这是 JATC 的项目要求，不是州要求**：5 年、10,000 h 在岗 + 1,000 h 课堂，免学费（书本与学徒费约 $1,200/年）。项目的目标是 B 类执照，但执照仍须本人向州申请并通过考试。
 
-## 报名 JATC 的条件（官方）
+## 报名 JATC 的条件（[官方链接](https://bostonjatc.com/interested-in-applying/#:~:text=In%20order%20to%20apply%2C%20you%20must%20meet%20the%20following%20requirements)）
+
+官方页面：报名条件 https://bostonjatc.com/interested-in-applying/ ；报名日期与后续步骤 https://bostonjatc.com/current-applicants/ ；报名入口 https://bostonjatc.com/apply-for-apprenticeship/
 
 | 条件 | 说明 |
 | :--- | :---: |
@@ -81,8 +83,99 @@
 | 能力测试 | 必须参加；无最低分，但计入排名 |
 | 药检 | 入职前必过，在读期间抽检，含大麻 |
 | 邮箱与电脑 | 通知全部走邮件，系统是网页版 |
+| **PEF（Personal Experience Form，个人经历表）** | **报名后必交**，不交就不参加评选；推荐信随它上传（见下） |
 
-驾照：JATC 要求页**没有列**，但 Local 103 官网 ibew103.com 列了 "valid driver's license"，且工地分散。**按需要准备。**
+前面各行多是报名时的条件，PEF 是报名之后的必交步骤。官网把它写在常见问题里，没有列进报名条件，所以上表原来漏了。
+
+### PEF、推荐信、安全课证明：哪一步、交给谁
+
+**推荐信不单独寄给任何人：由你本人在填 PEF 时上传。**
+
+| 顺序 | 做什么 | 交到哪里 | 时间 |
+| :--- | :---: | :---: | :---: |
+| 1 | 网上报名，付 $50 | bostonjatc.com 的报名系统 | 2027-01-04 至 01-29 |
+| 2 | 收邮件，按指引打开 PEF | 你的邮箱（发件人 Messaging@secure.tradeschoolinc.com） | 报名后 |
+| 3 | **填写并提交 PEF，同时上传附件**：推荐信、成绩单、工作证明 | 网上提交；由 GAN Human Resources（JATC 委托的人事评审公司）打分 | 截止日官网未公布，以邮件为准 |
+| 4 | 参加能力测试 | 194 Freeport Street, Dorchester 现场 | 3 月或 4 月 |
+
+**成绩单和推荐信到底谁提交？官网写的是申请人自己上传**：PEF 让申请人填写经历，"along with uploading recommendation letters and transcripts"。官网没有要求学校或推荐人直接寄送。"成绩单必须由学校直接发给 JATC、自己下载的不收"是聊天截图里 Google AI 的说法，**官网找不到依据**。
+
+| 附件 | 由谁出具 | 由谁提交 | 你的情况 |
+| :--- | :---: | :---: | :---: |
+| 成绩单 | 学校 | 你上传 | 向 Boston University 订一份**官方电子版发给自己**，再上传；成绩单上有学位，毕业证扫描件可作备份 |
+| 推荐信 | 推荐人（签名、写明联系方式） | 你上传 | 请推荐人把签好名的信发给你 |
+| 工作证明 | **雇主** | 你上传 | 见下 |
+
+官网没说上传的成绩单是否必须是官方版，所以按官方版准备最稳妥，并打电话 (617) 436-0980 确认。
+
+**工作证明是什么**：证明你在某处工作过、干了多少小时的文件，与推荐信（评价你这个人）是两回事。官方 PEF 准备指南规定，每类工作经历用以下**任意一种**：
+
+| 工作证明 | 由谁提供 |
+| :--- | :---: |
+| Pay stubs（工资单），须显示工时 | 雇主的工资系统，你自己下载即可 |
+| Employer letter（雇主信），写明工时和工作内容 | 雇主的人事部门或主管 |
+| Form 272（麻省电工工时证明表） | 电工雇主；**只用于电工经历，你目前不需要** |
+
+- Trader Joe's：下载显示工时的工资单最省事；或请店长写雇主信。
+- Athenomics：你是独立合同工，可能没有工资单【推断】，那就请公司写一封雇主信，注明起止时间、工时和工作内容。
+- 没有相关经历的栏目，系统会直接跳到下一栏，不必提供证明。
+
+- **推荐信**：须在提交 PEF 前拿到手，所以最好在 1 月报名前就请人写好。可传多封，只计得分最高的一封。
+- **OSHA-10（Occupational Safety and Health Administration，美国职业安全与健康管理局的 10 小时安全课）**：不是报名条件，官方 PEF 准备指南也没有列它，**没有规定的提交步骤**。若提前考了，可在填 PEF 时看"高中后职业培训"一栏能否填写并上传结业卡【推断，表格开放后才能确认】。录取后上公共工程工地，则要把结业证明交给**雇主（承包商）**，由雇主随工资报表上报。详见 `4_MA_admission_process_required_and_bonus_materials_cn.md`。
+
+#### 没有面试，PEF 就是你的"面试"（[官网原文](https://bostonjatc.com/interested-in-applying/#:~:text=In%20lieu%20of%20in-person%20interviews)）
+
+- **PEF 代替面对面面试**，由 GAN Human Resources 详细审阅打分。
+- **必交**：不交 PEF，就不会被考虑录取。
+- 官网强烈建议申请人**投入充足的时间**认真填写，所以内容和附件要在报名前就备好，不要等收到邮件才动手。
+
+> [**Will there be an interview?**](https://bostonjatc.com/interested-in-applying/#:~:text=Will%20there%20be%20an%20interview) "In lieu of in-person interviews, applicants will be required to complete a Personal Experience Form (PEF), which will be thoroughly reviewed and evaluated by GAN Human Resources. The PEF is an opportunity for each candidate to provide details about their educational and work experience, along with uploading recommendation letters and transcripts. It is a mandatory part of the application process. Without submission of a PEF, you would not be considered for the program. The JATC strongly encourages all applicants to invest ample time and consideration when submitting their PEF."
+
+原文末尾的 "Click here for PEF Preparation Info" 指向 [PEF 准备指南](https://bostonjatc.com/wp-content/uploads/PEF-Prep.pdf)（1 页；存档 `90_Official_Sources/6_JATC_PEF_preparation.pdf`）。它要求提前备齐以下文件：
+
+| 类别 | 指南列出的文件 | 你要不要准备 |
+| :--- | :---: | :---: |
+| 高中或同等学历 | 成绩单或同等文件 | 官网未说明只凭研究生学历可否免交，待电话确认 |
+| 职业高中 | 成绩单；麻省另附 Form 222 | 不适用【推断】 |
+| 大学 | 成绩单或同等文件 | **要**：Boston University、University of Iowa |
+| 高中后职业培训 | 成绩单；麻省另附 Form 223 或 224 | 目前没有；若上夜校再补 |
+| 预学徒项目 | 结业证书 | 目前没有 |
+| 军队服役 | DD 214（美军退役证明） | 不适用【推断】 |
+| 电工工作 | Form 272、工资单或雇主信 | 目前没有 |
+| 其他建筑工作 | 工资单或雇主信 | 目前没有 |
+| 其他工作 | 工资单（显示工时）或雇主信（写明工时与工作内容） | **要**：Trader Joe's、Athenomics |
+| 推荐信 | 一封或多封，只计得分最高的一封；电工承包商最优先，其次建筑承包商、社区团体成员、学校人员或老师、导师/雇主/其他 | **要**，尽量争取靠前的类别 |
+
+没有相关经历的类别，填表时系统会提示直接进入下一部分。
+
+依据：JATC 官网 [Interested in Applying](https://bostonjatc.com/interested-in-applying/#:~:text=In%20lieu%20of%20in-person%20interviews)（原文 "along with uploading recommendation letters and transcripts"）；[PEF 准备指南](https://bostonjatc.com/wp-content/uploads/PEF-Prep.pdf)（原文 "You may upload one or more letters of recommendation"）；公共工程要求见麻省普通法 [c.30 §39S](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30/Section39S)。
+
+### 竞争、考试、备考课、开工时间（[官网原文](https://bostonjatc.com/interested-in-applying/#:~:text=we%20receive%20thousands%20of%20applications)）
+
+**报名只是申请，不等于录取：每年数千人申请，名额有限。考试没有最低分，但分数越高越有利，所以要认真备考。**
+
+| 问题 | 官网怎么说 |
+| :--- | :---: |
+| 竞争 | 每年收到数千份申请，名额有限，无法录取所有人 |
+| 什么时候考试 | 3 月或 4 月；具体日期和时间会用邮件逐一通知 |
+| 在哪里考、考多久 | 现场考 3 小时：JATC，194 Freeport Street, Dorchester, MA 02122 |
+| 和以前的考试有何不同 | 内容很相似，但**取消了最低分**；分数作为录取考量之一，越高越有利 |
+| 备考资料 | 免费的 GAN 电子学习指南，链接用邮件发给每位申请人 |
+| 备考课 | 免费，在上述 JATC 地址现场上课；日期在**报名提交之后**用邮件通知 |
+| 什么时候开工、开课 | 录取者通常 7 月或 8 月开工，9 月开课；日期可能变动 |
+
+**对你的意义**：备考课日期要等报名后才通知，考试又在 3–4 月，所以 1 月 4 日开放后尽早报名，可以早点收到通知【推断】。报名后要常查邮箱，考试时间、学习指南和备考课都只走邮件。备考方法见 `06_Aptitude_Test/1_aptitude_test_prep_cn.md`。
+
+官网英文原文（2026-12-23 核对）：
+
+> - **Competition**: "Each year, we receive thousands of applications for a limited number of spots and are unable to offer an apprenticeship to every applicant."
+> - [**When will the testing be done?**](https://bostonjatc.com/interested-in-applying/#:~:text=When%20will%20the%20testing%20be%20done) "Aptitude Tests will be scheduled in March or April. Each applicant will be emailed their test date, test time and additional information. The 3-hour test will be conducted in-person at the JATC, 194 Freeport Street, Dorchester, MA 02122."
+> - [**How is the new aptitude test different from the previous test?**](https://bostonjatc.com/interested-in-applying/#:~:text=How%20is%20the%20new%20aptitude%20test%20different) "The new aptitude test is very similar to the previous aptitude test, however, there will no longer be a minimum score required to be considered for the program. Instead, aptitude test scores will be considered as part of the selection process and higher test scores will reflect favorably. The JATC encourages all applicants to study for the test and put forth their best effort. Each applicant will be emailed a link to a free digital GAN Aptitude Test Study Guide and information about the prep courses will be emailed to applicants after their application is submitted."
+> - [**When will the test prep classes be conducted?**](https://bostonjatc.com/interested-in-applying/#:~:text=When%20will%20the%20test%20prep%20classes) "Test Prep classes will be held in-person at the JATC, 194 Freeport Street, Dorchester, MA 02122. Dates of the prep classes and additional information will be emailed to applicants after their application is submitted."
+> - [**What is the applicant timeline from start to finish?**](https://bostonjatc.com/interested-in-applying/#:~:text=What%20is%20the%20applicant%20timeline) "Candidates who apply and are accepted, typically begin work during the months of July or August. These dates are subject to change."
+
+### 驾照
+JATC 要求页**没有列**，但 Local 103 官网 ibew103.com 列了 "valid driver's license"，且工地分散。**按需要准备。**
 
 ## 体能要求（官方 job description）
 最多搬/推拉 50 lb（磅），常搬 25 lb；爬梯/脚手架常规 ≥6 ft（英尺）、偶尔到 32 ft；弯腰、跪、爬行、狭小空间；户外全天候；站坐搬运每天 10 h 以上；视力（含深度感知）与手部精细操作；通过州和联邦规定的体检与药检。
