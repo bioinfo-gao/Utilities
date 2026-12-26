@@ -1,6 +1,0 @@
-print("hello from python embeded in Rstudio")
-print("hello from python embeded in Rstudio")
-print("hello from python embeded in Rstudiozzzzz")
-print("hello from python embeded in Rstudioxxxxxxyyyyy")
-print("hello from python embeded in Rstudiowwwwwwwww")
-print("hello from python embeded in RstudioAAAAAAAAAAAAAAAAAAAxxxxxxyyyyy")

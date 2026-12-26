@@ -1,7 +1,0 @@
-#!/usr/bin/python
-# Filename: import.py
-
-import __name__
-
-printMax(12,8)
-print(printMax.__doc__)

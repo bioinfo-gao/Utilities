@@ -1,1 +1,0 @@
-../Splicing_temp/06_Code/R/plotting/PCA-plot-repel/Differential_RNASeq6-deleted-2-samples-3-with-color-cluster.rmd

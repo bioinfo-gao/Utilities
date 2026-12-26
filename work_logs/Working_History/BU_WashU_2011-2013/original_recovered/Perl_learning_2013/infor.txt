@@ -1,4 +1,0 @@
-this is a sample of handler
-change output to a handler instead of STDOUT
-this is a sample of handler
-change output to a handler instead of STDOUT

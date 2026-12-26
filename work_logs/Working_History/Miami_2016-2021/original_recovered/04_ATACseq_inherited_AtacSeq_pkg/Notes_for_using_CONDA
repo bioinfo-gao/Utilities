@@ -1,7 +1,0 @@
-To list all of the packages in the active environment:
-
-conda list
-
-To list all of the packages in a deactivated environment:
-
-conda list -n myenv

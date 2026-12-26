@@ -1,4 +1,0 @@
-CompareName,Subsetting_group,Model,Covariate_levels,Group_name,Group_test,Group_ctrl,Analysis_method,Shrink_logFC,LFC_cutoff
-CELL_CMPD_3x_vs_CELL_DMSO,,Treatment,,Treatment,CELL_CMPD_3x,CELL_DMSO,DESeq2,Yes,0.2
-CELL_CMPD_10x_vs_CELL_DMSO,,Treatment,,Treatment,CELL_CMPD_10x,CELL_DMSO,DESeq2,Yes,0.2
-CELL_CMPD_10x_vs_CELL_REF_10x,,Treatment,,Treatment,CELL_CMPD_10x,CELL_REF_10x,DESeq2,Yes,0.2

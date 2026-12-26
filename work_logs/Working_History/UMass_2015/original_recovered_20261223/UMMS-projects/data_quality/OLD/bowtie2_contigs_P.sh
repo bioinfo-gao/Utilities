@@ -1,4 +1,0 @@
-
-bowtie2 -f --threads 4  --very-sensitive-local -x IntronP -U contigs.fa | samtools view -bS -q 1 - > contigs_IntronP.fasta.bt2.bam  2>  contigs_IntronP.fasta.bt2.log 
-#bowtie2 --threads 4  --very-sensitive-local -x IntronP -U 1227.fastq | samtools view -bS -q 1 - > 1227_IntronP.fastq.bt2.bam 2>  1227_IntronP.fastq.bt2.log 
-#bowtie2 --threads 4  --very-sensitive-local -x IntronP -U 1227.fastq | samtools view -bS -q 1 - > 1227_IntronP.fastq.bt2.bam 2>  1227_IntronP.fastq.bt2.log 

@@ -1,2 +1,0 @@
-# DMR-comparison
-DMR-comparison

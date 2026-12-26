@@ -1,1 +1,0 @@
-http://ngs.biogen.com:3838/Quickomics/?testfile=TST11872

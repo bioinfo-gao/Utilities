@@ -1,4 +1,0 @@
-#!/bin/sh
-cd ~/vimtest/
-sort -n rand.list > sorted.list
-sleep 30

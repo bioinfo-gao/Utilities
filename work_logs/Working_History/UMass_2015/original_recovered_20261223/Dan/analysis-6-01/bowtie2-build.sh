@@ -1,1 +1,0 @@
-bowtie2-build wt_ref_corrected_by_reads.fa wt_ref_corrected_by_reads
